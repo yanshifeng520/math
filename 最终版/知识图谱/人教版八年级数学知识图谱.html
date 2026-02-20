@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>人教版八年级数学知识图谱</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: #f8f9fa; color: #2c3e50; line-height: 1.6; min-height: 100vh; }
+        .container { max-width: 100%; padding: 16px; box-sizing: border-box; }
+        .page-section { display: none; animation: fadeIn 0.3s ease; min-height: 100vh; }
+        .page-section:target { display: block; }
+        #home { display: block; }
+        .page-section:target ~ #home { display: none; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+        .grid-home { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; padding: 20px; max-width: 600px; margin: 0 auto; }
+        .grade-card { padding: 30px; border-radius: 12px; text-align: center; text-decoration: none; display: flex; flex-direction: column; justify-content: center; min-height: 120px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); transition: transform 0.2s; }
+        .grade-card:active { transform: scale(0.98); }
+        .grade-card .icon { font-size: 32px; margin-bottom: 8px; }
+        .grade-card .title { font-size: 20px; font-weight: bold; color: white; }
+        .grade-card .subtitle { font-size: 14px; opacity: 0.9; margin-top: 4px; color: white; }
+        .chapter-list { display: flex; flex-direction: column; gap: 12px; }
+        .chapter-card { background: white; padding: 20px; border-radius: 12px; text-decoration: none; color: #2c3e50; box-shadow: 0 2px 8px rgba(0,0,0,0.08); display: block; transition: transform 0.2s; }
+        .chapter-card:active { transform: scale(0.98); }
+        .chapter-card .chapter-num { font-size: 12px; color: #7f8c8d; margin-bottom: 4px; }
+        .chapter-card .chapter-name { font-size: 18px; font-weight: bold; }
+        .chapter-card .chapter-info { font-size: 14px; color: #7f8c8d; margin-top: 8px; }
+        .header-nav { color: white; padding: 20px; position: sticky; top: 0; z-index: 10; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .header-nav .back-link { color: white; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 16px; }
+        .header-nav h2 { margin: 10px 0 0 0; font-size: 24px; }
+        .header-nav .subtitle { font-size: 14px; opacity: 0.8; margin-top: 5px; }
+        .term-switcher { display: flex; gap: 12px; margin-bottom: 20px; }
+        .term-btn { flex: 1; padding: 15px; text-align: center; border-radius: 8px; text-decoration: none; font-weight: bold; min-height: 44px; display: flex; align-items: center; justify-content: center; font-size: 16px; }
+        .knowledge-card { background: white; padding: 20px; border-radius: 12px; margin-bottom: 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+        .knowledge-card .card-header { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
+        .knowledge-card .tag { padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: bold; color: white; }
+        .knowledge-card .title { margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold; }
+        .knowledge-card .content { margin: 0; color: #34495e; line-height: 1.6; }
+        .knowledge-card .formula-box { background: #fef5e7; padding: 15px; border-radius: 8px; font-family: 'Courier New', monospace; font-size: 16px; text-align: center; color: #d35400; margin-top: 10px; }
+        .section-nav { display: flex; flex-direction: column; gap: 10px; }
+        .section-btn { background: white; padding: 16px; border-radius: 10px; text-decoration: none; color: #2c3e50; box-shadow: 0 2px 4px rgba(0,0,0,0.05); display: flex; justify-content: space-between; align-items: center; min-height: 44px; }
+        .section-btn .arrow { color: #3498db; }
+        .formula-entry { display: block; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 16px; border-radius: 10px; text-align: center; text-decoration: none; margin-top: 20px; font-weight: bold; min-height: 44px; }
+        .prev-next-nav { display: flex; gap: 12px; margin-top: 30px; padding-bottom: 40px; }
+        .prev-next-nav a { flex: 1; padding: 14px; border-radius: 8px; text-align: center; text-decoration: none; min-height: 44px; display: flex; align-items: center; justify-content: center; font-size: 16px; }
+        .prev-btn { background: #95a5a6; color: white; }
+        .next-btn { background: #3498db; color: white; font-weight: bold; }
+        .knowledge-map { background: white; padding: 20px; border-radius: 12px; margin-bottom: 20px; }
+        .knowledge-map h3 { margin-top: 0; color: #2c3e50; margin-bottom: 15px; }
+        .map-item { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+        .map-num { width: 40px; height: 40px; color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-weight: bold; }
+        .map-content { flex: 1; padding: 12px; border-radius: 8px; }
+        .map-arrow { text-align: center; color: #bdc3c7; padding: 5px 0; }
+        .formula-list { background: white; padding: 20px; border-radius: 12px; margin-bottom: 16px; }
+        .formula-list h3 { margin-top: 0; border-bottom: 2px solid; padding-bottom: 10px; margin-bottom: 15px; }
+        .formula-item { padding: 15px; border-radius: 8px; margin: 10px 0; border-left: 4px solid; }
+        .formula-item .name { font-weight: bold; margin-bottom: 5px; }
+        .formula-item .expr { font-family: 'Courier New', monospace; font-size: 16px; color: #2c3e50; }
+        @media (max-width: 600px) { .grid-home { grid-template-columns: 1fr; padding: 16px; } h1 { font-size: 24px; } h2 { font-size: 20px; } .header-nav h2 { font-size: 20px; } .grade-card { min-height: 100px; padding: 20px; } }
+        .bg-blue { background: #3498db; } .bg-green { background: #27ae60; } .bg-purple { background: #9b59b6; } .bg-orange { background: #e67e22; } .bg-red { background: #e74c3c; } .bg-teal { background: #1abc9c; } .bg-pink { background: #e91e63; } .bg-indigo { background: #3f51b5; } .bg-cyan { background: #00bcd4; }
+        .border-blue { border-left-color: #3498db; } .border-green { border-left-color: #27ae60; } .border-purple { border-left-color: #9b59b6; } .border-orange { border-left-color: #e67e22; }
+        .text-blue { color: #3498db; } .text-green { color: #27ae60; } .text-purple { color: #9b59b6; } .text-orange { color: #e67e22; }
+        .bg-light-blue { background: #ebf5fb; } .bg-light-green { background: #eafaf1; } .bg-light-purple { background: #f5eef8; } .bg-light-orange { background: #fef5e7; }
+    </style>
+</head>
+<body>
+
+<!-- 首页 -->
+<section id="home" class="page-section">
+    <header style="text-align: center; padding: 40px 20px; background: linear-gradient(135deg, #27ae60 0%, #2ecc71 100%); color: white;">
+        <h1 style="margin: 0; font-size: 28px;">人教版八年级数学</h1>
+        <p style="margin: 10px 0 0 0; opacity: 0.9;">知识图谱</p>
+        <p style="margin: 5px 0 0 0; opacity: 0.8; font-size: 14px;">上册5章 + 下册5章</p>
+    </header>
+
+    <div class="grid-home">
+        <a href="#upper" class="grade-card bg-blue">
+            <div class="icon">📖</div>
+            <div class="title">八年级上册</div>
+            <div class="subtitle">5章知识点</div>
+        </a>
+        <a href="#lower" class="grade-card bg-green">
+            <div class="icon">📚</div>
+            <div class="title">八年级下册</div>
+            <div class="subtitle">5章知识点</div>
+        </a>
+        <a href="#formulas" class="grade-card bg-purple">
+            <div class="icon">📋</div>
+            <div class="title">公式速查</div>
+            <div class="subtitle">核心公式汇总</div>
+        </a>
+    </div>
+</section>
+
+<!-- 上册页面 -->
+<section id="upper" class="page-section">
+    <div class="header-nav bg-blue">
+        <a href="#home" class="back-link">← 返回首页</a>
+        <h2>八年级上册</h2>
+    </div>
+    <div class="container">
+        <div class="chapter-list">
+            <a href="#ch11" class="chapter-card" style="border-left: 4px solid #3498db;">
+                <div class="chapter-num">第十一章</div>
+                <div class="chapter-name">三角形</div>
+                <div class="chapter-info">三角形性质、内角和、外角</div>
+            </a>
+            <a href="#ch12" class="chapter-card" style="border-left: 4px solid #3498db;">
+                <div class="chapter-num">第十二章</div>
+                <div class="chapter-name">全等三角形</div>
+                <div class="chapter-info">SSS、SAS、ASA、AAS判定</div>
+            </a>
+            <a href="#ch13" class="chapter-card" style="border-left: 4px solid #3498db;">
+                <div class="chapter-num">第十三章</div>
+                <div class="chapter-name">轴对称</div>
+                <div class="chapter-info">轴对称图形、等腰三角形</div>
+            </a>
+            <a href="#ch14" class="chapter-card" style="border-left: 4px solid #3498db;">
+                <div class="chapter-num">第十四章</div>
+                <div class="chapter-name">整式的乘法与因式分解</div>
+                <div class="chapter-info">乘法公式、因式分解方法</div>
+            </a>
+            <a href="#ch15" class="chapter-card" style="border-left: 4px solid #3498db;">
+                <div class="chapter-num">第十五章</div>
+                <div class="chapter-name">分式</div>
+                <div class="chapter-info">分式运算、分式方程</div>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- 下册页面 -->
+<section id="lower" class="page-section">
+    <div class="header-nav bg-green">
+        <a href="#home" class="back-link">← 返回首页</a>
+        <h2>八年级下册</h2>
+    </div>
+    <div class="container">
+        <div class="chapter-list">
+            <a href="#ch16" class="chapter-card" style="border-left: 4px solid #27ae60;">
+                <div class="chapter-num">第十六章</div>
+                <div class="chapter-name">二次根式</div>
+                <div class="chapter-info">二次根式性质、运算</div>
+            </a>
+            <a href="#ch17" class="chapter-card" style="border-left: 4px solid #27ae60;">
+                <div class="chapter-num">第十七章</div>
+                <div class="chapter-name">勾股定理</div>
+                <div class="chapter-info">勾股定理及其逆定理</div>
+            </a>
+            <a href="#ch18" class="chapter-card" style="border-left: 4px solid #27ae60;">
+                <div class="chapter-num">第十八章</div>
+                <div class="chapter-name">平行四边形</div>
+                <div class="chapter-info">平行四边形、矩形、菱形、正方形</div>
+            </a>
+            <a href="#ch19" class="chapter-card" style="border-left: 4px solid #27ae60;">
+                <div class="chapter-num">第十九章</div>
+                <div class="chapter-name">一次函数</div>
+                <div class="chapter-info">函数概念、一次函数图像与性质</div>
+            </a>
+            <a href="#ch20" class="chapter-card" style="border-left: 4px solid #27ae60;">
+                <div class="chapter-num">第二十章</div>
+                <div class="chapter-name">数据的分析</div>
+                <div class="chapter-info">平均数、中位数、众数、方差</div>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- 第十一章 三角形 -->
+<section id="ch11" class="page-section">
+    <div class="header-nav" style="background: #2980b9;">
+        <a href="#upper" class="back-link">← 返回上册</a>
+        <div class="subtitle">八年级上册</div>
+        <h2>第十一章 三角形</h2>
+    </div>
+    <div class="container">
+        <div class="knowledge-map">
+            <h3>本章知识脉络</h3>
+            <div class="map-item"><div class="map-num" style="background: #3498db;">1</div><div class="map-content" style="background: #ebf5fb; border-left: 3px solid #3498db;">三角形的边</div></div>
+            <div class="map-arrow">↓</div>
+            <div class="map-item"><div class="map-num" style="background: #5dade2;">2</div><div class="map-content" style="background: #ebf5fb; border-left: 3px solid #5dade2;">三角形的高、中线与角平分线</div></div>
+            <div class="map-arrow">↓</div>
+            <div class="map-item"><div class="map-num" style="background: #85c1e9;">3</div><div class="map-content" style="background: #ebf5fb; border-left: 3px solid #85c1e9;">三角形的稳定性</div></div>
+            <div class="map-arrow">↓</div>
+            <div class="map-item"><div class="map-num" style="background: #3498db;">4</div><div class="map-content" style="background: #ebf5fb; border-left: 3px solid #3498db;">三角形的内角</div></div>
+            <div class="map-arrow">↓</div>
+            <div class="map-item"><div class="map-num" style="background: #5dade2;">5</div><div class="map-content" style="background: #ebf5fb; border-left: 3px solid #5dade2;">三角形的外角</div></div>
+            <div class="map-arrow">↓</div>
+            <div class="map-item"><div class="map-num" style="background: #85c1e9;">6</div><div class="map-content" style="background: #ebf5fb; border-left: 3px solid #85c1e9;">多边形及其内角和</div></div>
+        </div>
+
+        <div class="knowledge-card">
+            <div class="card-header"><span class="tag" style="background: #3498db;">核心概念</span></div>
+            <h3 class="title">三角形的边</h3>
+            <p class="content">
+                <strong>三角形定义：</strong>由不在同一直线上的三条线段首尾顺次相接所组成的图形<br>
+                <strong>三边关系：</strong>三角形两边之和大于第三边，两边之差小于第三边<br>
+                <strong>判断三边能否组成三角形：</strong>只需验证两条较短边之和是否大于最长边
+            </p>
+            <div class="formula-box">a + b > c（c为最长边）</div>
+        </div>
+
+        <div class="knowledge-card">
+            <div class="card-header"><span class="tag" style="background: #27ae60;">重要线段</span></div>
+            <h3 class="title">三角形的高、中线与角平分线</h3>
+            <p class="content">
+                <strong>高：</strong>从三角形的一个顶点向它的对边所在直线作垂线，顶点和垂足之间的线段<br>
+                <strong>中线：</strong>连接三角形的一个顶点和它所对边的中点的线段<br>
+                <strong>角平分线：</strong>三角形的一个内角的平分线与它的对边相交，这个角的顶点和交点之间的线段<br><br>
+                <strong>重要性质：</strong>三角形的三条中线交于一点（重心），三条高交于一点（垂心），三条角平分线交于一点（内心）
+            </p>
+        </div>
+
+        <div class="knowledge-card">
+            <div class="card-header"><span class="tag" style="background: #e67e22;">核心定理</span></div>
+            <h3 class="title">三角形内角和定理</h3>
+            <p class="content">
+                <strong>定理：</strong>三角形三个内角的和等于180°
+            </p>
+            <div class="formula-box">∠A + ∠B + ∠C = 180°</div>
+        </div>
+
+        <div class="knowledge-card">
+            <div class="card-header"><span class="tag" style="background: #9b59b6;">重要性质</span></div>
+            <h3 class="title">三角形外角</h3>
+            <p class="content">
+                <strong>外角定义：</strong>三角形的一边与另一边的延长线组成的角<br>
+                <strong>外角性质：</strong>三角形的外角等于与它不相邻的两个内角的和<br>
+                <strong>外角和：</strong>三角形的外角和等于360°
+            </p>
+            <div class="formula-box">∠1 = ∠A + ∠B（∠1是∠C的外角）</div>
+        </div>
+
+        <div class="knowledge-card">
+            <div class="card-header"><span class="tag" style="background: #e74c3c;">多边形</span></div>
+            <h3 class="title">多边形及其内角和</h3>
+            <p class="content">
+                <strong>多边形内角和公式：</strong>n边形的内角和等于(n-2)×180°<br>
+                <strong>多边形外角和：</strong>任意多边形的外角和都等于360°<br>
+                <strong>正多边形：</strong>各边相等、各角也相等的多边形
+            </p>
+            <div class="formula-box">内角和 = (n-2) × 180°<br>外角和 = 360°<br>正n边形每个内角 = (n-2) × 180° / n</div>
+        </div>
+
+        <div class="prev-next-nav">
+            <a href="#upper" class="prev-btn">← 返回上册</a>
+            <a href="#ch12" class="next-btn">下一章 →</a>
+        </div>
+    </div>
+</section>
+
+<!-- 第十二章 全等三角形 -->
+<section id="ch12" class="page-section">
+    <div class="header-nav" style="background: #2980b9;">
+        <a href="#upper" class="back-link">← 返回上册</a>
+        <div class="subtitle">八年级上册</div>
+        <h2>第十二章 全等三角形</h2>
+    </div>
+    <div class="container">
+        <div class="knowledge-map">
+            <h3>本章知识脉络</h3>
+            <div class="map-item"><div class="map-num" style="background: #3498db;">1</div><div class="map-content" style="background: #ebf5fb; border-left: 3px solid #3498db;">全等三角形</div></div>
+            <div class="map-arrow">↓</div>
+            <div class="map-item"><div class="map-num" style="background: #5dade2;">2</div><div class="map-content" style="background: #ebf5fb; border-left: 3px solid #5dade2;">三角形全等的判定</div></div>
+            <div class="map-arrow">↓</div>
+            <div class="map-item"><div class="map-num" style="background: #85c1e9;">3</div><div class="map-content" style="background: #ebf5fb; border-left: 3px solid #85c1e9;">角的平分线的性质</div></div>
+        </div>
+
+        <div class="knowledge-card">
+            <div class="card-header"><span class="tag" style="background: #3498db;">核心概念</span></div>
+            <h3 class="title">全等三角形</h3>
+            <p class="content">
+                <strong>全等形：</strong>能够完全重合的两个图形<br>
+                <strong>全等三角形：</strong>能够完全重合的两个三角形<br>
+                <strong>对应顶点、对应边、对应角：</strong>重合的顶点、边、角<br>
+                <strong>性质：</strong>全等三角形的对应边相等，对应角相等
+            </p>
+        </div>
+
+        <div class="knowledge-card">
+            <div class="card-header"><span class="tag" style="background: #e67e22;">判定定理</span></div>
+            <h3 class="title">三角形全等的判定</h3>
+            <p class="content">
+                <strong>SSS（边边边）：</strong>三边分别相等的两个三角形全等<br>
+                <strong>SAS（边角边）：</strong>两边和它们的夹角分别相等的两个三角形全等<br>
+                <strong>ASA（角边角）：</strong>两角和它们的夹边分别相等的两个三角形全等<br>
+                <strong>AAS（角角边）：</strong>两角和其中一个角的对边分别相等的两个三角形全等<br>
+                <strong>HL（斜边、直角边）：</strong>斜边和一条直角边分别相等的两个直角三角形全等
+            </p>
+        </div>
+
+        <div class="knowledge-card">
+            <div class="card-header"><span class="tag" style="background: #27ae60;">重要性质</span></div>
+            <h3 class="title">角的平分线的性质</h3>
+            <p class="content">
+                <strong>性质定理：</strong>角的平分线上的点到角的两边的距离相等<br>
+                <strong>判定定理：</strong>角的内部到角的两边的距离相等的点在角的平分线上
+            </p>
+        </div>
+
+        <div class="prev-next-nav">
+            <a href="#ch11" class="prev-btn">← 上一章</a>
+            <a href="#ch13" class="next-btn">下一章 →</a>
+        </div>
+    </div>
+</section>
+
+<!-- 第十七章 勾股定理 -->
+<section id="ch17" class="page-section">
+    <div class="header-nav" style="background: #27ae60;">
+        <a href="#lower" class="back-link">← 返回下册</a>
+        <div class="subtitle">八年级下册</div>
+        <h2>第十七章 勾股定理</h2>
+    </div>
+    <div class="container">
+        <div class="knowledge-map">
+            <h3>本章知识脉络</h3>
+            <div class="map-item"><div class="map-num" style="background: #27ae60;">1</div><div class="map-content" style="background: #eafaf1; border-left: 3px solid #27ae60;">勾股定理</div></div>
+            <div class="map-arrow">↓</div>
+            <div class="map-item"><div class="map-num" style="background: #52be80;">2</div><div class="map-content" style="background: #eafaf1; border-left: 3px solid #52be80;">勾股定理的逆定理</div></div>
+            <div class="map-arrow">↓</div>
+            <div class="map-item"><div class="map-num" style="background: #7dcea0;">3</div><div class="map-content" style="background: #eafaf1; border-left: 3px solid #7dcea0;">勾股数</div></div>
+        </div>
+
+        <div class="knowledge-card">
+            <div class="card-header"><span class="tag" style="background: #e67e22;">核心定理</span></div>
+            <h3 class="title">勾股定理</h3>
+            <p class="content">
+                <strong>内容：</strong>如果直角三角形的两条直角边长分别为a、b，斜边长为c，那么a² + b² = c²<br>
+                <strong>应用：</strong>已知两边求第三边
+            </p>
+            <div class="formula-box">a² + b² = c²<br>（a、b为直角边，c为斜边）</div>
+        </div>
+
+        <div class="knowledge-card">
+            <div class="card-header"><span class="tag" style="background: #27ae60;">逆定理</span></div>
+            <h3 class="title">勾股定理的逆定理</h3>
+            <p class="content">
+                <strong>内容：</strong>如果三角形的三边长a、b、c满足a² + b² = c²，那么这个三角形是直角三角形<br>
+                <strong>用途：</strong>判断一个三角形是否为直角三角形
+            </p>
+        </div>
+
+        <div class="knowledge-card">
+            <div class="card-header"><span class="tag" style="background: #3498db;">重要概念</span></div>
+            <h3 class="title">勾股数</h3>
+            <p class="content">
+                <strong>定义：</strong>能够构成直角三角形三边长的三个正整数<br>
+                <strong>常见勾股数：</strong><br>
+                3, 4, 5（及其倍数：6,8,10；9,12,15等）<br>
+                5, 12, 13<br>
+                8, 15, 17<br>
+                7, 24, 25
+            </p>
+        </div>
+
+        <div class="prev-next-nav">
+            <a href="#ch16" class="prev-btn">← 上一章</a>
+            <a href="#ch18" class="next-btn">下一章 →</a>
+        </div>
+    </div>
+</section>
+
+<!-- 公式速查页面 -->
+<section id="formulas" class="page-section">
+    <div class="header-nav bg-purple">
+        <a href="#home" class="back-link">← 返回首页</a>
+        <h2>八年级公式速查</h2>
+    </div>
+    <div class="container">
+        <div class="formula-list">
+            <h3 class="text-blue" style="border-color: #3498db;">三角形相关</h3>
+            <div class="formula-item border-blue" style="background: #ebf5fb;"><div class="name">三角形内角和</div><div class="expr">∠A + ∠B + ∠C = 180°</div></div>
+            <div class="formula-item border-blue" style="background: #ebf5fb;"><div class="name">三角形外角性质</div><div class="expr">外角 = 不相邻两内角之和</div></div>
+            <div class="formula-item border-blue" style="background: #ebf5fb;"><div class="name">三边关系</div><div class="expr">a + b > c（两边之和大于第三边）</div></div>
+            <div class="formula-item border-blue" style="background: #ebf5fb;"><div class="name">多边形内角和</div><div class="expr">(n-2) × 180°</div></div>
+            <div class="formula-item border-blue" style="background: #ebf5fb;"><div class="name">多边形外角和</div><div class="expr">360°</div></div>
+        </div>
+
+        <div class="formula-list">
+            <h3 class="text-green" style="border-color: #27ae60;">勾股定理</h3>
+            <div class="formula-item border-green" style="background: #eafaf1;"><div class="name">勾股定理</div><div class="expr">a² + b² = c²</div></div>
+        </div>
+
+        <div class="formula-list">
+            <h3 class="text-purple" style="border-color: #9b59b6;">乘法公式</h3>
+            <div class="formula-item border-purple" style="background: #f5eef8;"><div class="name">平方差公式</div><div class="expr">a² - b² = (a+b)(a-b)</div></div>
+            <div class="formula-item border-purple" style="background: #f5eef8;"><div class="name">完全平方公式</div><div class="expr">(a±b)² = a² ± 2ab + b²</div></div>
+        </div>
+
+        <div class="prev-next-nav">
+            <a href="#home" class="prev-btn">← 返回首页</a>
+        </div>
+    </div>
+</section>
+
+</body>
+</html>

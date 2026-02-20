@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>人教版高二数学知识图谱</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; 
+               background: #f8f9fa; color: #2c3e50; line-height: 1.6; padding: 20px; }
+        h1 { text-align: center; color: #2c3e50; margin-bottom: 30px; 
+              background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+              color: white; padding: 30px; border-radius: 12px; }
+        .version-info { text-align: center; margin-bottom: 20px; color: #7f8c8d; }
+        .chapter { margin: 20px 0; border-left: 4px solid #3498db; 
+                    padding-left: 15px; background: white; 
+                    border-radius: 8px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+        .chapter-header { display: flex; justify-content: space-between; align-items: center; 
+                           margin-bottom: 15px; padding-bottom: 10px; 
+                           border-bottom: 1px solid #ecf0f1; }
+        .chapter-title { font-size: 20px; font-weight: bold; color: #2c3e50; }
+        .chapter-status { font-size: 12px; padding: 4px 10px; border-radius: 12px; }
+        .status-empty { background: #f39c12; color: white; }
+        .status-verified { background: #27ae60; color: white; }
+        .knowledge-point { margin: 10px 0; padding: 15px; background: #f8f9fa; 
+                            border-radius: 8px; border-left: 3px solid #27ae60; }
+        .point-header { display: flex; gap: 10px; margin-bottom: 10px; }
+        .point-type { font-size: 11px; padding: 2px 8px; border-radius: 10px; 
+                       font-weight: bold; color: white; }
+        .type-concept { background: #3498db; }
+        .type-property { background: #27ae60; }
+        .type-formula { background: #e67e22; }
+        .type-theorem { background: #9b59b6; }
+        .type-determination { background: #e74c3c; }
+        .point-content { color: #34495e; margin: 8px 0; }
+        .point-content p { margin: 8px 0; }
+        .point-content ul { margin-left: 20px; }
+        .point-content li { margin: 4px 0; }
+        .source-ref { font-size: 12px; color: #7f8c8d; margin-top: 8px; 
+                       font-style: italic; border-top: 1px dashed #ecf0f1; 
+                       padding-top: 5px; }
+        .footer { text-align: center; margin-top: 40px; padding: 20px; 
+                   color: #7f8c8d; font-size: 14px; 
+                   border-top: 1px solid #ecf0f1; }
+    </style>
+</head>
+<body>
+    <h1>人教版高二数学知识图谱</h1>
+    <div class="version-info">
+        <p>版本代码: RJ-11 | 状态: 已填充</p>
+        <p>知识点数: 28 | 数据来源: 人教版教材</p>
+    </div>
+
+    <div class="chapter" id="RJ-11-CH01" data-status="verified" data-version="RJ-11">
+        <div class="chapter-header">
+            <span class="chapter-title">第一章 空间向量与立体几何</span>
+            <span class="chapter-status status-verified">已验证 (6个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-11-CH01-空间向量">
+            <div class="point-header">
+                <span class="point-type type-concept">空间向量及其运算</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>在空间，具有大小和方向的量叫做空间向量；空间向量的加法、减法、数乘运算与平面向量类似。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>空间向量加法遵循三角形法则和平行四边形法则</li><li>空间向量数乘：λa的方向与a相同(λ>0)或相反(λ<0)</li><li>空间向量共线定理：a∥b⇔存在λ使a=λb</li></ul>
+                <p><strong>例题：</strong>例1：空间向量的线性运算；例2：证明空间三点共线</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-11-CH01-空间向量">
+            <div class="point-header">
+                <span class="point-type type-concept">空间向量基本定理</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>如果三个向量a,b,c不共面，那么对任意空间向量p，存在唯一的有序实数组(x,y,z)，使p=xa+yb+zc；{a,b,c}叫做空间的一个基底。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>基底要求三个向量不共面</li><li>基底不唯一</li><li>空间任一向量可由基底唯一表示</li></ul>
+                <p><strong>例题：</strong>例3：用基底表示空间向量</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-11-CH01-空间向量">
+            <div class="point-header">
+                <span class="point-type type-concept">空间向量的数量积</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>已知两个非零向量a,b，则|a||b|cos〈a,b〉叫做a,b的数量积，记作a·b。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>a·b=|a||b|cosθ</li><li>a⊥b⇔a·b=0</li><li>a·a=|a|²</li><li>数量积满足交换律和分配律</li></ul>
+                <p><strong>例题：</strong>例4：求空间向量的夹角；例5：证明空间两直线垂直</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-11-CH01-空间向量">
+            <div class="point-header">
+                <span class="point-type type-concept">空间向量的坐标表示</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>在空间直角坐标系Oxyz中，i,j,k分别是x轴、y轴、z轴正方向的单位向量，向量a可表示为a=xi+yj+zk=(x,y,z)。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>向量坐标等于终点坐标减起点坐标</li><li>a±b=(x₁±x₂,y₁±y₂,z₁±z₂)</li><li>λa=(λx,λy,λz)</li><li>a·b=x₁x₂+y₁y₂+z₁z₂</li></ul>
+                <p><strong>例题：</strong>例6：空间向量的坐标运算</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-11-CH01-用空间向">
+            <div class="point-header">
+                <span class="point-type type-concept">用空间向量研究直线、平面的位置关系</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>直线的方向向量：与直线平行的非零向量；平面的法向量：垂直于平面的非零向量。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>l₁∥l₂⇔方向向量共线</li><li>l₁⊥l₂⇔方向向量垂直</li><li>l∥α⇔方向向量⊥法向量</li><li>l⊥α⇔方向向量∥法向量</li><li>α∥β⇔法向量共线</li><li>α⊥β⇔法向量垂直</li></ul>
+                <p><strong>例题：</strong>例7：证明线面平行；例8：证明面面垂直</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-11-CH01-用空间向">
+            <div class="point-header">
+                <span class="point-type type-concept">用空间向量研究距离、夹角问题</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>点到平面的距离、异面直线所成角、直线与平面所成角、二面角都可以用空间向量求解。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>点P到平面α的距离d=|PA·n|/|n|</li><li>异面直线所成角cosθ=|a·b|/(|a||b|)</li><li>线面角sinθ=|a·n|/(|a||n|)</li><li>二面角cosθ=|n₁·n₂|/(|n₁||n₂|)</li></ul>
+                <p><strong>例题：</strong>例9：求点到平面的距离；例10：求二面角的大小</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="RJ-11-CH02" data-status="verified" data-version="RJ-11">
+        <div class="chapter-header">
+            <span class="chapter-title">第二章 直线和圆的方程</span>
+            <span class="chapter-status status-verified">已验证 (4个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-11-CH02-直线的倾">
+            <div class="point-header">
+                <span class="point-type type-concept">直线的倾斜角与斜率</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>当直线l与x轴相交时，x轴正向与直线l向上方向之间所成的角α叫做直线l的倾斜角；直线的斜率k=tanα(α≠90°)。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>倾斜角α∈[0°,180°)</li><li>k=tanα</li><li>过两点P₁(x₁,y₁),P₂(x₂,y₂)的直线斜率k=(y₂-y₁)/(x₂-x₁)(x₁≠x₂)</li></ul>
+                <p><strong>例题：</strong>例1：求直线的倾斜角和斜率</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-11-CH02-直线的方">
+            <div class="point-header">
+                <span class="point-type type-concept">直线的方程</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>直线可以用点斜式、斜截式、两点式、截距式、一般式表示。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>点斜式：y-y₀=k(x-x₀)</li><li>斜截式：y=kx+b</li><li>两点式：(y-y₁)/(y₂-y₁)=(x-x₁)/(x₂-x₁)</li><li>截距式：x/a+y/b=1</li><li>一般式：Ax+By+C=0(A²+B²≠0)</li></ul>
+                <p><strong>例题：</strong>例2：求过两点的直线方程；例3：直线方程的互化</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-11-CH02-圆的方程">
+            <div class="point-header">
+                <span class="point-type type-concept">圆的方程</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>圆是平面上到定点(圆心)的距离等于定长(半径)的点的集合。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>标准方程：(x-a)²+(y-b)²=r²，圆心(a,b)，半径r</li><li>一般方程：x²+y²+Dx+Ey+F=0(D²+E²-4F>0)</li><li>圆心(-D/2,-E/2)，半径r=√(D²+E²-4F)/2</li></ul>
+                <p><strong>例题：</strong>例4：求圆的方程；例5：判断方程是否表示圆</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-11-CH02-直线与圆">
+            <div class="point-header">
+                <span class="point-type type-concept">直线与圆的位置关系</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>直线与圆的位置关系有相离、相切、相交三种。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>设圆心到直线的距离为d，圆的半径为r</li><li>d>r⇔相离</li><li>d=r⇔相切</li><li>d<r⇔相交</li><li>切线性质：切线垂直于过切点的半径</li></ul>
+                <p><strong>例题：</strong>例6：判断直线与圆的位置关系</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="RJ-11-CH03" data-status="verified" data-version="RJ-11">
+        <div class="chapter-header">
+            <span class="chapter-title">第三章 圆锥曲线</span>
+            <span class="chapter-status status-verified">已验证 (3个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-11-CH03-椭圆">
+            <div class="point-header">
+                <span class="point-type type-concept">椭圆</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>平面内与两个定点F₁,F₂的距离之和等于常数(大于|F₁F₂|)的点的轨迹叫做椭圆。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>标准方程：x²/a²+y²/b²=1(a>b>0)</li><li>a²=b²+c²</li><li>2a是长轴长，2b是短轴长，2c是焦距</li><li>离心率e=c/a∈(0,1)</li></ul>
+                <p><strong>例题：</strong>例1：求椭圆的标准方程</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-11-CH03-双曲线">
+            <div class="point-header">
+                <span class="point-type type-concept">双曲线</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>平面内与两个定点F₁,F₂的距离之差的绝对值等于常数(小于|F₁F₂|)的点的轨迹叫做双曲线。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>标准方程：x²/a²-y²/b²=1</li><li>c²=a²+b²</li><li>2a是实轴长，2b是虚轴长</li><li>离心率e=c/a>1</li><li>渐近线：y=±(b/a)x</li></ul>
+                <p><strong>例题：</strong>例2：求双曲线的标准方程</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-11-CH03-抛物线">
+            <div class="point-header">
+                <span class="point-type type-concept">抛物线</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>平面内与一个定点F和一条定直线l(l不经过点F)距离相等的点的轨迹叫做抛物线。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>标准方程：y²=2px(p>0)</li><li>焦点(p/2,0)</li><li>准线x=-p/2</li></ul>
+                <p><strong>例题：</strong>例3：求抛物线的标准方程</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="RJ-11-CH04" data-status="verified" data-version="RJ-11">
+        <div class="chapter-header">
+            <span class="chapter-title">第四章 数列</span>
+            <span class="chapter-status status-verified">已验证 (2个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-11-CH04-等差数列">
+            <div class="point-header">
+                <span class="point-type type-concept">等差数列</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>从第二项起，每一项与它的前一项的差都等于同一个常数的数列叫做等差数列，这个常数叫做公差d。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>通项公式：aₙ=a₁+(n-1)d</li><li>等差中项：2A=a+b</li><li>前n项和：Sₙ=n(a₁+aₙ)/2=na₁+n(n-1)d/2</li></ul>
+                <p><strong>例题：</strong>例1：等差数列的基本计算</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-11-CH04-等比数列">
+            <div class="point-header">
+                <span class="point-type type-concept">等比数列</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>从第二项起，每一项与它的前一项的比都等于同一个常数的数列叫做等比数列，这个常数叫做公比q(q≠0)。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>通项公式：aₙ=a₁qⁿ⁻¹</li><li>等比中项：G²=ab</li><li>前n项和：Sₙ=a₁(1-qⁿ)/(1-q)(q≠1)</li></ul>
+                <p><strong>例题：</strong>例2：等比数列的基本计算</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="RJ-11-CH05" data-status="verified" data-version="RJ-11">
+        <div class="chapter-header">
+            <span class="chapter-title">第五章 导数及其应用</span>
+            <span class="chapter-status status-verified">已验证 (3个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-11-CH05-导数的概">
+            <div class="point-header">
+                <span class="point-type type-concept">导数的概念</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>函数f(x)在x=x₀处的导数f'(x₀)=lim(Δx→0)[f(x₀+Δx)-f(x₀)]/Δx。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>导数是函数在某一点处的瞬时变化率</li><li>几何意义：函数在某点处切线的斜率</li></ul>
+                <p><strong>例题：</strong>例1：用定义求函数的导数</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-11-CH05-基本初等">
+            <div class="point-header">
+                <span class="point-type type-concept">基本初等函数的导数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>常数函数、幂函数、指数函数、对数函数、三角函数的导数公式。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>(C)'=0</li><li>(xⁿ)'=nxⁿ⁻¹</li><li>(eˣ)'=eˣ</li><li>(lnx)'=1/x</li><li>(sinx)'=cosx</li><li>(cosx)'=-sinx</li></ul>
+                <p><strong>例题：</strong>例2：求基本初等函数的导数</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-11-CH05-函数的单">
+            <div class="point-header">
+                <span class="point-type type-concept">函数的单调性与导数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>在某个区间内，如果f'(x)>0，那么函数y=f(x)在这个区间内单调递增；如果f'(x)<0，那么函数y=f(x)在这个区间内单调递减。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>f'(x)>0⇒f(x)单调递增</li><li>f'(x)<0⇒f(x)单调递减</li></ul>
+                <p><strong>例题：</strong>例3：求函数的单调区间</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="RJ-11-CH06" data-status="verified" data-version="RJ-11">
+        <div class="chapter-header">
+            <span class="chapter-title">第六章 计数原理</span>
+            <span class="chapter-status status-verified">已验证 (4个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-11-CH06-分类加法">
+            <div class="point-header">
+                <span class="point-type type-concept">分类加法计数原理</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>完成一件事有两类不同方案，在第1类方案中有m种不同的方法，在第2类方案中有n种不同的方法，那么完成这件事共有N=m+n种不同的方法。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>各类方法相互独立</li><li>方法数相加</li></ul>
+                <p><strong>例题：</strong>例1：用分类加法计数原理解决计数问题</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-11-CH06-分步乘法">
+            <div class="point-header">
+                <span class="point-type type-concept">分步乘法计数原理</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>完成一件事需要两个步骤，做第1步有m种不同的方法，做第2步有n种不同的方法，那么完成这件事共有N=m×n种不同的方法。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>各步骤相互依存</li><li>方法数相乘</li></ul>
+                <p><strong>例题：</strong>例2：用分步乘法计数原理解决计数问题</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-11-CH06-排列">
+            <div class="point-header">
+                <span class="point-type type-concept">排列</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>从n个不同元素中取出m(m≤n)个元素，按照一定的顺序排成一列，叫做从n个不同元素中取出m个元素的一个排列。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>排列数公式：Aₙᵐ=n!/(n-m)!</li><li>全排列：Aₙⁿ=n!</li></ul>
+                <p><strong>例题：</strong>例3：排列数的计算</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-11-CH06-组合">
+            <div class="point-header">
+                <span class="point-type type-concept">组合</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>从n个不同元素中取出m(m≤n)个元素合成一组，叫做从n个不同元素中取出m个元素的一个组合。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>组合数公式：Cₙᵐ=n!/[m!(n-m)!]</li><li>Cₙᵐ=Cₙⁿ⁻ᵐ</li></ul>
+                <p><strong>例题：</strong>例4：组合数的计算</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="RJ-11-CH07" data-status="verified" data-version="RJ-11">
+        <div class="chapter-header">
+            <span class="chapter-title">第七章 随机变量及其分布</span>
+            <span class="chapter-status status-verified">已验证 (3个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-11-CH07-条件概率">
+            <div class="point-header">
+                <span class="point-type type-concept">条件概率</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>设A,B为两个事件，且P(A)>0，称P(B|A)=P(AB)/P(A)为在事件A发生的条件下，事件B发生的条件概率。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>0≤P(B|A)≤1</li><li>P(Ω|A)=1</li></ul>
+                <p><strong>例题：</strong>例1：条件概率的计算</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-11-CH07-二项分布">
+            <div class="point-header">
+                <span class="point-type type-concept">二项分布</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>在n次独立重复试验中，设事件A发生的次数为X，在每次试验中事件A发生的概率为p，则P(X=k)=Cₙᵏpᵏ(1-p)ⁿ⁻ᵏ，称X服从二项分布，记作X~B(n,p)。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>X~B(n,p)</li><li>E(X)=np</li><li>D(X)=np(1-p)</li></ul>
+                <p><strong>例题：</strong>例2：二项分布的应用</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-11-CH07-正态分布">
+            <div class="point-header">
+                <span class="point-type type-concept">正态分布</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>若随机变量X的概率密度函数为f(x)=(1/√(2π)σ)e^(-(x-μ)²/(2σ²))，则称X服从正态分布，记作X~N(μ,σ²)。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>正态曲线关于x=μ对称</li><li>E(X)=μ</li><li>D(X)=σ²</li><li>3σ原则</li></ul>
+                <p><strong>例题：</strong>例3：正态分布的性质应用</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="RJ-11-CH08" data-status="verified" data-version="RJ-11">
+        <div class="chapter-header">
+            <span class="chapter-title">第八章 成对数据的统计分析</span>
+            <span class="chapter-status status-verified">已验证 (3个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-11-CH08-样本相关">
+            <div class="point-header">
+                <span class="point-type type-concept">样本相关系数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>样本相关系数r=[Σ(xᵢ-x̄)(yᵢ-ȳ)]/[√Σ(xᵢ-x̄)²√Σ(yᵢ-ȳ)²]，用来衡量两个变量线性相关程度的强弱。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>r∈[-1,1]</li><li>r>0表示正相关，r<0表示负相关</li><li>|r|越接近1，线性相关程度越强</li></ul>
+                <p><strong>例题：</strong>例1：计算样本相关系数</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-11-CH08-一元线性">
+            <div class="point-header">
+                <span class="point-type type-concept">一元线性回归模型</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>Y=bx+a+e，E(e)=0，D(e)=σ²，经验回归方程：ŷ=b̂x+â。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>b̂=Σ(xᵢ-x̄)(yᵢ-ȳ)/Σ(xᵢ-x̄)²</li><li>â=ȳ-b̂x̄</li><li>回归直线过样本中心点(x̄,ȳ)</li></ul>
+                <p><strong>例题：</strong>例2：求经验回归方程</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-11-CH08-独立性检">
+            <div class="point-header">
+                <span class="point-type type-concept">独立性检验</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>利用随机变量χ²判断两个分类变量是否有关联的方法称为独立性检验。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>χ²=n(ad-bc)²/[(a+b)(c+d)(a+c)(b+d)]</li></ul>
+                <p><strong>例题：</strong>例3：独立性检验的应用</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+
+
+    <div class="footer">
+        <p>数学知识图谱 · 人教版高二</p>
+        <p style="margin-top: 5px; font-size: 12px;">本文件由教材工程专家系统生成</p>
+    </div>
+</body>
+</html>

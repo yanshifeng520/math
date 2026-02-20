@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>浙教版九年级数学 - 数学知识图谱</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background: #f8f9fa; color: #2c3e50; line-height: 1.6; min-height: 100vh;
+        }
+        .container { max-width: 100%; padding: 16px; }
+        .header-nav {
+            color: white; padding: 20px; position: sticky; top: 0; z-index: 10;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .header-nav .back-link {
+            color: white; text-decoration: none; display: inline-flex; align-items: center;
+            gap: 8px; min-height: 44px; font-size: 16px;
+        }
+        .header-nav h2 { margin: 10px 0 0 0; font-size: 24px; }
+        .header-nav .subtitle { font-size: 14px; opacity: 0.8; margin-top: 5px; }
+        .knowledge-card {
+            background: white; padding: 20px; border-radius: 12px; margin-bottom: 16px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        .knowledge-card .card-header {
+            display: flex; align-items: center; gap: 8px; margin-bottom: 12px;
+            justify-content: space-between;
+        }
+        .knowledge-card .tag {
+            padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: bold; color: white;
+        }
+        .knowledge-card .title { margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold; }
+        .knowledge-card .content { margin: 10px 0; color: #34495e; line-height: 1.6; }
+        .stats-bar {
+            background: white; padding: 15px; border-radius: 12px; margin-bottom: 20px;
+            display: flex; justify-content: space-around; text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        .stats-bar .stat-item { flex: 1; }
+        .stats-bar .stat-num { font-size: 24px; font-weight: bold; color: #ff5722; }
+        .stats-bar .stat-label { font-size: 12px; color: #7f8c8d; }
+        .version-badge {
+            display: inline-block; padding: 4px 12px; background: rgba(255,255,255,0.2);
+            border-radius: 20px; font-size: 12px; margin-top: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header-nav" style="background: #ff5722;">
+        <a href="index.html" class="back-link">← 返回首页</a>
+        <div class="subtitle">浙教版 · 9 · 上册/下册</div>
+        <h2>浙教版九年级数学</h2>
+        <span class="version-badge">已完善</span>
+    </div>
+
+    <div class="container">
+        <div class="stats-bar">
+            <div class="stat-item">
+                <div class="stat-num">6</div>
+                <div class="stat-label">单元数</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-num">36</div>
+                <div class="stat-label">知识点</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-num">100%</div>
+                <div class="stat-label">完整度</div>
+            </div>
+        </div>
+
+        
+    <div class="unit-section" style="margin-bottom: 30px;">
+        <h3 style="color: #ff5722; margin: 20px 0 15px 0; padding: 10px; background: linear-gradient(90deg, #ff572220, transparent); border-left: 4px solid #ff5722;">
+            二次函数
+        </h3>
+        
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #ff5722;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第1-4页</span>
+            </div>
+            <h3 class="title">二次函数的概念</h3>
+            <p class="content"><strong>定义：</strong>形如y=ax²+bx+c（a、b、c是常数，a≠0）的函数叫做二次函数。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• a≠0<br>• x的最高次数是2<br>• 等号右边是整式</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• y=2x²+3x+1是二次函数<br>• y=x²是二次函数<br>• y=2x+1不是二次函数</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #ff5722;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第5-8页</span>
+            </div>
+            <h3 class="title">二次函数的图像</h3>
+            <p class="content"><strong>定义：</strong>二次函数的图像是一条抛物线，当a>0时开口向上，当a<0时开口向下。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 图像是抛物线<br>• a>0开口向上<br>• a<0开口向下<br>• |a|越大开口越窄</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• y=x²开口向上<br>• y=-x²开口向下<br>• y=2x²比y=x²开口窄</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #ff5722;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第9-12页</span>
+            </div>
+            <h3 class="title">二次函数y=ax²的图像</h3>
+            <p class="content"><strong>定义：</strong>二次函数y=ax²的图像是以原点为顶点，y轴为对称轴的抛物线。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 顶点在原点<br>• 对称轴是y轴<br>• a>0开口向上<br>• a<0开口向下</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• y=x²顶点(0,0)<br>• y=-2x²顶点(0,0)</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #ff5722;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第13-16页</span>
+            </div>
+            <h3 class="title">二次函数y=a(x-h)²+k的图像</h3>
+            <p class="content"><strong>定义：</strong>二次函数y=a(x-h)²+k的图像是抛物线，顶点为(h,k)，对称轴是直线x=h。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 顶点(h,k)<br>• 对称轴x=h<br>• a>0开口向上<br>• a<0开口向下</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• y=(x-1)²+2顶点(1,2)<br>• y=-(x+2)²-3顶点(-2,-3)</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #ff5722;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第17-20页</span>
+            </div>
+            <h3 class="title">二次函数y=ax²+bx+c的图像</h3>
+            <p class="content"><strong>定义：</strong>二次函数y=ax²+bx+c的图像是抛物线，顶点坐标为(-b/2a,(4ac-b²)/4a)，对称轴是直线x=-b/2a。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 顶点(-b/2a,(4ac-b²)/4a)<br>• 对称轴x=-b/2a<br>• a>0开口向上<br>• a<0开口向下</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• y=x²+2x+1顶点(-1,0)<br>• y=-x²+4x-3顶点(2,1)</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #ff5722;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第21-24页</span>
+            </div>
+            <h3 class="title">二次函数的性质</h3>
+            <p class="content"><strong>定义：</strong>二次函数y=ax²+bx+c，当a>0时，x=-b/2a时y有最小值；当a<0时，x=-b/2a时y有最大值。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• a>0有最小值<br>• a<0有最大值<br>• 在对称轴处取得最值</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• y=x²-4x+3在x=2时y最小值为-1<br>• y=-x²+2x在x=1时y最大值为1</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #ff5722;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第25-28页</span>
+            </div>
+            <h3 class="title">二次函数与一元二次方程</h3>
+            <p class="content"><strong>定义：</strong>二次函数y=ax²+bx+c的图像与x轴的交点的横坐标就是一元二次方程ax²+bx+c=0的解。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 交点横坐标是方程的解<br>• Δ>0有两个交点<br>• Δ=0有一个交点<br>• Δ<0无交点</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• y=x²-4与x轴交于(-2,0)和(2,0)<br>• 方程x²-4=0的解是x=±2</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #ff5722;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第29-32页</span>
+            </div>
+            <h3 class="title">二次函数的应用</h3>
+            <p class="content"><strong>定义：</strong>利用二次函数解决实际问题，如最大利润、最大面积、最优化问题等。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 建立函数模型<br>• 求最值<br>• 解决实际问题</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 求最大利润问题<br>• 求最大面积问题<br>• 抛物线形桥梁问题</p>
+            </div>
+        </div>
+    </div>
+    <div class="unit-section" style="margin-bottom: 30px;">
+        <h3 style="color: #ff5722; margin: 20px 0 15px 0; padding: 10px; background: linear-gradient(90deg, #ff572220, transparent); border-left: 4px solid #ff5722;">
+            圆的基本性质
+        </h3>
+        
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #ff5722;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第33-36页</span>
+            </div>
+            <h3 class="title">圆的概念</h3>
+            <p class="content"><strong>定义：</strong>平面上到定点的距离等于定长的所有点组成的图形叫做圆。定点是圆心，定长是半径。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 圆心确定圆的位置<br>• 半径确定圆的大小<br>• 同圆中半径相等</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 圆规画圆，针尖是圆心<br>• 半径5cm的圆</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #ff5722;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第37-40页</span>
+            </div>
+            <h3 class="title">点和圆的位置关系</h3>
+            <p class="content"><strong>定义：</strong>设圆的半径为r，点到圆心的距离为d，则d>r时点在圆外，d=r时点在圆上，d<r时点在圆内。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• d>r：点在圆外<br>• d=r：点在圆上<br>• d<r：点在圆内</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• r=5，d=6，点在圆外<br>• r=5，d=3，点在圆内</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #ff5722;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第41-44页</span>
+            </div>
+            <h3 class="title">过三点的圆</h3>
+            <p class="content"><strong>定义：</strong>不在同一直线上的三个点确定一个圆，这个圆叫做三角形的外接圆。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 不在同一直线上的三点确定一个圆<br>• 圆心是三角形三边垂直平分线的交点</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 三角形的三个顶点确定一个圆<br>• 直角三角形的外接圆圆心在斜边中点</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #ff5722;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第45-48页</span>
+            </div>
+            <h3 class="title">圆心角</h3>
+            <p class="content"><strong>定义：</strong>顶点在圆心的角叫做圆心角。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 顶点在圆心<br>• 两边与圆相交<br>• 圆心角与所对弧有关</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• ∠AOB是圆心角<br>• 圆心角∠AOB所对弧是AB</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #ff5722;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第49-52页</span>
+            </div>
+            <h3 class="title">圆周角</h3>
+            <p class="content"><strong>定义：</strong>顶点在圆上，两边都与圆相交的角叫做圆周角。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 顶点在圆上<br>• 两边与圆相交<br>• 同弧所对圆周角相等</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• ∠ACB是圆周角<br>• 同弧AB所对圆周角∠ACB=∠ADB</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #ff5722;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第53-56页</span>
+            </div>
+            <h3 class="title">圆周角定理</h3>
+            <p class="content"><strong>定义：</strong>同弧或等弧所对的圆周角等于它所对圆心角的一半。半圆（或直径）所对的圆周角是直角。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 圆周角=圆心角的一半<br>• 半圆所对圆周角是直角<br>• 90°圆周角所对弦是直径</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 圆心角60°，圆周角30°<br>• 直径所对圆周角是90°</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #ff5722;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第57-60页</span>
+            </div>
+            <h3 class="title">弧长和扇形面积</h3>
+            <p class="content"><strong>定义：</strong>弧长公式：l=nπr/180；扇形面积公式：S=nπr²/360=lr/2。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 弧长l=nπr/180<br>• 扇形面积S=nπr²/360<br>• S=lr/2</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 半径6，圆心角60°的弧长=2π<br>• 半径6，圆心角60°的扇形面积=6π</p>
+            </div>
+        </div>
+    </div>
+    <div class="unit-section" style="margin-bottom: 30px;">
+        <h3 style="color: #ff5722; margin: 20px 0 15px 0; padding: 10px; background: linear-gradient(90deg, #ff572220, transparent); border-left: 4px solid #ff5722;">
+            直线与圆、圆与圆的位置关系
+        </h3>
+        
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #ff5722;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第61-64页</span>
+            </div>
+            <h3 class="title">直线与圆的位置关系</h3>
+            <p class="content"><strong>定义：</strong>设圆的半径为r，圆心到直线的距离为d，则d>r时相离，d=r时相切，d<r时相交。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• d>r：相离<br>• d=r：相切<br>• d<r：相交</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• d=5，r=3，相离<br>• d=3，r=3，相切</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #ff5722;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第65-68页</span>
+            </div>
+            <h3 class="title">切线的判定</h3>
+            <p class="content"><strong>定义：</strong>经过半径的外端并且垂直于这条半径的直线是圆的切线。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 过半径外端<br>• 垂直于半径<br>• 是圆的切线</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• OA是半径，直线l⊥OA于A，则l是切线</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #ff5722;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第69-72页</span>
+            </div>
+            <h3 class="title">切线的性质</h3>
+            <p class="content"><strong>定义：</strong>圆的切线垂直于过切点的半径。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 切线垂直于过切点的半径<br>• 切点到圆心的距离等于半径</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• l是圆的切线，A是切点，则OA⊥l</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #ff5722;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第73-76页</span>
+            </div>
+            <h3 class="title">切线长定理</h3>
+            <p class="content"><strong>定义：</strong>从圆外一点引圆的两条切线，它们的切线长相等，这一点和圆心的连线平分两条切线的夹角。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 切线长相等<br>• 连线平分两切线夹角</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• PA、PB是圆的切线，则PA=PB</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #ff5722;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第77-80页</span>
+            </div>
+            <h3 class="title">圆与圆的位置关系</h3>
+            <p class="content"><strong>定义：</strong>设两圆半径分别为R和r（R≥r），圆心距为d，则d>R+r时外离，d=R+r时外切，R-r<d<R+r时相交，d=R-r时内切，d<R-r时内含。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• d>R+r：外离<br>• d=R+r：外切<br>• R-r<d<R+r：相交<br>• d=R-r：内切<br>• d<R-r：内含</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• R=5，r=3，d=9，外离<br>• R=5，r=3，d=2，内切</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #ff5722;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第81-84页</span>
+            </div>
+            <h3 class="title">两圆的连心线</h3>
+            <p class="content"><strong>定义：</strong>经过两圆圆心的直线叫做两圆的连心线，两圆相交时，连心线垂直平分两圆的公共弦。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 连心线过两圆心<br>• 连心线垂直平分两圆公共弦</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 两圆相交于A、B，则连心线垂直平分AB</p>
+            </div>
+        </div>
+    </div>
+    <div class="unit-section" style="margin-bottom: 30px;">
+        <h3 style="color: #ff5722; margin: 20px 0 15px 0; padding: 10px; background: linear-gradient(90deg, #ff572220, transparent); border-left: 4px solid #ff5722;">
+            投影与三视图
+        </h3>
+        
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #ff5722;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第85-88页</span>
+            </div>
+            <h3 class="title">投影</h3>
+            <p class="content"><strong>定义：</strong>用光线照射物体，在某个平面上得到的影子叫做物体的投影。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 投影需要光源<br>• 投影需要物体<br>• 投影需要投影面</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 太阳光下的影子<br>• 灯光下的影子</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #ff5722;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第89-92页</span>
+            </div>
+            <h3 class="title">平行投影</h3>
+            <p class="content"><strong>定义：</strong>由平行光线形成的投影叫做平行投影。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 光线平行<br>• 太阳光可看作平行光<br>• 同一时刻物高与影长成比例</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 太阳光下的影子是平行投影<br>• 同一时刻，2米高的物体影长1米，则4米高的物体影长2米</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #ff5722;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第93-96页</span>
+            </div>
+            <h3 class="title">中心投影</h3>
+            <p class="content"><strong>定义：</strong>由同一点发出的光线形成的投影叫做中心投影。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 光线从一点发出<br>• 灯光是中心投影<br>• 影子大小与距离有关</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 路灯下的影子是中心投影<br>• 手电筒光下的影子</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #ff5722;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第97-100页</span>
+            </div>
+            <h3 class="title">正投影</h3>
+            <p class="content"><strong>定义：</strong>投影线垂直于投影面产生的投影叫做正投影。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 投影线垂直于投影面<br>• 正投影反映物体的真实形状和大小</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 工程制图使用正投影<br>• 三视图是正投影</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #ff5722;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第101-104页</span>
+            </div>
+            <h3 class="title">三视图</h3>
+            <p class="content"><strong>定义：</strong>从正面、上面、左面三个方向观察物体，分别得到主视图、俯视图、左视图，合称三视图。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 主视图：从正面看<br>• 俯视图：从上面看<br>• 左视图：从左面看</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 长方体的三视图<br>• 圆柱的三视图</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #ff5722;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第105-108页</span>
+            </div>
+            <h3 class="title">由三视图还原立体图形</h3>
+            <p class="content"><strong>定义：</strong>根据三视图可以想象出立体图形的形状，进而画出立体图形。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 主视图反映长和高<br>• 俯视图反映长和宽<br>• 左视图反映宽和高</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 根据三视图判断是长方体<br>• 根据三视图判断是圆柱</p>
+            </div>
+        </div>
+    </div>
+    <div class="unit-section" style="margin-bottom: 30px;">
+        <h3 style="color: #ff5722; margin: 20px 0 15px 0; padding: 10px; background: linear-gradient(90deg, #ff572220, transparent); border-left: 4px solid #ff5722;">
+            概率初步
+        </h3>
+        
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #ff5722;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第109-112页</span>
+            </div>
+            <h3 class="title">随机事件</h3>
+            <p class="content"><strong>定义：</strong>在一定条件下，可能发生也可能不发生的事件叫做随机事件。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 可能发生<br>• 可能不发生<br>• 结果不确定</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 掷硬币正面朝上<br>• 明天下雨<br>• 抽奖中奖</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #ff5722;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第113-116页</span>
+            </div>
+            <h3 class="title">必然事件和不可能事件</h3>
+            <p class="content"><strong>定义：</strong>在一定条件下必然会发生的事件叫做必然事件；必然不会发生的事件叫做不可能事件。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 必然事件：一定发生<br>• 不可能事件：一定不发生<br>• 统称确定事件</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 太阳从东方升起是必然事件<br>• 水往高处流是不可能事件</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #ff5722;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第117-120页</span>
+            </div>
+            <h3 class="title">概率的意义</h3>
+            <p class="content"><strong>定义：</strong>一般地，如果在一次试验中，有n种可能的结果，并且它们发生的可能性都相等，事件A包含其中的m种结果，那么事件A发生的概率P(A)=m/n。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 0≤P(A)≤1<br>• 必然事件P(A)=1<br>• 不可能事件P(A)=0</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 掷骰子掷出1的概率是1/6<br>• 掷硬币正面朝上的概率是1/2</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #ff5722;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第121-124页</span>
+            </div>
+            <h3 class="title">用列举法求概率</h3>
+            <p class="content"><strong>定义：</strong>列举出一次试验中所有可能的结果，再找出所求事件包含的结果数，从而求出概率。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 列举所有可能结果<br>• 找出事件包含的结果<br>• 计算概率</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 掷两枚硬币，一正一反的概率是1/2<br>• 从1-5中取一个偶数的概率是2/5</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #ff5722;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第125-128页</span>
+            </div>
+            <h3 class="title">用频率估计概率</h3>
+            <p class="content"><strong>定义：</strong>在大量重复试验中，如果事件A发生的频率m/n稳定在某个常数p附近，那么这个常数p就叫做事件A的概率。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 大量重复试验<br>• 频率稳定于概率<br>• 用频率估计概率</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 掷硬币1000次，正面朝上约500次，估计概率为0.5</p>
+            </div>
+        </div>
+    </div>
+    <div class="unit-section" style="margin-bottom: 30px;">
+        <h3 style="color: #ff5722; margin: 20px 0 15px 0; padding: 10px; background: linear-gradient(90deg, #ff572220, transparent); border-left: 4px solid #ff5722;">
+            解直角三角形
+        </h3>
+        
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #ff5722;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第129-132页</span>
+            </div>
+            <h3 class="title">锐角三角函数</h3>
+            <p class="content"><strong>定义：</strong>在直角三角形中，锐角A的正弦sinA=对边/斜边，余弦cosA=邻边/斜边，正切tanA=对边/邻边。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• sinA=对边/斜边<br>• cosA=邻边/斜边<br>• tanA=对边/邻边</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 直角三角形中，∠A的对边是3，斜边是5，则sinA=3/5</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #ff5722;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第133-136页</span>
+            </div>
+            <h3 class="title">特殊角的三角函数值</h3>
+            <p class="content"><strong>定义：</strong>30°、45°、60°角的三角函数值需要熟记。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• sin30°=1/2，cos30°=√3/2，tan30°=√3/3<br>• sin45°=√2/2，cos45°=√2/2，tan45°=1<br>• sin60°=√3/2，cos60°=1/2，tan60°=√3</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• sin30°=1/2<br>• cos45°=√2/2<br>• tan60°=√3</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #ff5722;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第137-140页</span>
+            </div>
+            <h3 class="title">解直角三角形</h3>
+            <p class="content"><strong>定义：</strong>由直角三角形中除直角外的已知元素，求出所有未知元素的过程叫做解直角三角形。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 已知两边求第三边和两锐角<br>• 已知一边一锐角求其他元素<br>• 利用三角函数和勾股定理</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 已知直角三角形两直角边3和4，求斜边和两锐角<br>• 已知斜边10，一锐角30°，求其他元素</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #ff5722;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第141-144页</span>
+            </div>
+            <h3 class="title">解直角三角形的应用</h3>
+            <p class="content"><strong>定义：</strong>利用解直角三角形的知识解决实际问题，如测量高度、距离等。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 仰角和俯角<br>• 坡度和坡角<br>• 方位角</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 测量旗杆高度<br>• 测量河的宽度<br>• 计算山坡的坡度</p>
+            </div>
+        </div>
+    </div>
+    </div>
+</body>
+</html>

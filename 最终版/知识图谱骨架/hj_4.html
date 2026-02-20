@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>沪教版四年级数学上册 - 数学知识图谱</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background: #f8f9fa; color: #2c3e50; line-height: 1.6; min-height: 100vh;
+        }
+        .container { max-width: 100%; padding: 16px; }
+        .header-nav {
+            color: white; padding: 20px; position: sticky; top: 0; z-index: 10;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .header-nav .back-link {
+            color: white; text-decoration: none; display: inline-flex; align-items: center;
+            gap: 8px; min-height: 44px; font-size: 16px;
+        }
+        .header-nav h2 { margin: 10px 0 0 0; font-size: 24px; }
+        .header-nav .subtitle { font-size: 14px; opacity: 0.8; margin-top: 5px; }
+        .knowledge-card {
+            background: white; padding: 20px; border-radius: 12px; margin-bottom: 16px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        .knowledge-card .card-header {
+            display: flex; align-items: center; gap: 8px; margin-bottom: 12px;
+            justify-content: space-between;
+        }
+        .knowledge-card .tag {
+            padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: bold; color: white;
+        }
+        .knowledge-card .title { margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold; }
+        .knowledge-card .content { margin: 10px 0; color: #34495e; line-height: 1.6; }
+        .stats-bar {
+            background: white; padding: 15px; border-radius: 12px; margin-bottom: 20px;
+            display: flex; justify-content: space-around; text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+        }
+        .stats-bar .stat-item { flex: 1; }
+        .stats-bar .stat-num { font-size: 24px; font-weight: bold; color: #e74c3c; }
+        .stats-bar .stat-label { font-size: 12px; color: #7f8c8d; }
+        .version-badge {
+            display: inline-block; padding: 4px 12px; background: rgba(255,255,255,0.2);
+            border-radius: 20px; font-size: 12px; margin-top: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header-nav" style="background: #e74c3c;">
+        <a href="index.html" class="back-link">← 返回首页</a>
+        <div class="subtitle">沪教版 · 4 · 上册</div>
+        <h2>沪教版四年级数学上册</h2>
+        <span class="version-badge">已完善 ✓</span>
+    </div>
+
+    <div class="container">
+        <div class="stats-bar">
+            <div class="stat-item">
+                <div class="stat-num">6</div>
+                <div class="stat-label">单元数</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-num">28</div>
+                <div class="stat-label">知识点</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-num">100%</div>
+                <div class="stat-label">完整度</div>
+            </div>
+        </div>
+
+        
+    <div class="unit-section" style="margin-bottom: 30px;">
+        <h3 style="color: #e74c3c; margin: 20px 0 15px 0; padding: 10px; background: linear-gradient(90deg, #e74c3c20, transparent); border-left: 4px solid #e74c3c;">
+            复习与提高
+        </h3>
+        
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #e74c3c;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第1-3页</span>
+            </div>
+            <h3 class="title">加法与减法的关系</h3>
+            <p class="content"><strong>定义：</strong>加法和减法互为逆运算，和减去一个加数等于另一个加数。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 加数+加数=和<br>• 和-一个加数=另一个加数<br>• 被减数-减数=差</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 因为35+28=63，所以63-35=28<br>• 因为72-25=47，所以47+25=72</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #e74c3c;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第4-6页</span>
+            </div>
+            <h3 class="title">乘法与除法的关系</h3>
+            <p class="content"><strong>定义：</strong>乘法和除法互为逆运算，积除以一个因数等于另一个因数。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 因数×因数=积<br>• 积÷一个因数=另一个因数<br>• 被除数÷除数=商</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 因为12×8=96，所以96÷12=8<br>• 因为84÷7=12，所以12×7=84</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #e74c3c;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第7-9页</span>
+            </div>
+            <h3 class="title">复习用两位数乘除</h3>
+            <p class="content"><strong>定义：</strong>复习两位数乘法和除法的计算方法，巩固计算技能。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 两位数乘法注意对位<br>• 两位数除法注意试商<br>• 可以用估算检验结果</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 24×35=840<br>• 756÷28=27<br>• 48×16=768</p>
+            </div>
+        </div>
+    </div>
+    <div class="unit-section" style="margin-bottom: 30px;">
+        <h3 style="color: #e74c3c; margin: 20px 0 15px 0; padding: 10px; background: linear-gradient(90deg, #e74c3c20, transparent); border-left: 4px solid #e74c3c;">
+            数与量
+        </h3>
+        
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #e74c3c;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第10-13页</span>
+            </div>
+            <h3 class="title">大数的认识</h3>
+            <p class="content"><strong>定义：</strong>认识比万大的数，掌握十万、百万、千万、亿等计数单位。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 10个一万是十万<br>• 10个十万是一百万<br>• 10个一百万是一千万<br>• 10个一千万是一亿</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 100000读作十万<br>• 1000000读作一百万<br>• 100000000读作一亿</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #e74c3c;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第14-17页</span>
+            </div>
+            <h3 class="title">大数的读写</h3>
+            <p class="content"><strong>定义：</strong>大数的读法和写法，从高位起，一级一级地读写。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 从高位读起<br>• 每级末尾的0不读<br>• 中间连续几个0只读一个零</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 3050600读作三百零五万零六百<br>• 42008000读作四千二百万八千</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #e74c3c;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第18-21页</span>
+            </div>
+            <h3 class="title">四舍五入法</h3>
+            <p class="content"><strong>定义：</strong>求一个数的近似数时，看省略的尾数最高位上的数，如果是4或比4小就舍去，如果是5或比5大就向前一位进1。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 四舍：0、1、2、3、4舍去<br>• 五入：5、6、7、8、9进一<br>• 近似数用≈表示</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 38420≈4万<br>• 1567890≈157万<br>• 4892300000≈49亿</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #e74c3c;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第22-24页</span>
+            </div>
+            <h3 class="title">平方千米</h3>
+            <p class="content"><strong>定义：</strong>平方千米是计量较大土地面积的单位，边长1千米的正方形面积是1平方千米。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 1平方千米 = 1000000平方米<br>• 1平方千米 = 100公顷<br>• 用km²表示</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 一个城市的面积可能是500平方千米<br>• 我国的陆地面积约960万平方千米</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #e74c3c;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第25-27页</span>
+            </div>
+            <h3 class="title">吨的认识</h3>
+            <p class="content"><strong>定义：</strong>吨是计量较重物体质量的单位，1吨等于1000千克。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 1吨 = 1000千克<br>• 1t = 1000kg<br>• 用字母t表示</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 一头大象约重5吨<br>• 一辆卡车载重10吨<br>• 5000千克 = 5吨</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #e74c3c;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第28-30页</span>
+            </div>
+            <h3 class="title">毫升与升</h3>
+            <p class="content"><strong>定义：</strong>升和毫升是计量液体体积的单位，1升等于1000毫升。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 1升 = 1000毫升<br>• 1L = 1000mL<br>• 升用L表示，毫升用mL表示</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 一瓶矿泉水约500毫升<br>• 一桶食用油约5升<br>• 2000毫升 = 2升</p>
+            </div>
+        </div>
+    </div>
+    <div class="unit-section" style="margin-bottom: 30px;">
+        <h3 style="color: #e74c3c; margin: 20px 0 15px 0; padding: 10px; background: linear-gradient(90deg, #e74c3c20, transparent); border-left: 4px solid #e74c3c;">
+            分数的初步认识
+        </h3>
+        
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #e74c3c;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第31-33页</span>
+            </div>
+            <h3 class="title">分数的大小比较</h3>
+            <p class="content"><strong>定义：</strong>分母相同的分数，分子大的分数大；分子相同的分数，分母小的分数大。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 同分母比分子<br>• 同分子比分母<br>• 可以画图比较</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 3/5 > 2/5<br>• 1/3 > 1/4<br>• 2/7 < 3/7</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #e74c3c;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第34-36页</span>
+            </div>
+            <h3 class="title">分数的加减法</h3>
+            <p class="content"><strong>定义：</strong>同分母分数相加减，分母不变，分子相加减。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 分母不变<br>• 分子相加减<br>• 结果能约分的要约分</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 2/7 + 3/7 = 5/7<br>• 5/8 - 2/8 = 3/8<br>• 1/6 + 2/6 = 3/6 = 1/2</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #e74c3c;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第37-39页</span>
+            </div>
+            <h3 class="title">1减几分之几</h3>
+            <p class="content"><strong>定义：</strong>1可以看作分子分母相同的分数，用1减几分之几时，把1化成分母相同的分数再减。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 1 = 分子/分子<br>• 1 = 2/2 = 3/3 = 4/4<br>• 先把1化成分数再减</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 1 - 2/5 = 5/5 - 2/5 = 3/5<br>• 1 - 3/8 = 8/8 - 3/8 = 5/8</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #e74c3c;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第40-42页</span>
+            </div>
+            <h3 class="title">分数墙</h3>
+            <p class="content"><strong>定义：</strong>分数墙是一种直观表示分数的图形工具，可以帮助理解分数的大小关系。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 直观展示分数<br>• 便于比较大小<br>• 帮助理解分数单位</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 从分数墙可以看出1/2 = 2/4 = 3/6<br>• 1/2 > 1/3 > 1/4</p>
+            </div>
+        </div>
+    </div>
+    <div class="unit-section" style="margin-bottom: 30px;">
+        <h3 style="color: #e74c3c; margin: 20px 0 15px 0; padding: 10px; background: linear-gradient(90deg, #e74c3c20, transparent); border-left: 4px solid #e74c3c;">
+            整数的四则运算
+        </h3>
+        
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #e74c3c;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第43-45页</span>
+            </div>
+            <h3 class="title">工作效率</h3>
+            <p class="content"><strong>定义：</strong>工作效率是指单位时间内完成的工作量，工作效率 = 工作量 ÷ 工作时间。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 工作量 = 工作效率 × 工作时间<br>• 工作时间 = 工作量 ÷ 工作效率<br>• 工作效率表示快慢</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 小明3小时做30道题，每小时做10道<br>• 一台机器8小时生产160个零件，每小时生产20个</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #e74c3c;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第46-48页</span>
+            </div>
+            <h3 class="title">树状算图</h3>
+            <p class="content"><strong>定义：</strong>树状算图是用树形结构表示运算顺序和数量关系的图形工具。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 直观表示数量关系<br>• 帮助分析解题思路<br>• 从上往下或从下往上分析</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 用树状图表示：总价 = 单价 × 数量</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #e74c3c;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第49-52页</span>
+            </div>
+            <h3 class="title">三步计算式题</h3>
+            <p class="content"><strong>定义：</strong>含有三个运算步骤的混合运算题，按照先乘除后加减，有括号先算括号里的顺序计算。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 先算括号里的<br>• 再算乘除<br>• 最后算加减<br>• 同级运算从左往右</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 120 + 30 × 4 - 80 = 120 + 120 - 80 = 160<br>• (25 + 15) × 3 ÷ 10 = 40 × 3 ÷ 10 = 12</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #e74c3c;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第53-55页</span>
+            </div>
+            <h3 class="title">正推</h3>
+            <p class="content"><strong>定义：</strong>正推是从已知条件出发，按照运算顺序逐步计算得到结果的方法。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 从已知出发<br>• 按顺序计算<br>• 逐步得到结果</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 输入5，先乘3再加10：5×3+10=25</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #e74c3c;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第56-58页</span>
+            </div>
+            <h3 class="title">逆推</h3>
+            <p class="content"><strong>定义：</strong>逆推是从结果出发，按照相反的运算顺序倒推回去，求出原来的数。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 从结果出发<br>• 运算相反<br>• 加减互逆，乘除互逆</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 一个数加8等于20，这个数是20-8=12<br>• 一个数乘3等于27，这个数是27÷3=9</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #e74c3c;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第59-61页</span>
+            </div>
+            <h3 class="title">文字计算题</h3>
+            <p class="content"><strong>定义：</strong>用文字叙述的数学计算问题，需要先理解题意，再列式计算。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 认真读题<br>• 找出关键词<br>• 确定运算顺序</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 36加上24的和除以6，商是多少？(36+24)÷6=10</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #e74c3c;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第62-65页</span>
+            </div>
+            <h3 class="title">运算定律</h3>
+            <p class="content"><strong>定义：</strong>加法交换律、结合律和乘法交换律、结合律可以使计算简便。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 加法交换律：a+b=b+a<br>• 加法结合律：(a+b)+c=a+(b+c)<br>• 乘法交换律：a×b=b×a<br>• 乘法结合律：(a×b)×c=a×(b×c)</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 25+37+75=(25+75)+37=137<br>• 4×13×25=(4×25)×13=1300</p>
+            </div>
+        </div>
+    </div>
+    <div class="unit-section" style="margin-bottom: 30px;">
+        <h3 style="color: #e74c3c; margin: 20px 0 15px 0; padding: 10px; background: linear-gradient(90deg, #e74c3c20, transparent); border-left: 4px solid #e74c3c;">
+            几何小实践
+        </h3>
+        
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #e74c3c;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第66-68页</span>
+            </div>
+            <h3 class="title">圆的初步认识</h3>
+            <p class="content"><strong>定义：</strong>圆是平面上到定点距离等于定长的所有点组成的图形。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 圆心确定圆的位置<br>• 半径确定圆的大小<br>• 直径是半径的2倍</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 圆规画圆，针尖是圆心<br>• 半径3cm的圆，直径是6cm</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #e74c3c;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第69-71页</span>
+            </div>
+            <h3 class="title">线段、射线、直线</h3>
+            <p class="content"><strong>定义：</strong>线段有两个端点，射线有一个端点，直线没有端点。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 线段可以度量<br>• 射线向一方无限延伸<br>• 直线向两方无限延伸</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 铅笔是线段<br>• 手电筒光是射线<br>• 地平线可以看作直线</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #e74c3c;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第72-74页</span>
+            </div>
+            <h3 class="title">角</h3>
+            <p class="content"><strong>定义：</strong>从一点引出两条射线所组成的图形叫做角。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 角有一个顶点<br>• 角有两条边<br>• 角的大小与边的长短无关</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 三角尺上有直角<br>• 红领巾上有钝角<br>• 钟面上3时整是直角</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #e74c3c;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第75-77页</span>
+            </div>
+            <h3 class="title">角的度量</h3>
+            <p class="content"><strong>定义：</strong>用量角器度量角的大小，角的单位是度，用符号°表示。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 量角器中心对准顶点<br>• 0刻度线对准一条边<br>• 看另一条边所对的刻度</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 直角 = 90°<br>• 平角 = 180°<br>• 周角 = 360°</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #e74c3c;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第78-80页</span>
+            </div>
+            <h3 class="title">角的计算</h3>
+            <p class="content"><strong>定义：</strong>根据角的度数进行加减计算，或根据图形关系求角的度数。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 直角 = 90°<br>• 平角 = 180°<br>• 三角形内角和 = 180°</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 一个角是35°，它的余角是90°-35°=55°<br>• 三角形两个角分别是50°和60°，第三个角是70°</p>
+            </div>
+        </div>
+    </div>
+    <div class="unit-section" style="margin-bottom: 30px;">
+        <h3 style="color: #e74c3c; margin: 20px 0 15px 0; padding: 10px; background: linear-gradient(90deg, #e74c3c20, transparent); border-left: 4px solid #e74c3c;">
+            整理与提高
+        </h3>
+        
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #e74c3c;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第81-83页</span>
+            </div>
+            <h3 class="title">大数与四舍五入</h3>
+            <p class="content"><strong>定义：</strong>复习大数的读写和四舍五入法求近似数。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 从高位读写<br>• 四位一级<br>• 四舍五入看尾数最高位</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 5678900读作五百六十七万八千九百<br>• 3456789≈346万</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #e74c3c;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第84-86页</span>
+            </div>
+            <h3 class="title">分数</h3>
+            <p class="content"><strong>定义：</strong>复习分数的意义、大小比较和简单计算。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 平均分<br>• 同分母分数相加减<br>• 分数大小比较</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 3/8 + 2/8 = 5/8<br>• 5/9 > 4/9</p>
+            </div>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header">
+                <span class="tag" style="background: #e74c3c;">知识点</span>
+                <span style="color: #7f8c8d; font-size: 12px;">第87-89页</span>
+            </div>
+            <h3 class="title">几何小实践</h3>
+            <p class="content"><strong>定义：</strong>复习圆、线段、射线、直线和角的相关知识。</p>
+            <div style="background: #f8f9fa; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #2c3e50;">性质/要点：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 圆的特征<br>• 线段、射线、直线的区别<br>• 角的度量</p>
+            </div>
+            <div style="background: #e8f6f3; padding: 12px; border-radius: 8px; margin-top: 10px;">
+                <strong style="color: #27ae60;">示例：</strong><br>
+                <p style="margin: 5px 0; color: #34495e;">• 画一个半径2cm的圆<br>• 量出一个角的度数</p>
+            </div>
+        </div>
+    </div>
+    </div>
+</body>
+</html>

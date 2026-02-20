@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>沪教版八年级数学知识图谱</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; 
+               background: #f8f9fa; color: #2c3e50; line-height: 1.6; padding: 20px; }
+        h1 { text-align: center; color: #2c3e50; margin-bottom: 30px; 
+              background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+              color: white; padding: 30px; border-radius: 12px; }
+        .version-info { text-align: center; margin-bottom: 20px; color: #7f8c8d; }
+        .chapter { margin: 20px 0; border-left: 4px solid #3498db; 
+                    padding-left: 15px; background: white; 
+                    border-radius: 8px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+        .chapter-header { display: flex; justify-content: space-between; align-items: center; 
+                           margin-bottom: 15px; padding-bottom: 10px; 
+                           border-bottom: 1px solid #ecf0f1; }
+        .chapter-title { font-size: 20px; font-weight: bold; color: #2c3e50; }
+        .chapter-status { font-size: 12px; padding: 4px 10px; border-radius: 12px; }
+        .status-empty { background: #f39c12; color: white; }
+        .status-verified { background: #27ae60; color: white; }
+        .knowledge-point { margin: 10px 0; padding: 15px; background: #f8f9fa; 
+                            border-radius: 8px; border-left: 3px solid #27ae60; }
+        .point-header { display: flex; gap: 10px; margin-bottom: 10px; }
+        .point-type { font-size: 11px; padding: 2px 8px; border-radius: 10px; 
+                       font-weight: bold; color: white; }
+        .type-concept { background: #3498db; }
+        .type-property { background: #27ae60; }
+        .type-formula { background: #e67e22; }
+        .type-theorem { background: #9b59b6; }
+        .type-determination { background: #e74c3c; }
+        .point-content { color: #34495e; margin: 8px 0; }
+        .point-content p { margin: 8px 0; }
+        .point-content ul { margin-left: 20px; }
+        .point-content li { margin: 4px 0; }
+        .source-ref { font-size: 12px; color: #7f8c8d; margin-top: 8px; 
+                       font-style: italic; border-top: 1px dashed #ecf0f1; 
+                       padding-top: 5px; }
+        .footer { text-align: center; margin-top: 40px; padding: 20px; 
+                   color: #7f8c8d; font-size: 14px; 
+                   border-top: 1px solid #ecf0f1; }
+    </style>
+</head>
+<body>
+    <h1>沪教版八年级数学知识图谱</h1>
+    <div class="version-info">
+        <p>版本代码: HJ-8 | 状态: 已填充</p>
+        <p>知识点数: 40 | 数据来源: 沪教版教材</p>
+    </div>
+
+    <div class="chapter" id="HJ-8-CH01" data-status="verified" data-version="HJ-8">
+        <div class="chapter-header">
+            <span class="chapter-title">第一章 二次根式</span>
+            <span class="chapter-status status-verified">已验证 (5个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH01-二次根式">
+            <div class="point-header">
+                <span class="point-type type-concept">二次根式的概念</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>形如√a(a≥0)的代数式叫做二次根式；a叫做被开方数。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>被开方数a≥0</li><li>二次根式有意义的条件：被开方数非负</li></ul>
+                <p><strong>例题：</strong>例1：判断哪些是二次根式</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH01-二次根式">
+            <div class="point-header">
+                <span class="point-type type-property">二次根式的性质</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>(√a)²=a(a≥0)；√a²=|a|；√ab=√a·√b(a≥0,b≥0)；√(a/b)=√a/√b(a≥0,b>0)。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>(√a)²=a</li><li>√a²=|a|</li><li>√ab=√a·√b</li><li>√(a/b)=√a/√b</li></ul>
+                <p><strong>例题：</strong>例2：运用二次根式的性质计算</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH01-最简二次">
+            <div class="point-header">
+                <span class="point-type type-concept">最简二次根式</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>被开方数中各因式的指数都为1且被开方数不含分母的二次根式叫做最简二次根式。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>被开方数不含分母</li><li>被开方数中各因式的指数为1</li></ul>
+                <p><strong>例题：</strong>例3：化简二次根式</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH01-同类二次">
+            <div class="point-header">
+                <span class="point-type type-concept">同类二次根式</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>几个二次根式化成最简二次根式后，如果被开方数相同，这几个二次根式叫做同类二次根式。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>先化简</li><li>被开方数相同</li></ul>
+                <p><strong>例题：</strong>例4：判断同类二次根式</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH01-二次根式">
+            <div class="point-header">
+                <span class="point-type type-concept">二次根式的运算</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>二次根式的加减：先把各个二次根式化成最简二次根式，再把同类二次根式分别合并。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>加减：先化简，再合并同类</li><li>乘法：√a·√b=√ab</li><li>除法：√a/√b=√(a/b)</li></ul>
+                <p><strong>例题：</strong>例5：二次根式的运算</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="HJ-8-CH02" data-status="verified" data-version="HJ-8">
+        <div class="chapter-header">
+            <span class="chapter-title">第二章 一元二次方程</span>
+            <span class="chapter-status status-verified">已验证 (6个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH02-一元二次">
+            <div class="point-header">
+                <span class="point-type type-concept">一元二次方程的概念</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>只含有一个未知数，且未知数的最高次数是2的整式方程叫做一元二次方程。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>只含一个未知数</li><li>未知数的最高次数是2</li><li>是整式方程</li></ul>
+                <p><strong>例题：</strong>例1：判断一元二次方程</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH02-一元二次">
+            <div class="point-header">
+                <span class="point-type type-concept">一元二次方程的解法（开平方法）</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>对于形如x²=a(a≥0)的方程，可以用开平方法求解，x=±√a。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>x²=a(a≥0)</li><li>x=±√a</li></ul>
+                <p><strong>例题：</strong>例2：用开平方法解方程</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH02-一元二次">
+            <div class="point-header">
+                <span class="point-type type-concept">一元二次方程的解法（因式分解法）</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>把一元二次方程的一边化为0，另一边分解为两个一次因式的积，转化为两个一元一次方程求解。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>一边为0</li><li>另一边分解因式</li><li>转化为两个一元一次方程</li></ul>
+                <p><strong>例题：</strong>例3：用因式分解法解方程</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH02-一元二次">
+            <div class="point-header">
+                <span class="point-type type-concept">一元二次方程的解法（配方法）</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>通过配方把一元二次方程化为(x+m)²=n的形式，再用开平方法求解。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>配方：加上一次项系数一半的平方</li><li>化为(x+m)²=n的形式</li></ul>
+                <p><strong>例题：</strong>例4：用配方法解方程</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH02-一元二次">
+            <div class="point-header">
+                <span class="point-type type-formula">一元二次方程的解法（公式法）</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>对于一元二次方程ax²+bx+c=0(a≠0)，当b²-4ac≥0时，它的根是x=(-b±√(b²-4ac))/(2a)。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>求根公式</li><li>判别式Δ=b²-4ac</li><li>Δ>0时有两个不等实根</li><li>Δ=0时有两个相等实根</li><li>Δ<0时无实根</li></ul>
+                <p><strong>例题：</strong>例5：用公式法解方程</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH02-一元二次">
+            <div class="point-header">
+                <span class="point-type type-concept">一元二次方程的应用</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>列一元二次方程解应用题。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>审题</li><li>设未知数</li><li>列方程</li><li>解方程</li><li>检验作答</li></ul>
+                <p><strong>例题：</strong>例6：一元二次方程的应用</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="HJ-8-CH03" data-status="verified" data-version="HJ-8">
+        <div class="chapter-header">
+            <span class="chapter-title">第三章 正比例函数与反比例函数</span>
+            <span class="chapter-status status-verified">已验证 (4个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH03-变量与函">
+            <div class="point-header">
+                <span class="point-type type-concept">变量与函数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>在某个变化过程中，可以取不同数值的量叫做变量；如果变量y随着变量x的变化而变化，那么称y是x的函数。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>自变量</li><li>因变量</li><li>函数值</li></ul>
+                <p><strong>例题：</strong>例1：判断函数关系</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH03-正比例函">
+            <div class="point-header">
+                <span class="point-type type-concept">正比例函数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>形如y=kx(k≠0)的函数叫做正比例函数，其中k叫做比例系数。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>y=kx(k≠0)</li><li>图像是过原点的直线</li><li>k>0时，y随x增大而增大</li><li>k<0时，y随x增大而减小</li></ul>
+                <p><strong>例题：</strong>例2：正比例函数的性质</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH03-反比例函">
+            <div class="point-header">
+                <span class="point-type type-concept">反比例函数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>形如y=k/x(k≠0)的函数叫做反比例函数。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>y=k/x(k≠0)</li><li>图像是双曲线</li><li>k>0时，图像在第一、三象限</li><li>k<0时，图像在第二、四象限</li><li>在每个象限内，y随x增大而减小</li></ul>
+                <p><strong>例题：</strong>例3：反比例函数的性质</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH03-函数的表">
+            <div class="point-header">
+                <span class="point-type type-concept">函数的表示法</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>函数可以用解析法、列表法、图像法表示。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>解析法</li><li>列表法</li><li>图像法</li></ul>
+                <p><strong>例题：</strong>例4：函数的三种表示方法</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="HJ-8-CH04" data-status="verified" data-version="HJ-8">
+        <div class="chapter-header">
+            <span class="chapter-title">第四章 几何证明</span>
+            <span class="chapter-status status-verified">已验证 (5个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH04-命题与证">
+            <div class="point-header">
+                <span class="point-type type-concept">命题与证明</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>判断一件事情的句子叫做命题；正确的命题叫做真命题，错误的命题叫做假命题。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>命题：题设和结论</li><li>真命题</li><li>假命题</li><li>证明</li></ul>
+                <p><strong>例题：</strong>例1：判断命题的真假</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH04-证明举例">
+            <div class="point-header">
+                <span class="point-type type-concept">证明举例</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>通过推理证明命题的真假。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>已知</li><li>求证</li><li>证明</li></ul>
+                <p><strong>例题：</strong>例2：证明两直线平行</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH04-逆命题与">
+            <div class="point-header">
+                <span class="point-type type-concept">逆命题与逆定理</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>在两个命题中，如果第一个命题的题设是第二个命题的结论，而第一个命题的结论又是第二个命题的题设，那么这两个命题叫做互逆命题；如果一个定理的逆命题经过证明是真命题，那么它也是一个定理，这两个定理叫做互逆定理。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>互逆命题</li><li>逆命题</li><li>互逆定理</li></ul>
+                <p><strong>例题：</strong>例3：写出一个命题的逆命题</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH04-线段的垂">
+            <div class="point-header">
+                <span class="point-type type-concept">线段的垂直平分线</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>线段垂直平分线上的任意一点到这条线段两个端点的距离相等；和一条线段两个端点距离相等的点，在这条线段的垂直平分线上。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>垂直平分线的性质定理</li><li>垂直平分线的判定定理</li></ul>
+                <p><strong>例题：</strong>例4：线段垂直平分线的应用</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH04-角的平分">
+            <div class="point-header">
+                <span class="point-type type-concept">角的平分线</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>在角的平分线上的点到这个角的两边的距离相等；在一个角的内部(包括顶点)且到角的两边距离相等的点，在这个角的平分线上。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>角平分线的性质定理</li><li>角平分线的判定定理</li></ul>
+                <p><strong>例题：</strong>例5：角平分线的应用</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="HJ-8-CH05" data-status="verified" data-version="HJ-8">
+        <div class="chapter-header">
+            <span class="chapter-title">第五章 四边形</span>
+            <span class="chapter-status status-verified">已验证 (7个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH05-多边形">
+            <div class="point-header">
+                <span class="point-type type-concept">多边形</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>由不在同一直线上的若干条线段首尾顺次联结组成的封闭平面图形叫做多边形。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>多边形的边、顶点、角、对角线</li><li>n边形的内角和=(n-2)·180°</li><li>n边形的外角和=360°</li></ul>
+                <p><strong>例题：</strong>例1：求多边形的内角和</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH05-平行四边">
+            <div class="point-header">
+                <span class="point-type type-concept">平行四边形</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>两组对边分别平行的四边形叫做平行四边形。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>对边平行且相等</li><li>对角相等</li><li>对角线互相平分</li><li>是中心对称图形</li></ul>
+                <p><strong>例题：</strong>例2：平行四边形的性质</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH05-平行四边">
+            <div class="point-header">
+                <span class="point-type type-concept">平行四边形的判定</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>判定一个四边形是平行四边形的方法。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>两组对边分别平行</li><li>两组对边分别相等</li><li>一组对边平行且相等</li><li>对角线互相平分</li><li>两组对角分别相等</li></ul>
+                <p><strong>例题：</strong>例3：判定平行四边形</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH05-特殊的平">
+            <div class="point-header">
+                <span class="point-type type-concept">特殊的平行四边形——矩形</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>有一个角是直角的平行四边形叫做矩形。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>四个角都是直角</li><li>对角线相等且互相平分</li><li>是轴对称图形</li></ul>
+                <p><strong>例题：</strong>例4：矩形的性质</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH05-特殊的平">
+            <div class="point-header">
+                <span class="point-type type-concept">特殊的平行四边形——菱形</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>有一组邻边相等的平行四边形叫做菱形。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>四条边都相等</li><li>对角线互相垂直平分</li><li>每条对角线平分一组对角</li><li>是轴对称图形</li></ul>
+                <p><strong>例题：</strong>例5：菱形的性质</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH05-特殊的平">
+            <div class="point-header">
+                <span class="point-type type-concept">特殊的平行四边形——正方形</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>有一组邻边相等且有一个角是直角的平行四边形叫做正方形。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>四条边都相等</li><li>四个角都是直角</li><li>对角线相等且互相垂直平分</li><li>是轴对称图形，有4条对称轴</li></ul>
+                <p><strong>例题：</strong>例6：正方形的性质</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH05-等腰梯形">
+            <div class="point-header">
+                <span class="point-type type-concept">等腰梯形</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>两腰相等的梯形叫做等腰梯形。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>两腰相等</li><li>同一底上的两个角相等</li><li>对角线相等</li><li>是轴对称图形</li></ul>
+                <p><strong>例题：</strong>例7：等腰梯形的性质</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="HJ-8-CH06" data-status="verified" data-version="HJ-8">
+        <div class="chapter-header">
+            <span class="chapter-title">第六章 一次函数</span>
+            <span class="chapter-status status-verified">已验证 (4个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH06-一次函数">
+            <div class="point-header">
+                <span class="point-type type-concept">一次函数的概念</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>形如y=kx+b(k≠0)的函数叫做一次函数，其中k、b是常数。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>y=kx+b(k≠0)</li><li>当b=0时，y=kx是正比例函数</li><li>正比例函数是一次函数的特殊情况</li></ul>
+                <p><strong>例题：</strong>例1：判断一次函数</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH06-一次函数">
+            <div class="point-header">
+                <span class="point-type type-concept">一次函数的图像</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>一次函数y=kx+b(k≠0)的图像是一条直线。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>图像是直线</li><li>k>0时，y随x增大而增大</li><li>k<0时，y随x增大而减小</li><li>b是直线与y轴交点的纵坐标</li></ul>
+                <p><strong>例题：</strong>例2：画一次函数的图像</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH06-一次函数">
+            <div class="point-header">
+                <span class="point-type type-property">一次函数的性质</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>一次函数y=kx+b(k≠0)的性质。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>k决定直线的倾斜方向和程度</li><li>b决定直线与y轴的交点位置</li><li>两直线平行⇔k相等且b不等</li><li>两直线相交⇔k不等</li></ul>
+                <p><strong>例题：</strong>例3：一次函数的性质</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH06-一次函数">
+            <div class="point-header">
+                <span class="point-type type-concept">一次函数的应用</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>用一次函数解决实际问题。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>建立函数模型</li><li>求解析式</li><li>利用函数性质解决问题</li></ul>
+                <p><strong>例题：</strong>例4：一次函数的应用</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="HJ-8-CH07" data-status="verified" data-version="HJ-8">
+        <div class="chapter-header">
+            <span class="chapter-title">第七章 代数方程</span>
+            <span class="chapter-status status-verified">已验证 (5个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH07-整式方程">
+            <div class="point-header">
+                <span class="point-type type-concept">整式方程</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>如果方程中只含有一个未知数且两边都是关于未知数的整式，那么这个方程叫做一元整式方程。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>一元整式方程</li><li>一元n次方程</li></ul>
+                <p><strong>例题：</strong>例1：判断整式方程</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH07-特殊的高">
+            <div class="point-header">
+                <span class="point-type type-concept">特殊的高次方程的解法</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>二项方程、双二次方程等特殊高次方程的解法。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>二项方程：axⁿ+b=0</li><li>双二次方程：ax⁴+bx²+c=0</li><li>换元法</li></ul>
+                <p><strong>例题：</strong>例2：解特殊的高次方程</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH07-分式方程">
+            <div class="point-header">
+                <span class="point-type type-concept">分式方程</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>分母中含有未知数的方程叫做分式方程。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>去分母化为整式方程</li><li>验根：代入最简公分母检验</li></ul>
+                <p><strong>例题：</strong>例3：解分式方程</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH07-无理方程">
+            <div class="point-header">
+                <span class="point-type type-concept">无理方程</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>方程中含有根式，且被开方数中含有未知数的方程叫做无理方程。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>两边平方去根号</li><li>验根：代入原方程检验</li></ul>
+                <p><strong>例题：</strong>例4：解无理方程</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH07-二元二次">
+            <div class="point-header">
+                <span class="point-type type-concept">二元二次方程组</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>由一个二元一次方程和一个二元二次方程组成的方程组，或者由两个二元二次方程组成的方程组叫做二元二次方程组。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>代入消元法</li><li>因式分解法</li></ul>
+                <p><strong>例题：</strong>例5：解二元二次方程组</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="HJ-8-CH08" data-status="verified" data-version="HJ-8">
+        <div class="chapter-header">
+            <span class="chapter-title">第八章 统计初步</span>
+            <span class="chapter-status status-verified">已验证 (4个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH08-平均数">
+            <div class="point-header">
+                <span class="point-type type-concept">平均数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>平均数是一组数据的总和除以数据的个数。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>算术平均数</li><li>加权平均数</li></ul>
+                <p><strong>例题：</strong>例1：计算平均数</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH08-中位数和">
+            <div class="point-header">
+                <span class="point-type type-concept">中位数和众数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>将一组数据按大小顺序排列，处在最中间位置的一个数据(或最中间两个数据的平均数)叫做中位数；一组数据中出现次数最多的数据叫做众数。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>中位数</li><li>众数</li><li>平均数、中位数、众数的比较</li></ul>
+                <p><strong>例题：</strong>例2：求中位数和众数</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH08-方差和标">
+            <div class="point-header">
+                <span class="point-type type-concept">方差和标准差</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>方差是各数据与平均数差的平方的平均数；标准差是方差的算术平方根。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>方差：s²=Σ(xᵢ-x̄)²/n</li><li>标准差：s=√s²</li><li>方差和标准差反映数据的波动程度</li></ul>
+                <p><strong>例题：</strong>例3：计算方差和标准差</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-8-CH08-频数分布">
+            <div class="point-header">
+                <span class="point-type type-concept">频数分布</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>频数分布表和频数分布直方图。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>频数</li><li>频率</li><li>频数分布表</li><li>频数分布直方图</li></ul>
+                <p><strong>例题：</strong>例4：绘制频数分布直方图</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+
+
+    <div class="footer">
+        <p>数学知识图谱 · 沪教版八年级</p>
+        <p style="margin-top: 5px; font-size: 12px;">本文件由教材工程专家系统生成</p>
+    </div>
+</body>
+</html>

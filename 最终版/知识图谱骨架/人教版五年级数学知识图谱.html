@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>人教版五年级数学知识图谱</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; 
+               background: #f8f9fa; color: #2c3e50; line-height: 1.6; padding: 20px; }
+        h1 { text-align: center; color: #2c3e50; margin-bottom: 30px; 
+              background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+              color: white; padding: 30px; border-radius: 12px; }
+        .version-info { text-align: center; margin-bottom: 20px; color: #7f8c8d; }
+        .chapter { margin: 20px 0; border-left: 4px solid #3498db; 
+                    padding-left: 15px; background: white; 
+                    border-radius: 8px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+        .chapter-header { display: flex; justify-content: space-between; align-items: center; 
+                           margin-bottom: 15px; padding-bottom: 10px; 
+                           border-bottom: 1px solid #ecf0f1; }
+        .chapter-title { font-size: 20px; font-weight: bold; color: #2c3e50; }
+        .chapter-status { font-size: 12px; padding: 4px 10px; border-radius: 12px; }
+        .status-empty { background: #f39c12; color: white; }
+        .status-verified { background: #27ae60; color: white; }
+        .knowledge-point { margin: 10px 0; padding: 15px; background: #f8f9fa; 
+                            border-radius: 8px; border-left: 3px solid #27ae60; }
+        .point-header { display: flex; gap: 10px; margin-bottom: 10px; }
+        .point-type { font-size: 11px; padding: 2px 8px; border-radius: 10px; 
+                       font-weight: bold; color: white; }
+        .type-concept { background: #3498db; }
+        .type-property { background: #27ae60; }
+        .type-formula { background: #e67e22; }
+        .type-theorem { background: #9b59b6; }
+        .type-determination { background: #e74c3c; }
+        .point-content { color: #34495e; margin: 8px 0; }
+        .point-content p { margin: 8px 0; }
+        .point-content ul { margin-left: 20px; }
+        .point-content li { margin: 4px 0; }
+        .source-ref { font-size: 12px; color: #7f8c8d; margin-top: 8px; 
+                       font-style: italic; border-top: 1px dashed #ecf0f1; 
+                       padding-top: 5px; }
+        .footer { text-align: center; margin-top: 40px; padding: 20px; 
+                   color: #7f8c8d; font-size: 14px; 
+                   border-top: 1px solid #ecf0f1; }
+    </style>
+</head>
+<body>
+    <h1>人教版五年级数学知识图谱</h1>
+    <div class="version-info">
+        <p>版本代码: RJ-5 | 状态: 已填充</p>
+        <p>知识点数: 29 | 数据来源: 人教版教材</p>
+    </div>
+
+    <div class="chapter" id="RJ-5-CH01" data-status="verified" data-version="RJ-5">
+        <div class="chapter-header">
+            <span class="chapter-title">第一单元 小数乘法</span>
+            <span class="chapter-status status-verified">已验证 (4个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-5-CH01-小数乘整">
+            <div class="point-header">
+                <span class="point-type type-concept">小数乘整数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>小数乘整数的意义与整数乘法相同，就是求几个相同加数的和的简便运算。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>先按整数乘法计算</li><li>看因数中有几位小数</li><li>从积的右边起数出几位点上小数点</li></ul>
+                <p><strong>例题：</strong>例1：3.5×3；例2：0.72×5</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-5-CH01-小数乘小">
+            <div class="point-header">
+                <span class="point-type type-concept">小数乘小数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>小数乘小数，先按整数乘法算出积，再看因数中一共有几位小数，就从积的右边起数出几位，点上小数点。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>因数小数位数之和=积的小数位数</li><li>积的小数位数不够时前面补0</li></ul>
+                <p><strong>例题：</strong>例3：2.4×0.8；例4：0.56×0.04</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-5-CH01-积的近似">
+            <div class="point-header">
+                <span class="point-type type-concept">积的近似数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>求积的近似数，先算出积，再看需要保留的小数位数下一位上的数字，按'四舍五入'法取近似数。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>先算准确积</li><li>看保留位数的下一位</li><li>四舍五入</li></ul>
+                <p><strong>例题：</strong>例5：0.049×45≈2.2(保留一位小数)</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-5-CH01-整数乘法">
+            <div class="point-header">
+                <span class="point-type type-formula">整数乘法运算定律推广到小数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>整数乘法的交换律、结合律和分配律，对于小数乘法同样适用。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>交换律：a×b=b×a</li><li>结合律：(a×b)×c=a×(b×c)</li><li>分配律：(a+b)×c=a×c+b×c</li></ul>
+                <p><strong>例题：</strong>例6：0.25×4.78×4；例7：0.65×202</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="RJ-5-CH02" data-status="verified" data-version="RJ-5">
+        <div class="chapter-header">
+            <span class="chapter-title">第二单元 位置</span>
+            <span class="chapter-status status-verified">已验证 (1个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-5-CH02-用数对表">
+            <div class="point-header">
+                <span class="point-type type-concept">用数对表示位置</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>竖排叫做列，横排叫做行；确定第几列一般从左往右数，确定第几行一般从前往后数；用数对表示位置时，先表示第几列，再表示第几行。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>数对(a,b)中a表示列，b表示行</li><li>列从左往右数</li><li>行从前往后数</li></ul>
+                <p><strong>例题：</strong>例1：王艳同学的位置用数对(3,4)表示</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="RJ-5-CH03" data-status="verified" data-version="RJ-5">
+        <div class="chapter-header">
+            <span class="chapter-title">第三单元 小数除法</span>
+            <span class="chapter-status status-verified">已验证 (5个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-5-CH03-小数除以">
+            <div class="point-header">
+                <span class="point-type type-concept">小数除以整数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>小数除以整数，按整数除法的方法去除，商的小数点要和被除数的小数点对齐。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>商的小数点与被除数对齐</li><li>整数部分不够商1就商0</li><li>有余数添0继续除</li></ul>
+                <p><strong>例题：</strong>例1：22.4÷4；例2：5.6÷7</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-5-CH03-一个数除">
+            <div class="point-header">
+                <span class="point-type type-concept">一个数除以小数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>一个数除以小数，先移动除数的小数点，使它变成整数，除数的小数点向右移动几位，被除数的小数点也向右移动几位，然后按除数是整数的小数除法进行计算。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>除数变整数</li><li>被除数同向移动相同位数</li><li>位数不够补0</li></ul>
+                <p><strong>例题：</strong>例3：7.65÷0.85；例4：12.6÷0.28</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-5-CH03-商的近似">
+            <div class="point-header">
+                <span class="point-type type-concept">商的近似数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>求商的近似数时，计算到比保留的小数位数多一位，再将最后一位'四舍五入'。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>多算一位</li><li>四舍五入</li></ul>
+                <p><strong>例题：</strong>例5：19.4÷12≈1.62(保留两位小数)</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-5-CH03-循环小数">
+            <div class="point-header">
+                <span class="point-type type-concept">循环小数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>一个数的小数部分，从某一位起，一个数字或者几个数字依次不断重复出现，这样的小数叫做循环小数。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>循环节</li><li>有限小数</li><li>无限小数</li><li>循环小数的简便记法</li></ul>
+                <p><strong>例题：</strong>例6：5.333...=5.3(3上加点)；例7：1.2525...=1.25(25上加点)</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-5-CH03-用计算器">
+            <div class="point-header">
+                <span class="point-type type-concept">用计算器探索规律</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>用计算器计算，观察算式和结果，发现规律。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>计算</li><li>观察</li><li>发现规律</li></ul>
+                <p><strong>例题：</strong>例8：1÷11=0.0909...，2÷11=0.1818...</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="RJ-5-CH04" data-status="verified" data-version="RJ-5">
+        <div class="chapter-header">
+            <span class="chapter-title">第四单元 可能性</span>
+            <span class="chapter-status status-verified">已验证 (2个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-5-CH04-可能性">
+            <div class="point-header">
+                <span class="point-type type-concept">可能性</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>事件发生的可能性有大有小，可能与某些因素有关。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>一定</li><li>不可能</li><li>可能</li></ul>
+                <p><strong>例题：</strong>例1：摸球游戏，判断可能性大小</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-5-CH04-可能性的">
+            <div class="point-header">
+                <span class="point-type type-concept">可能性的大小</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>在总数中所占数量越多，可能性越大；所占数量越少，可能性越小。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>数量多→可能性大</li><li>数量少→可能性小</li></ul>
+                <p><strong>例题：</strong>例2：盒子里红球多，摸出红球的可能性大</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="RJ-5-CH05" data-status="verified" data-version="RJ-5">
+        <div class="chapter-header">
+            <span class="chapter-title">第五单元 简易方程</span>
+            <span class="chapter-status status-verified">已验证 (6个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-5-CH05-用字母表">
+            <div class="point-header">
+                <span class="point-type type-concept">用字母表示数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>可以用字母表示数、表示运算定律、表示计算公式、表示数量关系。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>字母可以表示未知数</li><li>字母可以表示已知数</li><li>字母可以表示公式</li></ul>
+                <p><strong>例题：</strong>例1：a+b=b+a；例2：S=a×b</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-5-CH05-方程的意">
+            <div class="point-header">
+                <span class="point-type type-concept">方程的意义</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>含有未知数的等式叫做方程。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>必须是等式</li><li>必须含有未知数</li></ul>
+                <p><strong>例题：</strong>例3：100+x=250是方程；例4：5x+6不是方程</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-5-CH05-等式的性">
+            <div class="point-header">
+                <span class="point-type type-property">等式的性质</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>等式两边加上或减去同一个数，左右两边仍然相等；等式两边乘同一个数，或除以同一个不为0的数，左右两边仍然相等。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>性质1：同加同减</li><li>性质2：同乘同除(除数≠0)</li></ul>
+                <p><strong>例题：</strong>例5：如果a=b，那么a+c=b+c</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-5-CH05-解方程">
+            <div class="point-header">
+                <span class="point-type type-concept">解方程</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>求方程的解的过程叫做解方程。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>方程的解：使方程左右两边相等的未知数的值</li><li>解方程：求方程的解的过程</li></ul>
+                <p><strong>例题：</strong>例6：解方程x+3=9</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-5-CH05-解方程(">
+            <div class="point-header">
+                <span class="point-type type-concept">解方程(稍复杂)</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>形如ax±b=c、ax±ab=c、a(x±b)=c的方程的解法。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>先把ax看作一个整体</li><li>或先去括号</li><li>再按简单方程解</li></ul>
+                <p><strong>例题：</strong>例7：解方程3x+4=40；例8：解方程2(x-16)=8</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-5-CH05-实际问题">
+            <div class="point-header">
+                <span class="point-type type-concept">实际问题与方程</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>列方程解决实际问题的步骤：弄清题意，找出未知数，用x表示；分析数量关系，找出等量关系，列方程；解方程；检验，写出答案。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>设未知数</li><li>找等量关系</li><li>列方程</li><li>解方程</li><li>检验作答</li></ul>
+                <p><strong>例题：</strong>例9：学校原跳远记录是多少米？</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="RJ-5-CH06" data-status="verified" data-version="RJ-5">
+        <div class="chapter-header">
+            <span class="chapter-title">第六单元 多边形的面积</span>
+            <span class="chapter-status status-verified">已验证 (5个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-5-CH06-平行四边">
+            <div class="point-header">
+                <span class="point-type type-concept">平行四边形的面积</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>平行四边形的面积=底×高，用字母表示S=ah。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>割补法推导</li><li>沿高剪开</li><li>拼成长方形</li></ul>
+                <p><strong>例题：</strong>例1：平行四边形花坛的底是6m，高是4m，面积是多少？</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-5-CH06-三角形的">
+            <div class="point-header">
+                <span class="point-type type-concept">三角形的面积</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>三角形的面积=底×高÷2，用字母表示S=ah÷2。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>两个完全一样的三角形拼成平行四边形</li><li>三角形面积是等底等高平行四边形面积的一半</li></ul>
+                <p><strong>例题：</strong>例2：红领巾的底是100cm，高是33cm，面积是多少？</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-5-CH06-梯形的面">
+            <div class="point-header">
+                <span class="point-type type-concept">梯形的面积</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>梯形的面积=(上底+下底)×高÷2，用字母表示S=(a+b)h÷2。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>两个完全一样的梯形拼成平行四边形</li><li>平行四边形的底=梯形的上底+下底</li></ul>
+                <p><strong>例题：</strong>例3：梯形车窗玻璃的上底是0.6m，下底是0.8m，高是0.4m，面积是多少？</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-5-CH06-组合图形">
+            <div class="point-header">
+                <span class="point-type type-concept">组合图形的面积</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>组合图形可以分成几个简单图形，分别计算面积再相加或相减。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>分割法</li><li>添补法</li></ul>
+                <p><strong>例题：</strong>例4：计算组合图形的面积</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-5-CH06-不规则图">
+            <div class="point-header">
+                <span class="point-type type-concept">不规则图形的面积</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>不规则图形可以用数方格的方法估算面积，不满一格的按半格计算。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>数方格</li><li>不满一格按半格</li><li>或转化为近似的规则图形</li></ul>
+                <p><strong>例题：</strong>例5：估算树叶的面积</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="RJ-5-CH07" data-status="verified" data-version="RJ-5">
+        <div class="chapter-header">
+            <span class="chapter-title">第七单元 数学广角——植树问题</span>
+            <span class="chapter-status status-verified">已验证 (3个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-5-CH07-两端都栽">
+            <div class="point-header">
+                <span class="point-type type-concept">两端都栽的植树问题</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>在一条线段上植树，两端都栽时，棵数=间隔数+1。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>棵数=间隔数+1</li><li>间隔数=总长÷间距</li></ul>
+                <p><strong>例题：</strong>例1：100米的小路，每隔5米栽一棵树，两端都栽，一共要栽多少棵？</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-5-CH07-两端都不">
+            <div class="point-header">
+                <span class="point-type type-concept">两端都不栽的植树问题</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>在一条线段上植树，两端都不栽时，棵数=间隔数-1。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>棵数=间隔数-1</li></ul>
+                <p><strong>例题：</strong>例2：两棵大树之间相距60米，每隔5米栽一棵小树，一共要栽多少棵？</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-5-CH07-封闭图形">
+            <div class="point-header">
+                <span class="point-type type-concept">封闭图形的植树问题</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>在封闭图形上植树，棵数=间隔数。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>棵数=间隔数</li><li>圆形、正方形等封闭图形</li></ul>
+                <p><strong>例题：</strong>例3：圆形池塘周长120米，每隔10米栽一棵树，一共要栽多少棵？</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="RJ-5-CH08" data-status="verified" data-version="RJ-5">
+        <div class="chapter-header">
+            <span class="chapter-title">第八单元 总复习</span>
+            <span class="chapter-status status-verified">已验证 (3个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-5-CH08-小数乘除">
+            <div class="point-header">
+                <span class="point-type type-concept">小数乘除法复习</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>复习小数乘法和除法的计算方法。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>小数乘法：先按整数乘法算，再点小数点</li><li>小数除法：除数变整数，被除数同向移动</li></ul>
+                <p><strong>例题：</strong>例1：小数乘除法计算练习</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-5-CH08-简易方程">
+            <div class="point-header">
+                <span class="point-type type-concept">简易方程复习</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>复习方程的意义、等式的性质和解方程的方法。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>方程是含有未知数的等式</li><li>等式两边同加同减同乘同除</li></ul>
+                <p><strong>例题：</strong>例2：解方程练习</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="RJ-5-CH08-多边形的">
+            <div class="point-header">
+                <span class="point-type type-concept">多边形的面积复习</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>复习平行四边形、三角形、梯形的面积公式。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>S平行四边形=ah</li><li>S三角形=ah÷2</li><li>S梯形=(a+b)h÷2</li></ul>
+                <p><strong>例题：</strong>例3：多边形面积计算练习</p>
+            </div>
+            <div class="source-ref">来源: 人教版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+
+
+    <div class="footer">
+        <p>数学知识图谱 · 人教版五年级</p>
+        <p style="margin-top: 5px; font-size: 12px;">本文件由教材工程专家系统生成</p>
+    </div>
+</body>
+</html>

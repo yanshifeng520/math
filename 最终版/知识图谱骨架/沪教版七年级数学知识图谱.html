@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>沪教版七年级数学知识图谱</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; 
+               background: #f8f9fa; color: #2c3e50; line-height: 1.6; padding: 20px; }
+        h1 { text-align: center; color: #2c3e50; margin-bottom: 30px; 
+              background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+              color: white; padding: 30px; border-radius: 12px; }
+        .version-info { text-align: center; margin-bottom: 20px; color: #7f8c8d; }
+        .chapter { margin: 20px 0; border-left: 4px solid #3498db; 
+                    padding-left: 15px; background: white; 
+                    border-radius: 8px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+        .chapter-header { display: flex; justify-content: space-between; align-items: center; 
+                           margin-bottom: 15px; padding-bottom: 10px; 
+                           border-bottom: 1px solid #ecf0f1; }
+        .chapter-title { font-size: 20px; font-weight: bold; color: #2c3e50; }
+        .chapter-status { font-size: 12px; padding: 4px 10px; border-radius: 12px; }
+        .status-empty { background: #f39c12; color: white; }
+        .status-verified { background: #27ae60; color: white; }
+        .knowledge-point { margin: 10px 0; padding: 15px; background: #f8f9fa; 
+                            border-radius: 8px; border-left: 3px solid #27ae60; }
+        .point-header { display: flex; gap: 10px; margin-bottom: 10px; }
+        .point-type { font-size: 11px; padding: 2px 8px; border-radius: 10px; 
+                       font-weight: bold; color: white; }
+        .type-concept { background: #3498db; }
+        .type-property { background: #27ae60; }
+        .type-formula { background: #e67e22; }
+        .type-theorem { background: #9b59b6; }
+        .type-determination { background: #e74c3c; }
+        .point-content { color: #34495e; margin: 8px 0; }
+        .point-content p { margin: 8px 0; }
+        .point-content ul { margin-left: 20px; }
+        .point-content li { margin: 4px 0; }
+        .source-ref { font-size: 12px; color: #7f8c8d; margin-top: 8px; 
+                       font-style: italic; border-top: 1px dashed #ecf0f1; 
+                       padding-top: 5px; }
+        .footer { text-align: center; margin-top: 40px; padding: 20px; 
+                   color: #7f8c8d; font-size: 14px; 
+                   border-top: 1px solid #ecf0f1; }
+    </style>
+</head>
+<body>
+    <h1>沪教版七年级数学知识图谱</h1>
+    <div class="version-info">
+        <p>版本代码: HJ-7 | 状态: 已填充</p>
+        <p>知识点数: 30 | 数据来源: 沪教版教材</p>
+    </div>
+
+    <div class="chapter" id="HJ-7-CH01" data-status="verified" data-version="HJ-7">
+        <div class="chapter-header">
+            <span class="chapter-title">第一章 数的整除</span>
+            <span class="chapter-status status-verified">已验证 (5个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-7-CH01-整数和整">
+            <div class="point-header">
+                <span class="point-type type-concept">整数和整除</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>整数包括正整数、零、负整数；整数a除以整数b，如果除得的商是整数而余数为零，我们就说a能被b整除。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>a能被b整除的条件：a÷b的商是整数，余数为0</li><li>整除要求被除数、除数、商都是整数</li></ul>
+                <p><strong>例题：</strong>例1：判断哪些算式能整除</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-7-CH01-因数和倍">
+            <div class="point-header">
+                <span class="point-type type-concept">因数和倍数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>整数a能被整数b整除，a就叫做b的倍数，b就叫做a的因数。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>因数和倍数是相互依存的</li><li>一个数的因数个数是有限的</li><li>一个数的倍数个数是无限的</li></ul>
+                <p><strong>例题：</strong>例2：求一个数的因数和倍数</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-7-CH01-素数、合">
+            <div class="point-header">
+                <span class="point-type type-concept">素数、合数与分解素因数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>一个正整数，如果只有1和它本身两个因数，叫做素数；如果除了1和它本身以外还有别的因数，叫做合数。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>1既不是素数也不是合数</li><li>最小的素数是2</li><li>分解素因数的方法：短除法</li></ul>
+                <p><strong>例题：</strong>例3：分解素因数</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-7-CH01-公因数与">
+            <div class="point-header">
+                <span class="point-type type-concept">公因数与最大公因数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>几个数公有的因数，叫做这几个数的公因数，其中最大的一个叫做这几个数的最大公因数。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>求最大公因数的方法：列举法、短除法</li></ul>
+                <p><strong>例题：</strong>例4：求两个数的最大公因数</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-7-CH01-公倍数与">
+            <div class="point-header">
+                <span class="point-type type-concept">公倍数与最小公倍数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>几个数公有的倍数，叫做这几个数的公倍数，其中最小的一个叫做这几个数的最小公倍数。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>求最小公倍数的方法：列举法、短除法</li></ul>
+                <p><strong>例题：</strong>例5：求两个数的最小公倍数</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="HJ-7-CH02" data-status="verified" data-version="HJ-7">
+        <div class="chapter-header">
+            <span class="chapter-title">第二章 分数</span>
+            <span class="chapter-status status-verified">已验证 (4个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-7-CH02-分数的基">
+            <div class="point-header">
+                <span class="point-type type-property">分数的基本性质</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>分数的分子和分母都乘以或除以同一个不为零的数，所得的分数与原分数的大小相等。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>分子分母同乘同除(不为0)，分数大小不变</li><li>约分</li><li>通分</li></ul>
+                <p><strong>例题：</strong>例1：约分和通分</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-7-CH02-分数的加">
+            <div class="point-header">
+                <span class="point-type type-concept">分数的加减法</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>同分母分数相加减，分母不变，分子相加减；异分母分数相加减，先通分，再按同分母分数加减法计算。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>同分母：分母不变，分子相加减</li><li>异分母：先通分，再加减</li></ul>
+                <p><strong>例题：</strong>例2：分数的加减运算</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-7-CH02-分数的乘">
+            <div class="point-header">
+                <span class="point-type type-concept">分数的乘法</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>分数乘以整数，用分数的分子和整数相乘的积作分子，分母不变；分数乘以分数，用分子相乘的积作分子，分母相乘的积作分母。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>分数×整数：分子×整数，分母不变</li><li>分数×分数：分子×分子，分母×分母</li></ul>
+                <p><strong>例题：</strong>例3：分数的乘法运算</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-7-CH02-分数的除">
+            <div class="point-header">
+                <span class="point-type type-concept">分数的除法</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>甲数除以乙数(0除外)，等于甲数乘以乙数的倒数。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>除以一个数=乘这个数的倒数</li><li>0不能作除数</li></ul>
+                <p><strong>例题：</strong>例4：分数的除法运算</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="HJ-7-CH03" data-status="verified" data-version="HJ-7">
+        <div class="chapter-header">
+            <span class="chapter-title">第三章 比和比例</span>
+            <span class="chapter-status status-verified">已验证 (4个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-7-CH03-比的意义">
+            <div class="point-header">
+                <span class="point-type type-concept">比的意义</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>两个数a与b相除，叫做a与b的比，记作a:b或a/b。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>a:b=a÷b=a/b</li><li>比的前项、后项、比值</li></ul>
+                <p><strong>例题：</strong>例1：求比值</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-7-CH03-比的基本">
+            <div class="point-header">
+                <span class="point-type type-property">比的基本性质</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>比的前项和后项同时乘以或除以相同的数(0除外)，比值不变。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>比的前项和后项同乘同除(0除外)</li><li>比值不变</li></ul>
+                <p><strong>例题：</strong>例2：化简比</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-7-CH03-比例">
+            <div class="point-header">
+                <span class="point-type type-concept">比例</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>表示两个比相等的式子叫做比例。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>比例的基本性质：外项积=内项积</li><li>即ad=bc</li></ul>
+                <p><strong>例题：</strong>例3：解比例</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-7-CH03-百分数的">
+            <div class="point-header">
+                <span class="point-type type-concept">百分数的应用</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>百分数在实际生活中的应用：合格率、出勤率、增长率等。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>合格率=合格产品数÷产品总数×100%</li><li>出勤率=出勤人数÷应出勤人数×100%</li></ul>
+                <p><strong>例题：</strong>例4：百分数的应用</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="HJ-7-CH04" data-status="verified" data-version="HJ-7">
+        <div class="chapter-header">
+            <span class="chapter-title">第四章 圆和扇形</span>
+            <span class="chapter-status status-verified">已验证 (3个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-7-CH04-圆的周长">
+            <div class="point-header">
+                <span class="point-type type-concept">圆的周长</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>围成圆的曲线的长叫做圆的周长。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>C=πd或C=2πr</li><li>π≈3.14</li></ul>
+                <p><strong>例题：</strong>例1：求圆的周长</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-7-CH04-圆的面积">
+            <div class="point-header">
+                <span class="point-type type-concept">圆的面积</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>圆所占平面的大小叫做圆的面积。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>S=πr²</li></ul>
+                <p><strong>例题：</strong>例2：求圆的面积</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-7-CH04-扇形">
+            <div class="point-header">
+                <span class="point-type type-concept">扇形</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>由组成圆心角的两条半径和圆心角所对的弧围成的图形叫做扇形。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>扇形的弧长l=(nπr)/180</li><li>扇形的面积S=(n/360)×πr²</li></ul>
+                <p><strong>例题：</strong>例3：求扇形的弧长和面积</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="HJ-7-CH05" data-status="verified" data-version="HJ-7">
+        <div class="chapter-header">
+            <span class="chapter-title">第五章 有理数</span>
+            <span class="chapter-status status-verified">已验证 (8个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-7-CH05-有理数的">
+            <div class="point-header">
+                <span class="point-type type-concept">有理数的意义</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>整数和分数统称为有理数。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>有理数可以写成p/q的形式(p,q为整数，q≠0)</li></ul>
+                <p><strong>例题：</strong>例1：将有理数分类</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-7-CH05-数轴">
+            <div class="point-header">
+                <span class="point-type type-concept">数轴</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>规定了原点、正方向和单位长度的直线叫做数轴。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>原点表示0</li><li>正方向向右</li><li>单位长度统一</li></ul>
+                <p><strong>例题：</strong>例2：在数轴上表示有理数</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-7-CH05-相反数">
+            <div class="point-header">
+                <span class="point-type type-concept">相反数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>只有符号不同的两个数互为相反数。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>a的相反数是-a</li><li>a+(-a)=0</li></ul>
+                <p><strong>例题：</strong>例3：求一个数的相反数</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-7-CH05-绝对值">
+            <div class="point-header">
+                <span class="point-type type-concept">绝对值</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>一个数在数轴上所对应的点与原点的距离，叫做这个数的绝对值。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>|a|≥0</li><li>正数的绝对值是它本身</li><li>负数的绝对值是它的相反数</li></ul>
+                <p><strong>例题：</strong>例4：求有理数的绝对值</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-7-CH05-有理数的">
+            <div class="point-header">
+                <span class="point-type type-concept">有理数的加减法</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>同号两数相加，取原来的符号，并把绝对值相加；异号两数相加，绝对值相等时和为零，绝对值不等时，其和的绝对值为较大的绝对值减去较小的绝对值。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>同号相加，符号不变，绝对值相加</li><li>异号相加，取大号的符号，绝对值相减</li></ul>
+                <p><strong>例题：</strong>例5：有理数的加减运算</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-7-CH05-有理数的">
+            <div class="point-header">
+                <span class="point-type type-concept">有理数的乘除法</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>两数相乘，同号得正，异号得负，并把绝对值相乘；两数相除，同号得正，异号得负，并把绝对值相除。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>同号得正，异号得负</li><li>0不能作除数</li></ul>
+                <p><strong>例题：</strong>例6：有理数的乘除运算</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-7-CH05-有理数的">
+            <div class="point-header">
+                <span class="point-type type-concept">有理数的乘方</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>求n个相同因数的积的运算，叫做乘方。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>正数的任何次幂都是正数</li><li>负数的奇次幂是负数，偶次幂是正数</li></ul>
+                <p><strong>例题：</strong>例7：有理数的乘方运算</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-7-CH05-科学记数">
+            <div class="point-header">
+                <span class="point-type type-concept">科学记数法</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>把一个数写成a×10ⁿ(其中1≤|a|<10，n是正整数)的形式，这种记数方法叫做科学记数法。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>1≤|a|<10</li><li>n是整数</li></ul>
+                <p><strong>例题：</strong>例8：用科学记数法表示数</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="HJ-7-CH06" data-status="verified" data-version="HJ-7">
+        <div class="chapter-header">
+            <span class="chapter-title">第六章 一次方程(组)和一次不等式(组)</span>
+            <span class="chapter-status status-verified">已验证 (6个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-7-CH06-一元一次">
+            <div class="point-header">
+                <span class="point-type type-concept">一元一次方程</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>只含有一个未知数且未知数的次数是一次的方程叫做一元一次方程。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>只含一个未知数</li><li>未知数的次数是1</li></ul>
+                <p><strong>例题：</strong>例1：判断哪些是一元一次方程</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-7-CH06-等式的性">
+            <div class="point-header">
+                <span class="point-type type-property">等式的性质</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>等式两边同时加上(或减去)同一个数或同一个整式，所得结果仍是等式；等式两边同时乘以同一个数(或除以同一个不为0的数)，所得结果仍是等式。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>性质1：同加同减</li><li>性质2：同乘同除(除数≠0)</li></ul>
+                <p><strong>例题：</strong>例2：用等式的性质解方程</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-7-CH06-解一元一">
+            <div class="point-header">
+                <span class="point-type type-concept">解一元一次方程</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>求方程的解的过程叫做解方程。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>去分母</li><li>去括号</li><li>移项</li><li>合并同类项</li><li>系数化为1</li></ul>
+                <p><strong>例题：</strong>例3：解一元一次方程</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-7-CH06-二元一次">
+            <div class="point-header">
+                <span class="point-type type-concept">二元一次方程组</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>由几个含有同一个未知数的方程组成的方程组叫做方程组；如果方程组中含有两个未知数，且含未知数的项的次数都是一次，那么这样的方程组叫做二元一次方程组。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>含有两个未知数</li><li>未知数的次数都是1</li></ul>
+                <p><strong>例题：</strong>例4：解二元一次方程组</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-7-CH06-不等式及">
+            <div class="point-header">
+                <span class="point-type type-property">不等式及其性质</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>用不等号表示的关系式叫做不等式。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>性质1：同加同减，方向不变</li><li>性质2：同乘同除正数，方向不变</li><li>性质3：同乘同除负数，方向改变</li></ul>
+                <p><strong>例题：</strong>例5：用不等式的性质解不等式</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="HJ-7-CH06-一元一次">
+            <div class="point-header">
+                <span class="point-type type-concept">一元一次不等式组</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>由几个含有同一个未知数的一次不等式组成的不等式组，叫做一元一次不等式组。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>同大取大</li><li>同小取小</li><li>大小小大中间找</li><li>大大小小无解了</li></ul>
+                <p><strong>例题：</strong>例6：解一元一次不等式组</p>
+            </div>
+            <div class="source-ref">来源: 沪教版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+
+
+    <div class="footer">
+        <p>数学知识图谱 · 沪教版七年级</p>
+        <p style="margin-top: 5px; font-size: 12px;">本文件由教材工程专家系统生成</p>
+    </div>
+</body>
+</html>

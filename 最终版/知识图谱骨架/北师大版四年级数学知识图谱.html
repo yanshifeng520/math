@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>北师大版四年级数学知识图谱</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; 
+               background: #f8f9fa; color: #2c3e50; line-height: 1.6; padding: 20px; }
+        h1 { text-align: center; color: #2c3e50; margin-bottom: 30px; 
+              background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+              color: white; padding: 30px; border-radius: 12px; }
+        .version-info { text-align: center; margin-bottom: 20px; color: #7f8c8d; }
+        .chapter { margin: 20px 0; border-left: 4px solid #3498db; 
+                    padding-left: 15px; background: white; 
+                    border-radius: 8px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+        .chapter-header { display: flex; justify-content: space-between; align-items: center; 
+                           margin-bottom: 15px; padding-bottom: 10px; 
+                           border-bottom: 1px solid #ecf0f1; }
+        .chapter-title { font-size: 20px; font-weight: bold; color: #2c3e50; }
+        .chapter-status { font-size: 12px; padding: 4px 10px; border-radius: 12px; }
+        .status-empty { background: #f39c12; color: white; }
+        .status-verified { background: #27ae60; color: white; }
+        .knowledge-point { margin: 10px 0; padding: 15px; background: #f8f9fa; 
+                            border-radius: 8px; border-left: 3px solid #27ae60; }
+        .point-header { display: flex; gap: 10px; margin-bottom: 10px; }
+        .point-type { font-size: 11px; padding: 2px 8px; border-radius: 10px; 
+                       font-weight: bold; color: white; }
+        .type-concept { background: #3498db; }
+        .type-property { background: #27ae60; }
+        .type-formula { background: #e67e22; }
+        .type-theorem { background: #9b59b6; }
+        .type-determination { background: #e74c3c; }
+        .point-content { color: #34495e; margin: 8px 0; }
+        .point-content p { margin: 8px 0; }
+        .point-content ul { margin-left: 20px; }
+        .point-content li { margin: 4px 0; }
+        .source-ref { font-size: 12px; color: #7f8c8d; margin-top: 8px; 
+                       font-style: italic; border-top: 1px dashed #ecf0f1; 
+                       padding-top: 5px; }
+        .footer { text-align: center; margin-top: 40px; padding: 20px; 
+                   color: #7f8c8d; font-size: 14px; 
+                   border-top: 1px solid #ecf0f1; }
+    </style>
+</head>
+<body>
+    <h1>北师大版四年级数学知识图谱</h1>
+    <div class="version-info">
+        <p>版本代码: BSD-4 | 状态: 已填充</p>
+        <p>知识点数: 30 | 数据来源: 北师大版教材</p>
+    </div>
+
+    <div class="chapter" id="BSD-4-CH01" data-status="verified" data-version="BSD-4">
+        <div class="chapter-header">
+            <span class="chapter-title">第一单元 认识更大的数</span>
+            <span class="chapter-status status-verified">已验证 (5个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-4-CH01-计数单位">
+            <div class="point-header">
+                <span class="point-type type-concept">计数单位</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>一(个)、十、百、千、万、十万、百万、千万、亿都是计数单位，每相邻两个计数单位之间的进率都是10。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>10个一是十</li><li>10个十是百</li><li>10个千是万</li><li>10个千万是亿</li></ul>
+                <p><strong>例题：</strong>例1：认识计数单位</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-4-CH01-大数的读">
+            <div class="point-header">
+                <span class="point-type type-concept">大数的读写</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>读数时，从高位读起，一级一级往下读；写数时，从高位写起，一级一级往下写。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>读数：先分级，从高位读起</li><li>写数：从高位写起，没有单位写0</li></ul>
+                <p><strong>例题：</strong>例2：读写大数</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-4-CH01-大数的比">
+            <div class="point-header">
+                <span class="point-type type-concept">大数的比较</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>位数不同时，位数多的数大；位数相同时，从最高位比起。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>位数多>位数少</li><li>从高位比起</li></ul>
+                <p><strong>例题：</strong>例3：比较两个大数的大小</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-4-CH01-大数的改">
+            <div class="point-header">
+                <span class="point-type type-concept">大数的改写</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>把整万或整亿的数改写成用'万'或'亿'作单位的数。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>整万数：去掉末尾4个0，加'万'字</li><li>整亿数：去掉末尾8个0，加'亿'字</li></ul>
+                <p><strong>例题：</strong>例4：把大数改写成用'万'或'亿'作单位</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-4-CH01-近似数">
+            <div class="point-header">
+                <span class="point-type type-concept">近似数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>与实际接近的数叫做近似数；用'四舍五入'法求近似数。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>四舍五入法</li><li>近似数用'≈'表示</li></ul>
+                <p><strong>例题：</strong>例5：求一个数的近似数</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="BSD-4-CH02" data-status="verified" data-version="BSD-4">
+        <div class="chapter-header">
+            <span class="chapter-title">第二单元 线与角</span>
+            <span class="chapter-status status-verified">已验证 (5个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-4-CH02-线的认识">
+            <div class="point-header">
+                <span class="point-type type-concept">线的认识</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>线段有两个端点，可以度量长度；射线有一个端点，向一方无限延伸；直线没有端点，向两方无限延伸。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>线段：2个端点，可度量</li><li>射线：1个端点，无限长</li><li>直线：无端点，无限长</li></ul>
+                <p><strong>例题：</strong>例1：认识线段、射线、直线</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-4-CH02-相交与垂">
+            <div class="point-header">
+                <span class="point-type type-concept">相交与垂直</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>两条直线相交成直角时，这两条直线互相垂直。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>垂直是相交的特殊情况</li><li>垂线的画法</li><li>点到直线的距离</li></ul>
+                <p><strong>例题：</strong>例2：画垂线</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-4-CH02-平移与平">
+            <div class="point-header">
+                <span class="point-type type-concept">平移与平行</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>在同一平面内，不相交的两条直线叫做平行线。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>平行线永不相交</li><li>平行线间的距离处处相等</li></ul>
+                <p><strong>例题：</strong>例3：画平行线</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-4-CH02-角的度量">
+            <div class="point-header">
+                <span class="point-type type-concept">角的度量</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>用量角器量角的方法：把量角器的中心与角的顶点重合，0刻度线与角的一条边重合。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>量角器的使用方法</li><li>1度=60分</li></ul>
+                <p><strong>例题：</strong>例4：用量角器量角</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-4-CH02-角的分类">
+            <div class="point-header">
+                <span class="point-type type-concept">角的分类</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>锐角小于90°，直角等于90°，钝角大于90°小于180°，平角等于180°，周角等于360°。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>锐角<90°</li><li>直角=90°</li><li>钝角>90°</li><li>平角=180°</li><li>周角=360°</li></ul>
+                <p><strong>例题：</strong>例5：判断角的类型</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="BSD-4-CH03" data-status="verified" data-version="BSD-4">
+        <div class="chapter-header">
+            <span class="chapter-title">第三单元 乘法</span>
+            <span class="chapter-status status-verified">已验证 (3个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-4-CH03-三位数乘">
+            <div class="point-header">
+                <span class="point-type type-concept">三位数乘两位数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>先用两位数个位上的数去乘三位数，再用两位数十位上的数去乘三位数，最后把两次乘得的积相加。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>分两步乘</li><li>数位对齐</li><li>积相加</li></ul>
+                <p><strong>例题：</strong>例1：114×21</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-4-CH03-估算">
+            <div class="point-header">
+                <span class="point-type type-concept">估算</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>估算时，把乘数看成与它接近的整十、整百数，再进行计算。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>四舍五入法取近似数</li><li>估算结果用'≈'表示</li></ul>
+                <p><strong>例题：</strong>例2：估算体育场能容纳多少名观众</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-4-CH03-有趣的算">
+            <div class="point-header">
+                <span class="point-type type-concept">有趣的算式</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>探索算式中的规律。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>观察算式特点</li><li>发现规律</li><li>运用规律</li></ul>
+                <p><strong>例题：</strong>例3：探索算式规律</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="BSD-4-CH04" data-status="verified" data-version="BSD-4">
+        <div class="chapter-header">
+            <span class="chapter-title">第四单元 运算律</span>
+            <span class="chapter-status status-verified">已验证 (6个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-4-CH04-四则混合">
+            <div class="point-header">
+                <span class="point-type type-concept">四则混合运算</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>先乘除后加减，同级运算从左往右，有括号先算括号里。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>先乘除后加减</li><li>同级运算从左往右</li><li>有括号先算括号里</li></ul>
+                <p><strong>例题：</strong>例1：四则混合运算</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-4-CH04-加法交换">
+            <div class="point-header">
+                <span class="point-type type-concept">加法交换律</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>两个数相加，交换加数的位置，和不变，a+b=b+a。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>a+b=b+a</li></ul>
+                <p><strong>例题：</strong>例2：运用加法交换律简便计算</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-4-CH04-乘法交换">
+            <div class="point-header">
+                <span class="point-type type-concept">乘法交换律</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>两个数相乘，交换乘数的位置，积不变，a×b=b×a。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>a×b=b×a</li></ul>
+                <p><strong>例题：</strong>例3：运用乘法交换律简便计算</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-4-CH04-加法结合">
+            <div class="point-header">
+                <span class="point-type type-concept">加法结合律</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>三个数相加，先把前两个数相加，或者先把后两个数相加，和不变。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>(a+b)+c=a+(b+c)</li></ul>
+                <p><strong>例题：</strong>例4：运用加法结合律简便计算</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-4-CH04-乘法结合">
+            <div class="point-header">
+                <span class="point-type type-concept">乘法结合律</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>三个数相乘，先把前两个数相乘，或者先把后两个数相乘，积不变。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>(a×b)×c=a×(b×c)</li></ul>
+                <p><strong>例题：</strong>例5：运用乘法结合律简便计算</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-4-CH04-乘法分配">
+            <div class="point-header">
+                <span class="point-type type-concept">乘法分配律</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>两个数的和与一个数相乘，可以先把它们分别与这个数相乘，再相加。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>(a+b)×c=a×c+b×c</li></ul>
+                <p><strong>例题：</strong>例6：运用乘法分配律简便计算</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="BSD-4-CH05" data-status="verified" data-version="BSD-4">
+        <div class="chapter-header">
+            <span class="chapter-title">第五单元 方向与位置</span>
+            <span class="chapter-status status-verified">已验证 (2个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-4-CH05-描述路线">
+            <div class="point-header">
+                <span class="point-type type-concept">描述路线图</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>描述路线图时，要说清楚方向和距离。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>方向：东、南、西、北等</li><li>距离：多少米</li></ul>
+                <p><strong>例题：</strong>例1：描述路线图</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-4-CH05-用数对确">
+            <div class="point-header">
+                <span class="point-type type-concept">用数对确定位置</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>用数对表示位置时，先表示第几列，再表示第几行，写作(列数,行数)。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>数对(a,b)中a表示列，b表示行</li></ul>
+                <p><strong>例题：</strong>例2：用数对表示位置</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="BSD-4-CH06" data-status="verified" data-version="BSD-4">
+        <div class="chapter-header">
+            <span class="chapter-title">第六单元 除法</span>
+            <span class="chapter-status status-verified">已验证 (4个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-4-CH06-除数是整">
+            <div class="point-header">
+                <span class="point-type type-concept">除数是整十数的除法</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>先看被除数的前两位，如果前两位比除数小，就看前三位。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>先看被除数前两位</li><li>前两位不够看前三位</li></ul>
+                <p><strong>例题：</strong>例1：80÷20</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-4-CH06-三位数除">
+            <div class="point-header">
+                <span class="point-type type-concept">三位数除以两位数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>先用四舍五入法把除数看作整十数来试商，再调整商的大小。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>四舍五入法试商</li><li>初商可能偏大或偏小，需要调整</li></ul>
+                <p><strong>例题：</strong>例2：154÷22</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-4-CH06-商不变的">
+            <div class="point-header">
+                <span class="point-type type-concept">商不变的规律</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>被除数和除数同时乘或除以相同的数(0除外)，商不变。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>被除数和除数同乘同除(0除外)</li><li>商不变</li></ul>
+                <p><strong>例题：</strong>例3：运用商不变的规律简便计算</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-4-CH06-路程、时">
+            <div class="point-header">
+                <span class="point-type type-concept">路程、时间与速度</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>路程=速度×时间；速度=路程÷时间；时间=路程÷速度。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>路程=速度×时间</li><li>速度=路程÷时间</li><li>时间=路程÷速度</li></ul>
+                <p><strong>例题：</strong>例4：路程、时间、速度的计算</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="BSD-4-CH07" data-status="verified" data-version="BSD-4">
+        <div class="chapter-header">
+            <span class="chapter-title">第七单元 生活中的负数</span>
+            <span class="chapter-status status-verified">已验证 (2个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-4-CH07-温度">
+            <div class="point-header">
+                <span class="point-type type-concept">温度</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>零上温度用正数表示，零下温度用负数表示。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>零上温度：+5℃或5℃</li><li>零下温度：-5℃</li><li>0℃是零上和零下的分界</li></ul>
+                <p><strong>例题：</strong>例1：读写温度</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-4-CH07-正负数">
+            <div class="point-header">
+                <span class="point-type type-concept">正负数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>大于0的数是正数，小于0的数是负数，0既不是正数也不是负数。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>正数>0</li><li>负数<0</li><li>0既不是正数也不是负数</li></ul>
+                <p><strong>例题：</strong>例2：用正负数表示海拔、收支等</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="BSD-4-CH08" data-status="verified" data-version="BSD-4">
+        <div class="chapter-header">
+            <span class="chapter-title">数学好玩 数学好玩</span>
+            <span class="chapter-status status-verified">已验证 (3个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-4-CH08-滴水实验">
+            <div class="point-header">
+                <span class="point-type type-concept">滴水实验</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>通过实验了解水资源的珍贵，培养节约用水的意识。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>实验设计</li><li>数据收集</li><li>数据分析</li></ul>
+                <p><strong>例题：</strong>例1：滴水实验</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-4-CH08-编码">
+            <div class="point-header">
+                <span class="point-type type-concept">编码</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>数字编码在生活中有广泛的应用，如身份证号码、邮政编码等。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>身份证号码的组成</li><li>邮政编码的含义</li></ul>
+                <p><strong>例题：</strong>例2：身份证号码的解读</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-4-CH08-数图形的">
+            <div class="point-header">
+                <span class="point-type type-concept">数图形的学问</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>按一定的顺序数图形，可以做到不重复、不遗漏。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>有序思考</li><li>分类计数</li><li>找规律</li></ul>
+                <p><strong>例题：</strong>例3：数线段、数角、数三角形</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+
+
+    <div class="footer">
+        <p>数学知识图谱 · 北师大版四年级</p>
+        <p style="margin-top: 5px; font-size: 12px;">本文件由教材工程专家系统生成</p>
+    </div>
+</body>
+</html>

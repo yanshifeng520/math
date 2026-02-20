@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>人教版六年级数学知识图谱</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: #f8f9fa; color: #2c3e50; line-height: 1.6; min-height: 100vh; }
+        .container { max-width: 100%; padding: 16px; box-sizing: border-box; }
+        .page-section { display: none; animation: fadeIn 0.3s ease; min-height: 100vh; }
+        .page-section:target { display: block; }
+        #home { display: block; }
+        .page-section:target ~ #home { display: none; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+        .grid-home { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; padding: 20px; max-width: 600px; margin: 0 auto; }
+        .grade-card { padding: 30px; border-radius: 12px; text-align: center; text-decoration: none; display: flex; flex-direction: column; justify-content: center; min-height: 120px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); transition: transform 0.2s; }
+        .grade-card:active { transform: scale(0.98); }
+        .grade-card .icon { font-size: 32px; margin-bottom: 8px; }
+        .grade-card .title { font-size: 20px; font-weight: bold; color: white; }
+        .grade-card .subtitle { font-size: 14px; opacity: 0.9; margin-top: 4px; color: white; }
+        .chapter-list { display: flex; flex-direction: column; gap: 12px; }
+        .chapter-card { background: white; padding: 20px; border-radius: 12px; text-decoration: none; color: #2c3e50; box-shadow: 0 2px 8px rgba(0,0,0,0.08); display: block; transition: transform 0.2s; }
+        .chapter-card:active { transform: scale(0.98); }
+        .chapter-card .chapter-num { font-size: 12px; color: #7f8c8d; margin-bottom: 4px; }
+        .chapter-card .chapter-name { font-size: 18px; font-weight: bold; }
+        .chapter-card .chapter-info { font-size: 14px; color: #7f8c8d; margin-top: 8px; }
+        .header-nav { color: white; padding: 20px; position: sticky; top: 0; z-index: 10; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .header-nav .back-link { color: white; text-decoration: none; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 16px; }
+        .header-nav h2 { margin: 10px 0 0 0; font-size: 24px; }
+        .header-nav .subtitle { font-size: 14px; opacity: 0.8; margin-top: 5px; }
+        .knowledge-card { background: white; padding: 20px; border-radius: 12px; margin-bottom: 16px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+        .knowledge-card .card-header { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
+        .knowledge-card .tag { padding: 4px 12px; border-radius: 20px; font-size: 12px; font-weight: bold; color: white; }
+        .knowledge-card .title { margin: 0; color: #2c3e50; font-size: 18px; font-weight: bold; }
+        .knowledge-card .content { margin: 0; color: #34495e; line-height: 1.6; }
+        .knowledge-card .formula-box { background: #fef5e7; padding: 15px; border-radius: 8px; font-family: 'Courier New', monospace; font-size: 16px; text-align: center; color: #d35400; margin-top: 10px; }
+        .formula-entry { display: block; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 16px; border-radius: 10px; text-align: center; text-decoration: none; margin-top: 20px; font-weight: bold; min-height: 44px; }
+        .prev-next-nav { display: flex; gap: 12px; margin-top: 30px; padding-bottom: 40px; }
+        .prev-next-nav a { flex: 1; padding: 14px; border-radius: 8px; text-align: center; text-decoration: none; min-height: 44px; display: flex; align-items: center; justify-content: center; font-size: 16px; }
+        .prev-btn { background: #95a5a6; color: white; }
+        .next-btn { background: #3498db; color: white; font-weight: bold; }
+        .formula-list { background: white; padding: 20px; border-radius: 12px; margin-bottom: 16px; }
+        .formula-list h3 { margin-top: 0; border-bottom: 2px solid; padding-bottom: 10px; margin-bottom: 15px; }
+        .formula-item { padding: 15px; border-radius: 8px; margin: 10px 0; border-left: 4px solid; }
+        .formula-item .name { font-weight: bold; margin-bottom: 5px; }
+        .formula-item .expr { font-family: 'Courier New', monospace; font-size: 16px; color: #2c3e50; }
+        @media (max-width: 600px) { .grid-home { grid-template-columns: 1fr; padding: 16px; } h1 { font-size: 24px; } h2 { font-size: 20px; } .header-nav h2 { font-size: 20px; } .grade-card { min-height: 100px; padding: 20px; } }
+        .bg-blue { background: #3498db; } .bg-green { background: #27ae60; } .bg-purple { background: #9b59b6; } .bg-orange { background: #e67e22; }
+        .border-blue { border-left-color: #3498db; } .border-green { border-left-color: #27ae60; } .border-purple { border-left-color: #9b59b6; } .border-orange { border-left-color: #e67e22; }
+        .text-blue { color: #3498db; } .text-green { color: #27ae60; } .text-purple { color: #9b59b6; } .text-orange { color: #e67e22; }
+    </style>
+</head>
+<body>
+
+<!-- 首页 -->
+<section id="home" class="page-section">
+    <header style="text-align: center; padding: 40px 20px; background: linear-gradient(135deg, #e67e22 0%, #e67e22dd 100%); color: white;">
+        <h1 style="margin: 0; font-size: 28px;">人教版六年级数学</h1>
+        <p style="margin: 10px 0 0 0; opacity: 0.9;">知识图谱</p>
+        <p style="margin: 5px 0 0 0; opacity: 0.8; font-size: 14px;">共8章</p>
+    </header>
+
+    <div class="grid-home">
+        <a href="#chapters" class="grade-card bg-blue">
+            <div class="icon">📖</div>
+            <div class="title">章节列表</div>
+            <div class="subtitle">8章知识点</div>
+        </a>
+        <a href="#formulas" class="grade-card bg-purple">
+            <div class="icon">📋</div>
+            <div class="title">公式速查</div>
+            <div class="subtitle">核心公式汇总</div>
+        </a>
+    </div>
+</section>
+
+<!-- 章节列表页 -->
+<section id="chapters" class="page-section">
+    <div class="header-nav" style="background: #e67e22;">
+        <a href="#home" class="back-link">← 返回首页</a>
+        <h2>章节列表</h2>
+    </div>
+    <div class="container">
+        <div class="chapter-list">
+            <a href="#ch1" class="chapter-card" style="border-left: 4px solid #3498db;">
+                <div class="chapter-num">第1章</div>
+                <div class="chapter-name">分数乘法</div>
+                <div class="chapter-info">分数乘整数、分数</div>
+            </a>
+            <a href="#ch2" class="chapter-card" style="border-left: 4px solid #27ae60;">
+                <div class="chapter-num">第2章</div>
+                <div class="chapter-name">位置与方向（二）</div>
+                <div class="chapter-info">用方向和距离确定位置</div>
+            </a>
+            <a href="#ch3" class="chapter-card" style="border-left: 4px solid #3498db;">
+                <div class="chapter-num">第3章</div>
+                <div class="chapter-name">分数除法</div>
+                <div class="chapter-info">倒数、分数除法</div>
+            </a>
+            <a href="#ch4" class="chapter-card" style="border-left: 4px solid #27ae60;">
+                <div class="chapter-num">第4章</div>
+                <div class="chapter-name">比</div>
+                <div class="chapter-info">比的意义与性质</div>
+            </a>
+            <a href="#ch5" class="chapter-card" style="border-left: 4px solid #3498db;">
+                <div class="chapter-num">第5章</div>
+                <div class="chapter-name">圆</div>
+                <div class="chapter-info">圆的认识、周长、面积</div>
+            </a>
+            <a href="#ch6" class="chapter-card" style="border-left: 4px solid #27ae60;">
+                <div class="chapter-num">第6章</div>
+                <div class="chapter-name">百分数（一）</div>
+                <div class="chapter-info">百分数的意义与应用</div>
+            </a>
+            <a href="#ch7" class="chapter-card" style="border-left: 4px solid #3498db;">
+                <div class="chapter-num">第7章</div>
+                <div class="chapter-name">扇形统计图</div>
+                <div class="chapter-info">统计图表</div>
+            </a>
+            <a href="#ch8" class="chapter-card" style="border-left: 4px solid #27ae60;">
+                <div class="chapter-num">第8章</div>
+                <div class="chapter-name">数学广角——数与形</div>
+                <div class="chapter-info">数形结合</div>
+            </a>
+        </div>
+    </div>
+</section>
+
+
+<!-- 第1章 分数乘法 -->
+<section id="ch1" class="page-section">
+    <div class="header-nav" style="background: #e67e22;">
+        <a href="#home" class="back-link">← 返回首页</a>
+        <div class="subtitle">人教版六年级</div>
+        <h2>第1章 分数乘法</h2>
+    </div>
+    <div class="container">
+        <div class="knowledge-card">
+            <div class="card-header"><span class="tag" style="background: #e67e22;">章节概述</span></div>
+            <h3 class="title">分数乘法</h3>
+            <p class="content">分数乘整数、分数</p>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header"><span class="tag" style="background: #27ae60;">核心知识点</span></div>
+            <h3 class="title">重点内容</h3>
+            <p class="content">本章重点学习分数乘法的相关概念、性质和应用。通过本章学习，掌握分数乘整数、分数的基本方法。</p>
+        </div>
+        <div class="prev-next-nav">
+            <a href="#home" class="prev-btn">← 返回首页</a>
+            <a href="#ch2" class="next-btn">下一章 →</a>
+        </div>
+    </div>
+</section>
+<!-- 第2章 位置与方向（二） -->
+<section id="ch2" class="page-section">
+    <div class="header-nav" style="background: #e67e22;">
+        <a href="#home" class="back-link">← 返回首页</a>
+        <div class="subtitle">人教版六年级</div>
+        <h2>第2章 位置与方向（二）</h2>
+    </div>
+    <div class="container">
+        <div class="knowledge-card">
+            <div class="card-header"><span class="tag" style="background: #e67e22;">章节概述</span></div>
+            <h3 class="title">位置与方向（二）</h3>
+            <p class="content">用方向和距离确定位置</p>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header"><span class="tag" style="background: #27ae60;">核心知识点</span></div>
+            <h3 class="title">重点内容</h3>
+            <p class="content">本章重点学习位置与方向（二）的相关概念、性质和应用。通过本章学习，掌握用方向和距离确定位置的基本方法。</p>
+        </div>
+        <div class="prev-next-nav">
+            <a href="#ch1" class="prev-btn">← 上一章</a>
+            <a href="#ch3" class="next-btn">下一章 →</a>
+        </div>
+    </div>
+</section>
+<!-- 第3章 分数除法 -->
+<section id="ch3" class="page-section">
+    <div class="header-nav" style="background: #e67e22;">
+        <a href="#home" class="back-link">← 返回首页</a>
+        <div class="subtitle">人教版六年级</div>
+        <h2>第3章 分数除法</h2>
+    </div>
+    <div class="container">
+        <div class="knowledge-card">
+            <div class="card-header"><span class="tag" style="background: #e67e22;">章节概述</span></div>
+            <h3 class="title">分数除法</h3>
+            <p class="content">倒数、分数除法</p>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header"><span class="tag" style="background: #27ae60;">核心知识点</span></div>
+            <h3 class="title">重点内容</h3>
+            <p class="content">本章重点学习分数除法的相关概念、性质和应用。通过本章学习，掌握倒数、分数除法的基本方法。</p>
+        </div>
+        <div class="prev-next-nav">
+            <a href="#ch2" class="prev-btn">← 上一章</a>
+            <a href="#ch4" class="next-btn">下一章 →</a>
+        </div>
+    </div>
+</section>
+<!-- 第4章 比 -->
+<section id="ch4" class="page-section">
+    <div class="header-nav" style="background: #e67e22;">
+        <a href="#home" class="back-link">← 返回首页</a>
+        <div class="subtitle">人教版六年级</div>
+        <h2>第4章 比</h2>
+    </div>
+    <div class="container">
+        <div class="knowledge-card">
+            <div class="card-header"><span class="tag" style="background: #e67e22;">章节概述</span></div>
+            <h3 class="title">比</h3>
+            <p class="content">比的意义与性质</p>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header"><span class="tag" style="background: #27ae60;">核心知识点</span></div>
+            <h3 class="title">重点内容</h3>
+            <p class="content">本章重点学习比的相关概念、性质和应用。通过本章学习，掌握比的意义与性质的基本方法。</p>
+        </div>
+        <div class="prev-next-nav">
+            <a href="#ch3" class="prev-btn">← 上一章</a>
+            <a href="#ch5" class="next-btn">下一章 →</a>
+        </div>
+    </div>
+</section>
+<!-- 第5章 圆 -->
+<section id="ch5" class="page-section">
+    <div class="header-nav" style="background: #e67e22;">
+        <a href="#home" class="back-link">← 返回首页</a>
+        <div class="subtitle">人教版六年级</div>
+        <h2>第5章 圆</h2>
+    </div>
+    <div class="container">
+        <div class="knowledge-card">
+            <div class="card-header"><span class="tag" style="background: #e67e22;">章节概述</span></div>
+            <h3 class="title">圆</h3>
+            <p class="content">圆的认识、周长、面积</p>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header"><span class="tag" style="background: #27ae60;">核心知识点</span></div>
+            <h3 class="title">重点内容</h3>
+            <p class="content">本章重点学习圆的相关概念、性质和应用。通过本章学习，掌握圆的认识、周长、面积的基本方法。</p>
+        </div>
+        <div class="prev-next-nav">
+            <a href="#ch4" class="prev-btn">← 上一章</a>
+            <a href="#ch6" class="next-btn">下一章 →</a>
+        </div>
+    </div>
+</section>
+<!-- 第6章 百分数（一） -->
+<section id="ch6" class="page-section">
+    <div class="header-nav" style="background: #e67e22;">
+        <a href="#home" class="back-link">← 返回首页</a>
+        <div class="subtitle">人教版六年级</div>
+        <h2>第6章 百分数（一）</h2>
+    </div>
+    <div class="container">
+        <div class="knowledge-card">
+            <div class="card-header"><span class="tag" style="background: #e67e22;">章节概述</span></div>
+            <h3 class="title">百分数（一）</h3>
+            <p class="content">百分数的意义与应用</p>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header"><span class="tag" style="background: #27ae60;">核心知识点</span></div>
+            <h3 class="title">重点内容</h3>
+            <p class="content">本章重点学习百分数（一）的相关概念、性质和应用。通过本章学习，掌握百分数的意义与应用的基本方法。</p>
+        </div>
+        <div class="prev-next-nav">
+            <a href="#ch5" class="prev-btn">← 上一章</a>
+            <a href="#ch7" class="next-btn">下一章 →</a>
+        </div>
+    </div>
+</section>
+<!-- 第7章 扇形统计图 -->
+<section id="ch7" class="page-section">
+    <div class="header-nav" style="background: #e67e22;">
+        <a href="#home" class="back-link">← 返回首页</a>
+        <div class="subtitle">人教版六年级</div>
+        <h2>第7章 扇形统计图</h2>
+    </div>
+    <div class="container">
+        <div class="knowledge-card">
+            <div class="card-header"><span class="tag" style="background: #e67e22;">章节概述</span></div>
+            <h3 class="title">扇形统计图</h3>
+            <p class="content">统计图表</p>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header"><span class="tag" style="background: #27ae60;">核心知识点</span></div>
+            <h3 class="title">重点内容</h3>
+            <p class="content">本章重点学习扇形统计图的相关概念、性质和应用。通过本章学习，掌握统计图表的基本方法。</p>
+        </div>
+        <div class="prev-next-nav">
+            <a href="#ch6" class="prev-btn">← 上一章</a>
+            <a href="#ch8" class="next-btn">下一章 →</a>
+        </div>
+    </div>
+</section>
+<!-- 第8章 数学广角——数与形 -->
+<section id="ch8" class="page-section">
+    <div class="header-nav" style="background: #e67e22;">
+        <a href="#home" class="back-link">← 返回首页</a>
+        <div class="subtitle">人教版六年级</div>
+        <h2>第8章 数学广角——数与形</h2>
+    </div>
+    <div class="container">
+        <div class="knowledge-card">
+            <div class="card-header"><span class="tag" style="background: #e67e22;">章节概述</span></div>
+            <h3 class="title">数学广角——数与形</h3>
+            <p class="content">数形结合</p>
+        </div>
+        <div class="knowledge-card">
+            <div class="card-header"><span class="tag" style="background: #27ae60;">核心知识点</span></div>
+            <h3 class="title">重点内容</h3>
+            <p class="content">本章重点学习数学广角——数与形的相关概念、性质和应用。通过本章学习，掌握数形结合的基本方法。</p>
+        </div>
+        <div class="prev-next-nav">
+            <a href="#ch7" class="prev-btn">← 上一章</a>
+            <a href="#formulas" class="next-btn">公式速查 →</a>
+        </div>
+    </div>
+</section>
+
+<!-- 公式速查页面 -->
+<section id="formulas" class="page-section">
+    <div class="header-nav" style="background: #9b59b6;">
+        <a href="#home" class="back-link">← 返回首页</a>
+        <h2>公式速查</h2>
+    </div>
+    <div class="container">
+        <div class="formula-list">
+            <h3 class="text-blue" style="border-color: #3498db;">常用公式</h3>
+            <div class="formula-item border-blue" style="background: #ebf5fb;">
+                <div class="name">公式整理</div>
+                <div class="expr">各章节核心公式汇总</div>
+            </div>
+        </div>
+        <div class="prev-next-nav">
+            <a href="#home" class="prev-btn">← 返回首页</a>
+        </div>
+    </div>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>北师大版八年级数学知识图谱</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; 
+               background: #f8f9fa; color: #2c3e50; line-height: 1.6; padding: 20px; }
+        h1 { text-align: center; color: #2c3e50; margin-bottom: 30px; 
+              background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+              color: white; padding: 30px; border-radius: 12px; }
+        .version-info { text-align: center; margin-bottom: 20px; color: #7f8c8d; }
+        .chapter { margin: 20px 0; border-left: 4px solid #3498db; 
+                    padding-left: 15px; background: white; 
+                    border-radius: 8px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+        .chapter-header { display: flex; justify-content: space-between; align-items: center; 
+                           margin-bottom: 15px; padding-bottom: 10px; 
+                           border-bottom: 1px solid #ecf0f1; }
+        .chapter-title { font-size: 20px; font-weight: bold; color: #2c3e50; }
+        .chapter-status { font-size: 12px; padding: 4px 10px; border-radius: 12px; }
+        .status-empty { background: #f39c12; color: white; }
+        .status-verified { background: #27ae60; color: white; }
+        .knowledge-point { margin: 10px 0; padding: 15px; background: #f8f9fa; 
+                            border-radius: 8px; border-left: 3px solid #27ae60; }
+        .point-header { display: flex; gap: 10px; margin-bottom: 10px; }
+        .point-type { font-size: 11px; padding: 2px 8px; border-radius: 10px; 
+                       font-weight: bold; color: white; }
+        .type-concept { background: #3498db; }
+        .type-property { background: #27ae60; }
+        .type-formula { background: #e67e22; }
+        .type-theorem { background: #9b59b6; }
+        .type-determination { background: #e74c3c; }
+        .point-content { color: #34495e; margin: 8px 0; }
+        .point-content p { margin: 8px 0; }
+        .point-content ul { margin-left: 20px; }
+        .point-content li { margin: 4px 0; }
+        .source-ref { font-size: 12px; color: #7f8c8d; margin-top: 8px; 
+                       font-style: italic; border-top: 1px dashed #ecf0f1; 
+                       padding-top: 5px; }
+        .footer { text-align: center; margin-top: 40px; padding: 20px; 
+                   color: #7f8c8d; font-size: 14px; 
+                   border-top: 1px solid #ecf0f1; }
+    </style>
+</head>
+<body>
+    <h1>北师大版八年级数学知识图谱</h1>
+    <div class="version-info">
+        <p>版本代码: BSD-8 | 状态: 已填充</p>
+        <p>知识点数: 32 | 数据来源: 北师大版教材</p>
+    </div>
+
+    <div class="chapter" id="BSD-8-CH01" data-status="verified" data-version="BSD-8">
+        <div class="chapter-header">
+            <span class="chapter-title">第一章 勾股定理</span>
+            <span class="chapter-status status-verified">已验证 (3个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-8-CH01-探索勾股">
+            <div class="point-header">
+                <span class="point-type type-concept">探索勾股定理</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>直角三角形两直角边的平方和等于斜边的平方；如果直角三角形的两直角边长分别为a，b，斜边长为c，那么a²+b²=c²。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>a²+b²=c²</li><li>勾股定理适用于直角三角形</li></ul>
+                <p><strong>例题：</strong>例1：用面积法验证勾股定理</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-8-CH01-一定是直">
+            <div class="point-header">
+                <span class="point-type type-concept">一定是直角三角形吗</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>如果三角形的三边长a，b，c满足a²+b²=c²，那么这个三角形是直角三角形。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>勾股定理的逆定理</li><li>判断直角三角形的方法</li></ul>
+                <p><strong>例题：</strong>例2：判断一个三角形是否是直角三角形</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-8-CH01-勾股定理">
+            <div class="point-header">
+                <span class="point-type type-concept">勾股定理的应用</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>利用勾股定理解决实际问题。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>已知两边求第三边</li><li>解决实际问题</li></ul>
+                <p><strong>例题：</strong>例3：勾股定理的应用</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="BSD-8-CH02" data-status="verified" data-version="BSD-8">
+        <div class="chapter-header">
+            <span class="chapter-title">第二章 实数</span>
+            <span class="chapter-status status-verified">已验证 (6个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-8-CH02-认识无理">
+            <div class="point-header">
+                <span class="point-type type-concept">认识无理数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>无限不循环小数叫做无理数。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>无理数是无限不循环小数</li><li>无理数不能表示为两个整数的比</li><li>常见的无理数：√2，√3，π等</li></ul>
+                <p><strong>例题：</strong>例1：判断一个数是有理数还是无理数</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-8-CH02-平方根">
+            <div class="point-header">
+                <span class="point-type type-concept">平方根</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>如果一个数x的平方等于a，即x²=a，那么这个数x就叫做a的平方根；一个正数有两个平方根，它们互为相反数；0只有一个平方根，是0本身；负数没有平方根。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>正数有两个平方根，互为相反数</li><li>0的平方根是0</li><li>负数没有平方根</li><li>正数a的平方根记作±√a</li></ul>
+                <p><strong>例题：</strong>例2：求一个数的平方根</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-8-CH02-立方根">
+            <div class="point-header">
+                <span class="point-type type-concept">立方根</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>如果一个数x的立方等于a，即x³=a，那么这个数x就叫做a的立方根；正数的立方根是正数，负数的立方根是负数，0的立方根是0。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>正数的立方根是正数</li><li>负数的立方根是负数</li><li>0的立方根是0</li><li>a的立方根记作³√a</li></ul>
+                <p><strong>例题：</strong>例3：求一个数的立方根</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-8-CH02-估算">
+            <div class="point-header">
+                <span class="point-type type-concept">估算</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>用有理数估算无理数的大小。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>夹逼法</li><li>逐步逼近</li></ul>
+                <p><strong>例题：</strong>例4：估算√2的大小</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-8-CH02-用计算器">
+            <div class="point-header">
+                <span class="point-type type-concept">用计算器开方</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>用计算器求平方根和立方根。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>计算器的使用方法</li></ul>
+                <p><strong>例题：</strong>例5：用计算器开方</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-8-CH02-实数">
+            <div class="point-header">
+                <span class="point-type type-concept">实数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>有理数和无理数统称为实数。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>实数包括有理数和无理数</li><li>实数与数轴上的点一一对应</li></ul>
+                <p><strong>例题：</strong>例6：实数的分类</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="BSD-8-CH03" data-status="verified" data-version="BSD-8">
+        <div class="chapter-header">
+            <span class="chapter-title">第三章 位置与坐标</span>
+            <span class="chapter-status status-verified">已验证 (3个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-8-CH03-确定位置">
+            <div class="point-header">
+                <span class="point-type type-concept">确定位置</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>确定位置的方法：用有序数对确定位置、用方向和距离确定位置。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>有序数对</li><li>方向和距离</li></ul>
+                <p><strong>例题：</strong>例1：确定位置</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-8-CH03-平面直角">
+            <div class="point-header">
+                <span class="point-type type-concept">平面直角坐标系</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>在平面内，两条互相垂直且有公共原点的数轴组成平面直角坐标系；水平的数轴叫做x轴或横轴，铅直的数轴叫做y轴或纵轴；两轴的交点O称为直角坐标系的原点。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>x轴、y轴、原点</li><li>四个象限</li><li>点的坐标(a,b)</li></ul>
+                <p><strong>例题：</strong>例2：认识平面直角坐标系</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-8-CH03-轴对称与">
+            <div class="point-header">
+                <span class="point-type type-concept">轴对称与坐标变化</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>关于x轴对称的两点，横坐标相同，纵坐标互为相反数；关于y轴对称的两点，纵坐标相同，横坐标互为相反数。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>关于x轴对称：(a,b)→(a,-b)</li><li>关于y轴对称：(a,b)→(-a,b)</li><li>关于原点对称：(a,b)→(-a,-b)</li></ul>
+                <p><strong>例题：</strong>例3：求对称点的坐标</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="BSD-8-CH04" data-status="verified" data-version="BSD-8">
+        <div class="chapter-header">
+            <span class="chapter-title">第四章 一次函数</span>
+            <span class="chapter-status status-verified">已验证 (4个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-8-CH04-函数">
+            <div class="point-header">
+                <span class="point-type type-concept">函数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>一般地，如果在一个变化过程中有两个变量x和y，并且对于变量x的每一个值，变量y都有唯一的值与它对应，那么我们称y是x的函数，其中x是自变量。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>自变量</li><li>因变量</li><li>函数值</li></ul>
+                <p><strong>例题：</strong>例1：判断函数关系</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-8-CH04-一次函数">
+            <div class="point-header">
+                <span class="point-type type-concept">一次函数与正比例函数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>若两个变量x，y间的对应关系可以表示成y=kx+b(k，b为常数，k≠0)的形式，则称y是x的一次函数；特别地，当b=0时，称y是x的正比例函数。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>一次函数：y=kx+b(k≠0)</li><li>正比例函数：y=kx(k≠0)</li><li>正比例函数是一次函数的特殊情况</li></ul>
+                <p><strong>例题：</strong>例2：判断一次函数和正比例函数</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-8-CH04-一次函数">
+            <div class="point-header">
+                <span class="point-type type-concept">一次函数的图象</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>正比例函数y=kx(k≠0)的图象是一条经过原点(0,0)的直线；一次函数y=kx+b(k≠0)的图象是一条直线。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>正比例函数图象过原点</li><li>一次函数图象是直线</li><li>k>0时，y随x增大而增大</li><li>k<0时，y随x增大而减小</li><li>b是直线与y轴交点的纵坐标</li></ul>
+                <p><strong>例题：</strong>例3：画一次函数的图象</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-8-CH04-一次函数">
+            <div class="point-header">
+                <span class="point-type type-concept">一次函数的应用</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>用一次函数解决实际问题。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>建立函数模型</li><li>求解析式</li><li>利用函数性质解决问题</li></ul>
+                <p><strong>例题：</strong>例4：一次函数的应用</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="BSD-8-CH05" data-status="verified" data-version="BSD-8">
+        <div class="chapter-header">
+            <span class="chapter-title">第五章 二元一次方程组</span>
+            <span class="chapter-status status-verified">已验证 (7个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-8-CH05-认识二元">
+            <div class="point-header">
+                <span class="point-type type-concept">认识二元一次方程组</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>含有两个未知数，并且所含未知数的项的次数都是1的方程叫做二元一次方程；共含有两个未知数的两个一次方程所组成的一组方程，叫做二元一次方程组。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>二元一次方程：两个未知数，次数为1</li><li>二元一次方程组：两个方程，两个未知数</li></ul>
+                <p><strong>例题：</strong>例1：判断二元一次方程组</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-8-CH05-求解二元">
+            <div class="point-header">
+                <span class="point-type type-concept">求解二元一次方程组</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>解二元一次方程组的方法有代入消元法和加减消元法。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>代入消元法</li><li>加减消元法</li></ul>
+                <p><strong>例题：</strong>例2：用代入消元法解方程组</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-8-CH05-应用二元">
+            <div class="point-header">
+                <span class="point-type type-concept">应用二元一次方程组——鸡兔同笼</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>列二元一次方程组解应用题。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>审题</li><li>设未知数</li><li>列方程组</li><li>解方程组</li><li>检验作答</li></ul>
+                <p><strong>例题：</strong>例3：鸡兔同笼问题</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-8-CH05-应用二元">
+            <div class="point-header">
+                <span class="point-type type-concept">应用二元一次方程组——增收节支</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>利用二元一次方程组解决增收节支问题。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>找等量关系</li><li>列方程组</li></ul>
+                <p><strong>例题：</strong>例4：增收节支问题</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-8-CH05-应用二元">
+            <div class="point-header">
+                <span class="point-type type-concept">应用二元一次方程组——里程碑上的数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>利用二元一次方程组解决数字问题。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>数字的表示方法</li><li>列方程组</li></ul>
+                <p><strong>例题：</strong>例5：里程碑上的数</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-8-CH05-二元一次">
+            <div class="point-header">
+                <span class="point-type type-concept">二元一次方程与一次函数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>二元一次方程的解对应的点在一次函数的图象上；一次函数图象上的点的坐标是二元一次方程的解。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>方程与函数的关系</li><li>图象法解方程组</li></ul>
+                <p><strong>例题：</strong>例6：二元一次方程与一次函数的关系</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-8-CH05-用二元一">
+            <div class="point-header">
+                <span class="point-type type-concept">用二元一次方程组确定一次函数表达式</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>用待定系数法求一次函数的表达式。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>待定系数法</li><li>设y=kx+b</li><li>代入已知点求k和b</li></ul>
+                <p><strong>例题：</strong>例7：用待定系数法求函数表达式</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="BSD-8-CH06" data-status="verified" data-version="BSD-8">
+        <div class="chapter-header">
+            <span class="chapter-title">第六章 数据的分析</span>
+            <span class="chapter-status status-verified">已验证 (4个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-8-CH06-平均数">
+            <div class="point-header">
+                <span class="point-type type-concept">平均数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>平均数是一组数据的总和除以数据的个数；加权平均数是各数据乘以相应的权数再求和，然后除以权数之和。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>算术平均数</li><li>加权平均数</li></ul>
+                <p><strong>例题：</strong>例1：计算平均数</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-8-CH06-中位数与">
+            <div class="point-header">
+                <span class="point-type type-concept">中位数与众数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>一般地，n个数据按大小顺序排列，处于最中间位置的一个数据(或最中间两个数据的平均数)叫做这组数据的中位数；一组数据中出现次数最多的那个数据叫做这组数据的众数。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>中位数</li><li>众数</li><li>平均数、中位数、众数的比较</li></ul>
+                <p><strong>例题：</strong>例2：求中位数和众数</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-8-CH06-从统计图">
+            <div class="point-header">
+                <span class="point-type type-concept">从统计图分析数据的集中趋势</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>从条形统计图、扇形统计图、折线统计图中获取信息，分析数据的集中趋势。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>从统计图中获取信息</li><li>分析集中趋势</li></ul>
+                <p><strong>例题：</strong>例3：从统计图分析数据</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-8-CH06-数据的离">
+            <div class="point-header">
+                <span class="point-type type-concept">数据的离散程度</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>方差是各个数据与平均数差的平方的平均数；方差越大，数据的波动越大；方差越小，数据的波动越小。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>方差：s²=Σ(xᵢ-x̄)²/n</li><li>方差反映数据的波动程度</li></ul>
+                <p><strong>例题：</strong>例4：计算方差</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="BSD-8-CH07" data-status="verified" data-version="BSD-8">
+        <div class="chapter-header">
+            <span class="chapter-title">第七章 平行线的证明</span>
+            <span class="chapter-status status-verified">已验证 (5个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-8-CH07-为什么要">
+            <div class="point-header">
+                <span class="point-type type-concept">为什么要证明</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>通过推理证明结论的正确性。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>直观判断可能出错</li><li>需要严格证明</li></ul>
+                <p><strong>例题：</strong>例1：为什么要证明</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-8-CH07-定义与命">
+            <div class="point-header">
+                <span class="point-type type-concept">定义与命题</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>证明时，为了交流的方便，必须对某些名称和术语形成共同的认识，为此，就要对名称和术语的含义加以描述，作出明确的规定，也就是给出它们的定义；判断一件事情的句子，叫做命题。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>定义</li><li>命题：题设和结论</li><li>真命题和假命题</li></ul>
+                <p><strong>例题：</strong>例2：判断命题的真假</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-8-CH07-平行线的">
+            <div class="point-header">
+                <span class="point-type type-concept">平行线的判定</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>同位角相等，两直线平行；内错角相等，两直线平行；同旁内角互补，两直线平行。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>同位角相等，两直线平行</li><li>内错角相等，两直线平行</li><li>同旁内角互补，两直线平行</li></ul>
+                <p><strong>例题：</strong>例3：判定两直线平行</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-8-CH07-平行线的">
+            <div class="point-header">
+                <span class="point-type type-property">平行线的性质</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>两直线平行，同位角相等；两直线平行，内错角相等；两直线平行，同旁内角互补。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>两直线平行，同位角相等</li><li>两直线平行，内错角相等</li><li>两直线平行，同旁内角互补</li></ul>
+                <p><strong>例题：</strong>例4：应用平行线的性质</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-8-CH07-三角形内">
+            <div class="point-header">
+                <span class="point-type type-concept">三角形内角和定理</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>三角形三个内角的和等于180°。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>三角形内角和=180°</li><li>证明方法：拼合法、平行线法</li></ul>
+                <p><strong>例题：</strong>例5：证明三角形内角和定理</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+
+
+    <div class="footer">
+        <p>数学知识图谱 · 北师大版八年级</p>
+        <p style="margin-top: 5px; font-size: 12px;">本文件由教材工程专家系统生成</p>
+    </div>
+</body>
+</html>

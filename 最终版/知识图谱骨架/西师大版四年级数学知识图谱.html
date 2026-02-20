@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>西师大版四年级数学知识图谱</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; 
+               background: #f8f9fa; color: #2c3e50; line-height: 1.6; padding: 20px; }
+        h1 { text-align: center; color: #2c3e50; margin-bottom: 30px; 
+              background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+              color: white; padding: 30px; border-radius: 12px; }
+        .version-info { text-align: center; margin-bottom: 20px; color: #7f8c8d; }
+        .chapter { margin: 20px 0; border-left: 4px solid #3498db; 
+                    padding-left: 15px; background: white; 
+                    border-radius: 8px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+        .chapter-header { display: flex; justify-content: space-between; align-items: center; 
+                           margin-bottom: 15px; padding-bottom: 10px; 
+                           border-bottom: 1px solid #ecf0f1; }
+        .chapter-title { font-size: 20px; font-weight: bold; color: #2c3e50; }
+        .chapter-status { font-size: 12px; padding: 4px 10px; border-radius: 12px; }
+        .status-empty { background: #f39c12; color: white; }
+        .status-verified { background: #27ae60; color: white; }
+        .knowledge-point { margin: 10px 0; padding: 15px; background: #f8f9fa; 
+                            border-radius: 8px; border-left: 3px solid #27ae60; }
+        .point-header { display: flex; gap: 10px; margin-bottom: 10px; }
+        .point-type { font-size: 11px; padding: 2px 8px; border-radius: 10px; 
+                       font-weight: bold; color: white; }
+        .type-concept { background: #3498db; }
+        .type-property { background: #27ae60; }
+        .type-formula { background: #e67e22; }
+        .type-theorem { background: #9b59b6; }
+        .type-determination { background: #e74c3c; }
+        .point-content { color: #34495e; margin: 8px 0; }
+        .point-content p { margin: 8px 0; }
+        .point-content ul { margin-left: 20px; }
+        .point-content li { margin: 4px 0; }
+        .source-ref { font-size: 12px; color: #7f8c8d; margin-top: 8px; 
+                       font-style: italic; border-top: 1px dashed #ecf0f1; 
+                       padding-top: 5px; }
+        .footer { text-align: center; margin-top: 40px; padding: 20px; 
+                   color: #7f8c8d; font-size: 14px; 
+                   border-top: 1px solid #ecf0f1; }
+    </style>
+</head>
+<body>
+    <h1>西师大版四年级数学知识图谱</h1>
+    <div class="version-info">
+        <p>版本代码: XSD-4 | 状态: 已填充</p>
+        <p>知识点数: 27 | 数据来源: 西师大版教材</p>
+    </div>
+
+    <div class="chapter" id="XSD-4-CH01" data-status="verified" data-version="XSD-4">
+        <div class="chapter-header">
+            <span class="chapter-title">第一单元 四则混合运算</span>
+            <span class="chapter-status status-verified">已验证 (3个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="XSD-4-CH01-不含括号">
+            <div class="point-header">
+                <span class="point-type type-concept">不含括号的四则混合运算</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>在没有括号的算式里，如果只有加、减法或只有乘、除法，要从左往右依次计算；如果既有加、减法又有乘、除法，要先算乘、除法，后算加、减法。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>先乘除后加减</li><li>同级运算从左往右</li></ul>
+                <p><strong>例题：</strong>例1：不含括号的四则混合运算</p>
+            </div>
+            <div class="source-ref">来源: 西师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="XSD-4-CH01-含有小括">
+            <div class="point-header">
+                <span class="point-type type-concept">含有小括号的四则混合运算</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>在有括号的算式里，要先算括号里面的，再算括号外面的。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>先算括号里面的</li><li>再算括号外面的</li></ul>
+                <p><strong>例题：</strong>例2：含有小括号的四则混合运算</p>
+            </div>
+            <div class="source-ref">来源: 西师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="XSD-4-CH01-含有中括">
+            <div class="point-header">
+                <span class="point-type type-concept">含有中括号的四则混合运算</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>既有小括号又有中括号的算式，要先算小括号里面的，再算中括号里面的，最后算中括号外面的。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>先算小括号</li><li>再算中括号</li><li>最后算括号外</li></ul>
+                <p><strong>例题：</strong>例3：含有中括号的四则混合运算</p>
+            </div>
+            <div class="source-ref">来源: 西师大版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="XSD-4-CH02" data-status="verified" data-version="XSD-4">
+        <div class="chapter-header">
+            <span class="chapter-title">第二单元 乘除法的关系和运算律</span>
+            <span class="chapter-status status-verified">已验证 (4个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="XSD-4-CH02-乘除法的">
+            <div class="point-header">
+                <span class="point-type type-concept">乘除法的关系</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>因数×因数=积，一个因数=积÷另一个因数；被除数÷除数=商，被除数=商×除数，除数=被除数÷商。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>乘法与除法互为逆运算</li><li>积÷一个因数=另一个因数</li><li>商×除数=被除数</li></ul>
+                <p><strong>例题：</strong>例1：乘除法的关系</p>
+            </div>
+            <div class="source-ref">来源: 西师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="XSD-4-CH02-乘法交换">
+            <div class="point-header">
+                <span class="point-type type-concept">乘法交换律和结合律</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>乘法交换律：两个数相乘，交换因数的位置，积不变，a×b=b×a；乘法结合律：三个数相乘，先把前两个数相乘，再与第三个数相乘，或者先把后两个数相乘，再与第一个数相乘，积不变，(a×b)×c=a×(b×c)。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>a×b=b×a</li><li>(a×b)×c=a×(b×c)</li></ul>
+                <p><strong>例题：</strong>例2：运用乘法交换律和结合律简便计算</p>
+            </div>
+            <div class="source-ref">来源: 西师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="XSD-4-CH02-乘法分配">
+            <div class="point-header">
+                <span class="point-type type-concept">乘法分配律</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>两个数的和与一个数相乘，可以先把两个加数分别与这个数相乘，再把两个积相加，结果不变，(a+b)×c=a×c+b×c。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>(a+b)×c=a×c+b×c</li><li>乘法分配律的逆用：a×c+b×c=(a+b)×c</li></ul>
+                <p><strong>例题：</strong>例3：运用乘法分配律简便计算</p>
+            </div>
+            <div class="source-ref">来源: 西师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="XSD-4-CH02-问题解决">
+            <div class="point-header">
+                <span class="point-type type-concept">问题解决</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>运用乘除法的关系和运算律解决实际问题。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>分析题意</li><li>选择合适的方法</li></ul>
+                <p><strong>例题：</strong>例4：问题解决</p>
+            </div>
+            <div class="source-ref">来源: 西师大版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="XSD-4-CH03" data-status="verified" data-version="XSD-4">
+        <div class="chapter-header">
+            <span class="chapter-title">第三单元 确定位置</span>
+            <span class="chapter-status status-verified">已验证 (2个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="XSD-4-CH03-用数对确">
+            <div class="point-header">
+                <span class="point-type type-concept">用数对确定位置</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>用数对表示位置时，先表示第几列，再表示第几行，写作(列数，行数)。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>数对(a,b)中a表示列，b表示行</li><li>列从左往右数</li><li>行从前往后数</li></ul>
+                <p><strong>例题：</strong>例1：用数对表示位置</p>
+            </div>
+            <div class="source-ref">来源: 西师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="XSD-4-CH03-根据数对">
+            <div class="point-header">
+                <span class="point-type type-concept">根据数对在方格纸上确定位置</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>根据数对在方格纸上找到对应的位置。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>先找列</li><li>再找行</li><li>确定交点</li></ul>
+                <p><strong>例题：</strong>例2：根据数对确定位置</p>
+            </div>
+            <div class="source-ref">来源: 西师大版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="XSD-4-CH04" data-status="verified" data-version="XSD-4">
+        <div class="chapter-header">
+            <span class="chapter-title">第四单元 三角形</span>
+            <span class="chapter-status status-verified">已验证 (4个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="XSD-4-CH04-认识三角">
+            <div class="point-header">
+                <span class="point-type type-concept">认识三角形</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>由三条线段围成的图形(每相邻两条线段的端点相连)叫做三角形；从三角形的一个顶点到它的对边作一条垂线，顶点和垂足之间的线段叫做三角形的高，这条对边叫做三角形的底。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>三角形有三条边、三个角、三个顶点</li><li>三角形有三条高</li><li>三角形具有稳定性</li></ul>
+                <p><strong>例题：</strong>例1：认识三角形</p>
+            </div>
+            <div class="source-ref">来源: 西师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="XSD-4-CH04-三角形的">
+            <div class="point-header">
+                <span class="point-type type-concept">三角形的三边关系</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>三角形任意两边之和大于第三边。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>任意两边之和大于第三边</li><li>任意两边之差小于第三边</li></ul>
+                <p><strong>例题：</strong>例2：判断三条线段能否组成三角形</p>
+            </div>
+            <div class="source-ref">来源: 西师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="XSD-4-CH04-三角形的">
+            <div class="point-header">
+                <span class="point-type type-concept">三角形的内角和</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>三角形的内角和等于180°。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>三角形内角和=180°</li><li>直角三角形的两个锐角和=90°</li></ul>
+                <p><strong>例题：</strong>例3：求三角形中的未知角</p>
+            </div>
+            <div class="source-ref">来源: 西师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="XSD-4-CH04-三角形的">
+            <div class="point-header">
+                <span class="point-type type-concept">三角形的分类</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>按角分：锐角三角形、直角三角形、钝角三角形；按边分：不等边三角形、等腰三角形、等边三角形。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>锐角三角形：三个角都是锐角</li><li>直角三角形：有一个角是直角</li><li>钝角三角形：有一个角是钝角</li><li>等腰三角形：两条边相等</li><li>等边三角形：三条边都相等</li></ul>
+                <p><strong>例题：</strong>例4：三角形的分类</p>
+            </div>
+            <div class="source-ref">来源: 西师大版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="XSD-4-CH05" data-status="verified" data-version="XSD-4">
+        <div class="chapter-header">
+            <span class="chapter-title">第五单元 小数</span>
+            <span class="chapter-status status-verified">已验证 (6个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="XSD-4-CH05-小数的意">
+            <div class="point-header">
+                <span class="point-type type-concept">小数的意义</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>把整数1平均分成10份、100份、1000份……这样的1份或几份是十分之几、百分之几、千分之几……可以用小数表示。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>一位小数表示十分之几</li><li>两位小数表示百分之几</li><li>三位小数表示千分之几</li></ul>
+                <p><strong>例题：</strong>例1：小数的意义</p>
+            </div>
+            <div class="source-ref">来源: 西师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="XSD-4-CH05-小数的读">
+            <div class="point-header">
+                <span class="point-type type-concept">小数的读法和写法</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>读小数时，整数部分按照整数的读法来读(整数部分是0的读作'零')，小数点读作'点'，小数部分依次读出每一位上的数字；写小数时，整数部分按照整数的写法来写(整数部分是零的写作'0')，小数点写在个位右下角，小数部分依次写出每一个数位上的数字。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>整数部分按整数读写</li><li>小数点读作'点'</li><li>小数部分依次读出每个数字</li></ul>
+                <p><strong>例题：</strong>例2：小数的读写</p>
+            </div>
+            <div class="source-ref">来源: 西师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="XSD-4-CH05-小数的性">
+            <div class="point-header">
+                <span class="point-type type-property">小数的性质</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>小数的末尾添上'0'或去掉'0'，小数的大小不变。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>小数末尾添0或去0，大小不变</li><li>化简小数</li><li>改写小数</li></ul>
+                <p><strong>例题：</strong>例3：小数的性质</p>
+            </div>
+            <div class="source-ref">来源: 西师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="XSD-4-CH05-小数的大">
+            <div class="point-header">
+                <span class="point-type type-concept">小数的大小比较</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>比较两个小数的大小，先看它们的整数部分，整数部分大的那个数就大；整数部分相同的，十分位上的数大的那个数就大；十分位上的数也相同的，百分位上的数大的那个数就大……</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>先比整数部分</li><li>再比小数部分</li><li>从高位比起</li></ul>
+                <p><strong>例题：</strong>例4：小数的大小比较</p>
+            </div>
+            <div class="source-ref">来源: 西师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="XSD-4-CH05-小数点移">
+            <div class="point-header">
+                <span class="point-type type-concept">小数点移动引起小数大小的变化</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>小数点向右移动一位，小数就扩大到原数的10倍；小数点向左移动一位，小数就缩小到原数的1/10。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>小数点右移，小数扩大</li><li>小数点左移，小数缩小</li><li>移动一位，扩大或缩小10倍</li><li>移动两位，扩大或缩小100倍</li></ul>
+                <p><strong>例题：</strong>例5：小数点移动引起小数大小的变化</p>
+            </div>
+            <div class="source-ref">来源: 西师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="XSD-4-CH05-小数的近">
+            <div class="point-header">
+                <span class="point-type type-concept">小数的近似数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>求小数的近似数可以用'四舍五入'法。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>四舍五入法</li><li>保留几位小数</li></ul>
+                <p><strong>例题：</strong>例6：求小数的近似数</p>
+            </div>
+            <div class="source-ref">来源: 西师大版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="XSD-4-CH06" data-status="verified" data-version="XSD-4">
+        <div class="chapter-header">
+            <span class="chapter-title">第六单元 平行四边形和梯形</span>
+            <span class="chapter-status status-verified">已验证 (3个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="XSD-4-CH06-平行四边">
+            <div class="point-header">
+                <span class="point-type type-concept">平行四边形</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>两组对边分别平行的四边形叫做平行四边形；从平行四边形一条边上的一点到对边引一条垂线，这点和垂足之间的线段叫做平行四边形的高，垂足所在的边叫做平行四边形的底。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>两组对边分别平行且相等</li><li>对角相等</li><li>有无数条高</li></ul>
+                <p><strong>例题：</strong>例1：认识平行四边形</p>
+            </div>
+            <div class="source-ref">来源: 西师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="XSD-4-CH06-梯形">
+            <div class="point-header">
+                <span class="point-type type-concept">梯形</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>只有一组对边平行的四边形叫做梯形；两腰相等的梯形叫做等腰梯形。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>只有一组对边平行</li><li>平行的两边叫做底</li><li>不平行的两边叫做腰</li><li>等腰梯形两腰相等</li></ul>
+                <p><strong>例题：</strong>例2：认识梯形</p>
+            </div>
+            <div class="source-ref">来源: 西师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="XSD-4-CH06-探索规律">
+            <div class="point-header">
+                <span class="point-type type-concept">探索规律</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>通过观察图形找出规律。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>观察</li><li>找规律</li><li>应用规律</li></ul>
+                <p><strong>例题：</strong>例3：探索图形规律</p>
+            </div>
+            <div class="source-ref">来源: 西师大版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="XSD-4-CH07" data-status="verified" data-version="XSD-4">
+        <div class="chapter-header">
+            <span class="chapter-title">第七单元 小数的加法和减法</span>
+            <span class="chapter-status status-verified">已验证 (3个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="XSD-4-CH07-小数的加">
+            <div class="point-header">
+                <span class="point-type type-concept">小数的加法和减法</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>计算小数加、减法，先把各数的小数点对齐(也就是把相同数位上的数对齐)，再按照整数加、减法的法则进行计算，最后在得数里对齐横线上的小数点点上小数点。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>小数点对齐</li><li>从低位算起</li><li>得数的小数点与横线上的小数点对齐</li></ul>
+                <p><strong>例题：</strong>例1：小数的加减法</p>
+            </div>
+            <div class="source-ref">来源: 西师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="XSD-4-CH07-小数加减">
+            <div class="point-header">
+                <span class="point-type type-concept">小数加减混合运算</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>小数加减混合运算的顺序与整数加减混合运算的顺序相同。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>从左往右依次计算</li><li>有括号先算括号里</li></ul>
+                <p><strong>例题：</strong>例2：小数加减混合运算</p>
+            </div>
+            <div class="source-ref">来源: 西师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="XSD-4-CH07-问题解决">
+            <div class="point-header">
+                <span class="point-type type-concept">问题解决</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>运用小数加减法解决实际问题。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>分析题意</li><li>列式计算</li></ul>
+                <p><strong>例题：</strong>例3：问题解决</p>
+            </div>
+            <div class="source-ref">来源: 西师大版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="XSD-4-CH08" data-status="verified" data-version="XSD-4">
+        <div class="chapter-header">
+            <span class="chapter-title">第八单元 平均数</span>
+            <span class="chapter-status status-verified">已验证 (2个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="XSD-4-CH08-平均数">
+            <div class="point-header">
+                <span class="point-type type-concept">平均数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>平均数是一组数据的总和除以数据的个数。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>平均数=总数÷份数</li><li>移多补少法</li></ul>
+                <p><strong>例题：</strong>例1：求平均数</p>
+            </div>
+            <div class="source-ref">来源: 西师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="XSD-4-CH08-条形统计">
+            <div class="point-header">
+                <span class="point-type type-concept">条形统计图</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>条形统计图是用一个单位长度表示一定的数量，根据数量的多少画成长短不同的直条，然后把这些直条按一定的顺序排列起来。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>能清楚地看出各种数量的多少</li><li>便于比较</li></ul>
+                <p><strong>例题：</strong>例2：绘制条形统计图</p>
+            </div>
+            <div class="source-ref">来源: 西师大版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+
+
+    <div class="footer">
+        <p>数学知识图谱 · 西师大版四年级</p>
+        <p style="margin-top: 5px; font-size: 12px;">本文件由教材工程专家系统生成</p>
+    </div>
+</body>
+</html>

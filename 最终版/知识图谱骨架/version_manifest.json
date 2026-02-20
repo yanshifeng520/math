@@ -1,0 +1,269 @@
+{
+  "metadata": {
+    "created_date": "2025-02-21",
+    "total_versions": 22,
+    "note": "数学知识图谱，覆盖小学至高中各版本教材",
+    "updated_date": "2025-02-21",
+    "filled_versions": 22,
+    "total_filled_points": 1313
+  },
+  "versions": {
+    "RJ-3": {
+      "code": "RJ-3",
+      "publisher": "人教版",
+      "grade": "三年级",
+      "status": "已填充",
+      "data_source": "人教版教材",
+      "points_count": 37
+    },
+    "RJ-4": {
+      "code": "RJ-4",
+      "publisher": "人教版",
+      "grade": "四年级",
+      "status": "已填充",
+      "data_source": "人教版教材",
+      "points_count": 36
+    },
+    "RJ-5": {
+      "code": "RJ-5",
+      "publisher": "人教版",
+      "grade": "五年级",
+      "status": "已填充",
+      "data_source": "人教版教材",
+      "points_count": 29
+    },
+    "RJ-6": {
+      "code": "RJ-6",
+      "publisher": "人教版",
+      "grade": "六年级",
+      "status": "已填充",
+      "data_source": "人教版教材",
+      "points_count": 37
+    },
+    "RJ-7": {
+      "code": "RJ-7",
+      "publisher": "人教版",
+      "grade": "七年级",
+      "status": "已填充",
+      "data_source": "人教版教材",
+      "points_count": 308
+    },
+    "RJ-8": {
+      "code": "RJ-8",
+      "publisher": "人教版",
+      "grade": "八年级",
+      "status": "已填充",
+      "data_source": "人教版教材",
+      "points_count": 210
+    },
+    "RJ-9": {
+      "code": "RJ-9",
+      "publisher": "人教版",
+      "grade": "九年级",
+      "status": "已填充",
+      "data_source": "人教版教材",
+      "points_count": 177
+    },
+    "RJ-11": {
+      "code": "RJ-11",
+      "publisher": "人教版",
+      "grade": "高二",
+      "status": "已填充",
+      "data_source": "人教版教材",
+      "points_count": 28
+    },
+    "BSD-4": {
+      "code": "BSD-4",
+      "publisher": "北师大版",
+      "grade": "四年级",
+      "status": "已填充",
+      "data_source": "北师大版教材",
+      "points_count": 30
+    },
+    "BSD-5": {
+      "code": "BSD-5",
+      "publisher": "北师大版",
+      "grade": "五年级",
+      "status": "已填充",
+      "data_source": "北师大版教材",
+      "points_count": 34
+    },
+    "BSD-6": {
+      "code": "BSD-6",
+      "publisher": "北师大版",
+      "grade": "六年级",
+      "status": "已填充",
+      "data_source": "北师大版教材",
+      "points_count": 29
+    },
+    "BSD-7": {
+      "code": "BSD-7",
+      "publisher": "北师大版",
+      "grade": "七年级",
+      "status": "已填充",
+      "data_source": "北师大版教材",
+      "points_count": 42
+    },
+    "BSD-8": {
+      "code": "BSD-8",
+      "publisher": "北师大版",
+      "grade": "八年级",
+      "status": "已填充",
+      "data_source": "北师大版教材",
+      "points_count": 32
+    },
+    "HJ-3": {
+      "code": "HJ-3",
+      "publisher": "沪教版",
+      "grade": "三年级",
+      "status": "已填充",
+      "data_source": "沪教版教材",
+      "points_count": 22
+    },
+    "HJ-4": {
+      "code": "HJ-4",
+      "publisher": "沪教版",
+      "grade": "四年级",
+      "status": "已填充",
+      "data_source": "沪教版教材",
+      "points_count": 28
+    },
+    "HJ-7": {
+      "code": "HJ-7",
+      "publisher": "沪教版",
+      "grade": "七年级",
+      "status": "已填充",
+      "data_source": "沪教版教材",
+      "points_count": 30
+    },
+    "HJ-8": {
+      "code": "HJ-8",
+      "publisher": "沪教版",
+      "grade": "八年级",
+      "status": "已填充",
+      "data_source": "沪教版教材",
+      "points_count": 40
+    },
+    "ZJ-7": {
+      "code": "ZJ-7",
+      "publisher": "浙教版",
+      "grade": "七年级",
+      "status": "已填充",
+      "data_source": "浙教版教材",
+      "points_count": 37
+    },
+    "ZJ-9": {
+      "code": "ZJ-9",
+      "publisher": "浙教版",
+      "grade": "九年级",
+      "status": "已填充",
+      "data_source": "浙教版教材",
+      "points_count": 36
+    },
+    "SJ-4": {
+      "code": "SJ-4",
+      "publisher": "苏教版",
+      "grade": "四年级",
+      "status": "已填充",
+      "data_source": "苏教版教材",
+      "points_count": 33
+    },
+    "SJ-6": {
+      "code": "SJ-6",
+      "publisher": "苏教版",
+      "grade": "六年级",
+      "status": "已填充",
+      "data_source": "苏教版教材",
+      "points_count": 31
+    },
+    "XSD-4": {
+      "code": "XSD-4",
+      "publisher": "西师大版",
+      "grade": "四年级",
+      "status": "已填充",
+      "data_source": "西师大版教材",
+      "points_count": 27
+    }
+  },
+  "version_isolation_rules": {
+    "人教版": {
+      "code_prefix": "RJ",
+      "unique_features": [
+        "乘方前置（七上有理数中包含乘方）",
+        "几何初步在七上（第四章）",
+        "函数在八下（第十九章一次函数）",
+        "整式加减在七上（第二章）"
+      ],
+      "chapter_order_signature": [
+        "有理数",
+        "整式的加减",
+        "一元一次方程",
+        "几何图形初步"
+      ]
+    },
+    "北师大版": {
+      "code_prefix": "BSD",
+      "unique_features": [
+        "丰富的图形世界（第一章）",
+        "七上有理数包含'绝对值'早出现",
+        "字母表示数前置"
+      ],
+      "chapter_order_signature": [
+        "丰富的图形世界",
+        "有理数及其运算",
+        "整式及其加减"
+      ]
+    },
+    "沪教版": {
+      "code_prefix": "HJ",
+      "unique_features": [
+        "'尾数'概念",
+        "分数运算体系不同",
+        "数的整除前置"
+      ],
+      "chapter_order_signature": [
+        "数的整除",
+        "分数",
+        "比和比例"
+      ]
+    },
+    "浙教版": {
+      "code_prefix": "ZJ",
+      "unique_features": [
+        "无理数的精确度强调",
+        "七下才有三角形",
+        "实数在七下"
+      ],
+      "chapter_order_signature": [
+        "有理数",
+        "有理数的运算",
+        "实数"
+      ]
+    },
+    "苏教版": {
+      "code_prefix": "SJ",
+      "unique_features": [
+        "图形变换前置",
+        "统计内容分布不同",
+        "平移旋转对称集中"
+      ],
+      "chapter_order_signature": [
+        "图形与几何",
+        "有理数",
+        "代数式"
+      ]
+    },
+    "西师大版": {
+      "code_prefix": "XSD",
+      "unique_features": [
+        "四则混合运算强调",
+        "倍数因数前置"
+      ],
+      "chapter_order_signature": [
+        "倍数与因数",
+        "分数",
+        "长方体和正方体"
+      ]
+    }
+  }
+}

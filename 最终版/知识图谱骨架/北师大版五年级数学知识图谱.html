@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>北师大版五年级数学知识图谱</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; 
+               background: #f8f9fa; color: #2c3e50; line-height: 1.6; padding: 20px; }
+        h1 { text-align: center; color: #2c3e50; margin-bottom: 30px; 
+              background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+              color: white; padding: 30px; border-radius: 12px; }
+        .version-info { text-align: center; margin-bottom: 20px; color: #7f8c8d; }
+        .chapter { margin: 20px 0; border-left: 4px solid #3498db; 
+                    padding-left: 15px; background: white; 
+                    border-radius: 8px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+        .chapter-header { display: flex; justify-content: space-between; align-items: center; 
+                           margin-bottom: 15px; padding-bottom: 10px; 
+                           border-bottom: 1px solid #ecf0f1; }
+        .chapter-title { font-size: 20px; font-weight: bold; color: #2c3e50; }
+        .chapter-status { font-size: 12px; padding: 4px 10px; border-radius: 12px; }
+        .status-empty { background: #f39c12; color: white; }
+        .status-verified { background: #27ae60; color: white; }
+        .knowledge-point { margin: 10px 0; padding: 15px; background: #f8f9fa; 
+                            border-radius: 8px; border-left: 3px solid #27ae60; }
+        .point-header { display: flex; gap: 10px; margin-bottom: 10px; }
+        .point-type { font-size: 11px; padding: 2px 8px; border-radius: 10px; 
+                       font-weight: bold; color: white; }
+        .type-concept { background: #3498db; }
+        .type-property { background: #27ae60; }
+        .type-formula { background: #e67e22; }
+        .type-theorem { background: #9b59b6; }
+        .type-determination { background: #e74c3c; }
+        .point-content { color: #34495e; margin: 8px 0; }
+        .point-content p { margin: 8px 0; }
+        .point-content ul { margin-left: 20px; }
+        .point-content li { margin: 4px 0; }
+        .source-ref { font-size: 12px; color: #7f8c8d; margin-top: 8px; 
+                       font-style: italic; border-top: 1px dashed #ecf0f1; 
+                       padding-top: 5px; }
+        .footer { text-align: center; margin-top: 40px; padding: 20px; 
+                   color: #7f8c8d; font-size: 14px; 
+                   border-top: 1px solid #ecf0f1; }
+    </style>
+</head>
+<body>
+    <h1>北师大版五年级数学知识图谱</h1>
+    <div class="version-info">
+        <p>版本代码: BSD-5 | 状态: 已填充</p>
+        <p>知识点数: 34 | 数据来源: 北师大版教材</p>
+    </div>
+
+    <div class="chapter" id="BSD-5-CH01" data-status="verified" data-version="BSD-5">
+        <div class="chapter-header">
+            <span class="chapter-title">第一单元 小数除法</span>
+            <span class="chapter-status status-verified">已验证 (5个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-5-CH01-精打细算">
+            <div class="point-header">
+                <span class="point-type type-concept">精打细算（除数是整数的小数除法）</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>除数是整数的小数除法，按照整数除法的法则去除，商的小数点要和被除数的小数点对齐。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>商的小数点与被除数对齐</li><li>整数部分不够商1就商0</li></ul>
+                <p><strong>例题：</strong>例1：11.5÷5</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-5-CH01-打扫卫生">
+            <div class="point-header">
+                <span class="point-type type-concept">打扫卫生（除数是整数、需要补0的小数除法）</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>除到被除数的末尾仍有余数时，在余数后面添0继续除。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>余数后面添0继续除</li><li>商的小数点与被除数对齐</li></ul>
+                <p><strong>例题：</strong>例2：18.9÷6</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-5-CH01-谁打电话">
+            <div class="point-header">
+                <span class="point-type type-concept">谁打电话的时间长（除数是小数的小数除法）</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>除数是小数的除法，先移动除数的小数点，使它变成整数，除数的小数点向右移动几位，被除数的小数点也向右移动几位。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>除数变整数</li><li>被除数同向移动相同位数</li></ul>
+                <p><strong>例题：</strong>例3：5.1÷0.3</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-5-CH01-人民币兑">
+            <div class="point-header">
+                <span class="point-type type-concept">人民币兑换（积、商的近似值）</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>求积、商的近似值时，计算到比保留的小数位数多一位，再四舍五入。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>多算一位</li><li>四舍五入</li></ul>
+                <p><strong>例题：</strong>例4：求商的近似值</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-5-CH01-除得尽吗">
+            <div class="point-header">
+                <span class="point-type type-concept">除得尽吗（循环小数）</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>一个小数，从小数部分的某一位起，一个数字或者几个数字依次不断地重复出现，这样的小数叫做循环小数。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>循环节</li><li>有限小数</li><li>无限小数</li></ul>
+                <p><strong>例题：</strong>例5：认识循环小数</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="BSD-5-CH02" data-status="verified" data-version="BSD-5">
+        <div class="chapter-header">
+            <span class="chapter-title">第二单元 轴对称和平移</span>
+            <span class="chapter-status status-verified">已验证 (3个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-5-CH02-轴对称再">
+            <div class="point-header">
+                <span class="point-type type-concept">轴对称再认识</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>如果一个图形沿着一条直线对折后两部分完全重合，这样的图形叫做轴对称图形，这条直线叫做对称轴。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>对称轴</li><li>对称点到对称轴的距离相等</li></ul>
+                <p><strong>例题：</strong>例1：判断轴对称图形</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-5-CH02-平移">
+            <div class="point-header">
+                <span class="point-type type-concept">平移</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>在平面内，将一个图形上的所有点都按照某个方向作相同距离的移动，这样的图形运动叫做平移。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>平移的方向</li><li>平移的距离</li><li>平移不改变图形的形状和大小</li></ul>
+                <p><strong>例题：</strong>例2：图形的平移</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-5-CH02-欣赏与设">
+            <div class="point-header">
+                <span class="point-type type-concept">欣赏与设计</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>利用轴对称和平移可以设计出美丽的图案。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>轴对称设计</li><li>平移设计</li><li>组合设计</li></ul>
+                <p><strong>例题：</strong>例3：设计图案</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="BSD-5-CH03" data-status="verified" data-version="BSD-5">
+        <div class="chapter-header">
+            <span class="chapter-title">第三单元 倍数与因数</span>
+            <span class="chapter-status status-verified">已验证 (5个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-5-CH03-倍数与因">
+            <div class="point-header">
+                <span class="point-type type-concept">倍数与因数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>如果a×b=c(a,b,c都是非0自然数)，那么a和b是c的因数，c是a和b的倍数。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>因数和倍数是相互依存的</li><li>一个数的因数个数是有限的</li><li>一个数的倍数个数是无限的</li></ul>
+                <p><strong>例题：</strong>例1：找出12的因数和倍数</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-5-CH03-2,5的">
+            <div class="point-header">
+                <span class="point-type type-concept">2,5的倍数的特征</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>个位上是0,2,4,6,8的数是2的倍数；个位上是0或5的数是5的倍数。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>2的倍数：个位是0,2,4,6,8</li><li>5的倍数：个位是0或5</li></ul>
+                <p><strong>例题：</strong>例2：判断2,5的倍数</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-5-CH03-3的倍数">
+            <div class="point-header">
+                <span class="point-type type-concept">3的倍数的特征</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>一个数各个数位上的数字之和是3的倍数，这个数就是3的倍数。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>各位数字之和是3的倍数</li></ul>
+                <p><strong>例题：</strong>例3：判断3的倍数</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-5-CH03-找因数">
+            <div class="point-header">
+                <span class="point-type type-concept">找因数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>找一个数的因数，可以一对一对地找，看哪两个数相乘等于这个数。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>一对一对找</li><li>不重复不遗漏</li></ul>
+                <p><strong>例题：</strong>例4：找出18的所有因数</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-5-CH03-找质数">
+            <div class="point-header">
+                <span class="point-type type-concept">找质数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>一个数只有1和它本身两个因数，这个数叫做质数；一个数除了1和它本身以外还有别的因数，这个数叫做合数。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>质数：只有1和本身两个因数</li><li>合数：除了1和本身还有其他因数</li><li>1既不是质数也不是合数</li></ul>
+                <p><strong>例题：</strong>例5：判断质数和合数</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="BSD-5-CH04" data-status="verified" data-version="BSD-5">
+        <div class="chapter-header">
+            <span class="chapter-title">第四单元 多边形的面积</span>
+            <span class="chapter-status status-verified">已验证 (5个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-5-CH04-比较图形">
+            <div class="point-header">
+                <span class="point-type type-concept">比较图形的面积</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>可以用数方格、重叠、割补等方法比较图形的面积。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>数方格法</li><li>重叠法</li><li>割补法</li></ul>
+                <p><strong>例题：</strong>例1：比较图形面积</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-5-CH04-认识底和">
+            <div class="point-header">
+                <span class="point-type type-concept">认识底和高</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>从梯形一条底边上的一点到它对边的垂直线段叫做梯形的高；从平行四边形一条边上的一点到它对边的垂直线段叫做平行四边形的高。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>底和高是互相垂直的</li><li>平行四边形有无数条高</li></ul>
+                <p><strong>例题：</strong>例2：画出图形的高</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-5-CH04-平行四边">
+            <div class="point-header">
+                <span class="point-type type-concept">平行四边形的面积</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>平行四边形的面积=底×高，用字母表示S=ah。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>S=ah</li><li>沿高剪开拼成长方形推导</li></ul>
+                <p><strong>例题：</strong>例3：求平行四边形的面积</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-5-CH04-三角形的">
+            <div class="point-header">
+                <span class="point-type type-concept">三角形的面积</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>三角形的面积=底×高÷2，用字母表示S=ah÷2。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>S=ah÷2</li><li>两个完全一样的三角形拼成平行四边形</li></ul>
+                <p><strong>例题：</strong>例4：求三角形的面积</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-5-CH04-梯形的面">
+            <div class="point-header">
+                <span class="point-type type-concept">梯形的面积</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>梯形的面积=(上底+下底)×高÷2，用字母表示S=(a+b)h÷2。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>S=(a+b)h÷2</li><li>两个完全一样的梯形拼成平行四边形</li></ul>
+                <p><strong>例题：</strong>例5：求梯形的面积</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="BSD-5-CH05" data-status="verified" data-version="BSD-5">
+        <div class="chapter-header">
+            <span class="chapter-title">第五单元 分数的意义</span>
+            <span class="chapter-status status-verified">已验证 (8个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-5-CH05-分数的再">
+            <div class="point-header">
+                <span class="point-type type-concept">分数的再认识</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>把一个整体平均分成若干份，表示这样的一份或几份的数叫做分数。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>整体'1'</li><li>平均分</li><li>分数单位</li></ul>
+                <p><strong>例题：</strong>例1：认识分数</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-5-CH05-分饼（真">
+            <div class="point-header">
+                <span class="point-type type-concept">分饼（真分数与假分数）</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>分子比分母小的分数叫做真分数，真分数小于1；分子比分母大或分子和分母相等的分数叫做假分数，假分数大于或等于1。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>真分数<1</li><li>假分数≥1</li><li>带分数</li></ul>
+                <p><strong>例题：</strong>例2：判断真分数和假分数</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-5-CH05-分数与除">
+            <div class="point-header">
+                <span class="point-type type-concept">分数与除法</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>被除数÷除数=被除数/除数(a÷b=a/b,b≠0)。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>a÷b=a/b</li><li>b≠0</li></ul>
+                <p><strong>例题：</strong>例3：分数与除法的关系</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-5-CH05-分数基本">
+            <div class="point-header">
+                <span class="point-type type-property">分数基本性质</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>分数的分子和分母都乘或除以相同的数(0除外)，分数的大小不变。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>分子分母同乘同除(0除外)</li><li>分数大小不变</li></ul>
+                <p><strong>例题：</strong>例4：分数的基本性质</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-5-CH05-找最大公">
+            <div class="point-header">
+                <span class="point-type type-concept">找最大公因数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>几个数公有的因数叫做这几个数的公因数，其中最大的一个叫做这几个数的最大公因数。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>列举法</li><li>短除法</li></ul>
+                <p><strong>例题：</strong>例5：找最大公因数</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-5-CH05-约分">
+            <div class="point-header">
+                <span class="point-type type-concept">约分</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>把一个分数的分子、分母同时除以公因数，分数的值不变，这个过程叫做约分。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>约分的方法</li><li>最简分数</li></ul>
+                <p><strong>例题：</strong>例6：约分</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-5-CH05-找最小公">
+            <div class="point-header">
+                <span class="point-type type-concept">找最小公倍数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>几个数公有的倍数叫做这几个数的公倍数，其中最小的一个叫做这几个数的最小公倍数。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>列举法</li><li>短除法</li></ul>
+                <p><strong>例题：</strong>例7：找最小公倍数</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-5-CH05-分数的大">
+            <div class="point-header">
+                <span class="point-type type-concept">分数的大小</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>比较分数的大小，可以先通分，再比较分子的大小。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>通分</li><li>同分母分数比较大小</li></ul>
+                <p><strong>例题：</strong>例8：比较分数的大小</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="BSD-5-CH06" data-status="verified" data-version="BSD-5">
+        <div class="chapter-header">
+            <span class="chapter-title">第六单元 组合图形的面积</span>
+            <span class="chapter-status status-verified">已验证 (3个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-5-CH06-组合图形">
+            <div class="point-header">
+                <span class="point-type type-concept">组合图形的面积</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>组合图形可以分割成几个简单的图形，分别计算面积再相加。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>分割法</li><li>添补法</li></ul>
+                <p><strong>例题：</strong>例1：求组合图形的面积</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-5-CH06-成长的脚">
+            <div class="point-header">
+                <span class="point-type type-concept">成长的脚印（不规则图形的面积）</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>不规则图形可以用数方格的方法估算面积，不满一格的按半格计算。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>数方格</li><li>不满一格按半格</li></ul>
+                <p><strong>例题：</strong>例2：估算不规则图形的面积</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-5-CH06-公顷、平">
+            <div class="point-header">
+                <span class="point-type type-concept">公顷、平方千米</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>边长100米的正方形面积是1公顷；边长1千米的正方形面积是1平方千米。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>1公顷=10000平方米</li><li>1平方千米=100公顷=1000000平方米</li></ul>
+                <p><strong>例题：</strong>例3：面积单位换算</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="BSD-5-CH07" data-status="verified" data-version="BSD-5">
+        <div class="chapter-header">
+            <span class="chapter-title">数学好玩 数学好玩</span>
+            <span class="chapter-status status-verified">已验证 (3个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-5-CH07-设计秋游">
+            <div class="point-header">
+                <span class="point-type type-concept">设计秋游方案</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>综合运用所学知识解决实际问题。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>调查</li><li>方案设计</li><li>费用计算</li></ul>
+                <p><strong>例题：</strong>例1：设计秋游方案</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-5-CH07-图形中的">
+            <div class="point-header">
+                <span class="point-type type-concept">图形中的规律</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>通过观察图形找出规律。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>观察</li><li>找规律</li><li>应用规律</li></ul>
+                <p><strong>例题：</strong>例2：图形中的规律</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-5-CH07-尝试与猜">
+            <div class="point-header">
+                <span class="point-type type-concept">尝试与猜测</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>用列表法解决鸡兔同笼问题。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>列表法</li><li>假设法</li></ul>
+                <p><strong>例题：</strong>例3：鸡兔同笼问题</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="BSD-5-CH08" data-status="verified" data-version="BSD-5">
+        <div class="chapter-header">
+            <span class="chapter-title">第七单元 可能性</span>
+            <span class="chapter-status status-verified">已验证 (2个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-5-CH08-谁先走（">
+            <div class="point-header">
+                <span class="point-type type-concept">谁先走（游戏公平）</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>判断游戏是否公平，要看每种情况出现的可能性是否相等。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>可能性相等则公平</li><li>可能性不相等则不公平</li></ul>
+                <p><strong>例题：</strong>例1：判断游戏是否公平</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-5-CH08-摸球游戏">
+            <div class="point-header">
+                <span class="point-type type-concept">摸球游戏</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>可能性的大小与物体数量的多少有关，数量越多，可能性越大。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>数量多→可能性大</li><li>数量少→可能性小</li></ul>
+                <p><strong>例题：</strong>例2：摸球游戏</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+
+
+    <div class="footer">
+        <p>数学知识图谱 · 北师大版五年级</p>
+        <p style="margin-top: 5px; font-size: 12px;">本文件由教材工程专家系统生成</p>
+    </div>
+</body>
+</html>

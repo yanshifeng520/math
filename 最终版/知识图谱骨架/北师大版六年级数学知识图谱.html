@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>北师大版六年级数学知识图谱</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; 
+               background: #f8f9fa; color: #2c3e50; line-height: 1.6; padding: 20px; }
+        h1 { text-align: center; color: #2c3e50; margin-bottom: 30px; 
+              background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+              color: white; padding: 30px; border-radius: 12px; }
+        .version-info { text-align: center; margin-bottom: 20px; color: #7f8c8d; }
+        .chapter { margin: 20px 0; border-left: 4px solid #3498db; 
+                    padding-left: 15px; background: white; 
+                    border-radius: 8px; padding: 20px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+        .chapter-header { display: flex; justify-content: space-between; align-items: center; 
+                           margin-bottom: 15px; padding-bottom: 10px; 
+                           border-bottom: 1px solid #ecf0f1; }
+        .chapter-title { font-size: 20px; font-weight: bold; color: #2c3e50; }
+        .chapter-status { font-size: 12px; padding: 4px 10px; border-radius: 12px; }
+        .status-empty { background: #f39c12; color: white; }
+        .status-verified { background: #27ae60; color: white; }
+        .knowledge-point { margin: 10px 0; padding: 15px; background: #f8f9fa; 
+                            border-radius: 8px; border-left: 3px solid #27ae60; }
+        .point-header { display: flex; gap: 10px; margin-bottom: 10px; }
+        .point-type { font-size: 11px; padding: 2px 8px; border-radius: 10px; 
+                       font-weight: bold; color: white; }
+        .type-concept { background: #3498db; }
+        .type-property { background: #27ae60; }
+        .type-formula { background: #e67e22; }
+        .type-theorem { background: #9b59b6; }
+        .type-determination { background: #e74c3c; }
+        .point-content { color: #34495e; margin: 8px 0; }
+        .point-content p { margin: 8px 0; }
+        .point-content ul { margin-left: 20px; }
+        .point-content li { margin: 4px 0; }
+        .source-ref { font-size: 12px; color: #7f8c8d; margin-top: 8px; 
+                       font-style: italic; border-top: 1px dashed #ecf0f1; 
+                       padding-top: 5px; }
+        .footer { text-align: center; margin-top: 40px; padding: 20px; 
+                   color: #7f8c8d; font-size: 14px; 
+                   border-top: 1px solid #ecf0f1; }
+    </style>
+</head>
+<body>
+    <h1>北师大版六年级数学知识图谱</h1>
+    <div class="version-info">
+        <p>版本代码: BSD-6 | 状态: 已填充</p>
+        <p>知识点数: 29 | 数据来源: 北师大版教材</p>
+    </div>
+
+    <div class="chapter" id="BSD-6-CH01" data-status="verified" data-version="BSD-6">
+        <div class="chapter-header">
+            <span class="chapter-title">第一单元 圆</span>
+            <span class="chapter-status status-verified">已验证 (5个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-6-CH01-圆的认识">
+            <div class="point-header">
+                <span class="point-type type-concept">圆的认识</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>圆是由一条曲线围成的封闭图形；用圆规画圆时，针尖所在的点叫做圆心，圆心一般用字母O表示；连接圆心和圆上任意一点的线段叫做半径，半径一般用字母r表示；通过圆心并且两端都在圆上的线段叫做直径，直径一般用字母d表示。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>圆心确定圆的位置</li><li>半径确定圆的大小</li><li>在同圆或等圆中，d=2r，r=d/2</li></ul>
+                <p><strong>例题：</strong>例1：认识圆的各部分名称</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-6-CH01-圆的对称">
+            <div class="point-header">
+                <span class="point-type type-concept">圆的对称性</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>圆是轴对称图形，直径所在的直线是圆的对称轴，圆有无数条对称轴。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>圆是轴对称图形</li><li>直径所在的直线是对称轴</li><li>圆有无数条对称轴</li></ul>
+                <p><strong>例题：</strong>例2：画圆的对称轴</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-6-CH01-圆的周长">
+            <div class="point-header">
+                <span class="point-type type-concept">圆的周长</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>围成圆的曲线的长度叫做圆的周长；圆的周长与直径的比值是一个固定的数，叫做圆周率，用字母π表示，π≈3.14。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>C=πd或C=2πr</li><li>π≈3.14</li><li>周长是直径的π倍</li></ul>
+                <p><strong>例题：</strong>例3：计算圆的周长</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-6-CH01-圆的面积">
+            <div class="point-header">
+                <span class="point-type type-concept">圆的面积</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>圆所占平面的大小叫做圆的面积。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>S=πr²</li><li>把圆转化成近似的长方形推导：长方形的长=πr，宽=r</li></ul>
+                <p><strong>例题：</strong>例4：计算圆的面积</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-6-CH01-圆环的面">
+            <div class="point-header">
+                <span class="point-type type-concept">圆环的面积</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>圆环是指两个半径不相等的同心圆之间的部分。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>S环=π(R²-r²)</li><li>R是外圆半径，r是内圆半径</li></ul>
+                <p><strong>例题：</strong>例5：计算圆环的面积</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="BSD-6-CH02" data-status="verified" data-version="BSD-6">
+        <div class="chapter-header">
+            <span class="chapter-title">第二单元 分数混合运算</span>
+            <span class="chapter-status status-verified">已验证 (3个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-6-CH02-分数混合">
+            <div class="point-header">
+                <span class="point-type type-concept">分数混合运算</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>分数混合运算的顺序与整数混合运算的顺序相同：先算乘除，后算加减，有括号的先算括号里面的。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>先乘除后加减</li><li>有括号先算括号里</li><li>整数运算律对分数同样适用</li></ul>
+                <p><strong>例题：</strong>例1：分数混合运算</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-6-CH02-求比一个">
+            <div class="point-header">
+                <span class="point-type type-concept">求比一个数多(少)几分之几的数是多少</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>求比一个数多(少)几分之几的数是多少，可以用单位'1'的量×(1±分率)计算。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>单位'1'×(1+分率)=比单位'1'多的量</li><li>单位'1'×(1-分率)=比单位'1'少的量</li></ul>
+                <p><strong>例题：</strong>例2：求比一个数多几分之几的数</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-6-CH02-已知比一">
+            <div class="point-header">
+                <span class="point-type type-concept">已知比一个数多(少)几分之几的数是多少，求这个数</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>已知比一个数多(少)几分之几的数是多少，求这个数，可以列方程解答。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>设单位'1'为x</li><li>x×(1±分率)=已知量</li></ul>
+                <p><strong>例题：</strong>例3：已知比一个数多几分之几的数，求这个数</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="BSD-6-CH03" data-status="verified" data-version="BSD-6">
+        <div class="chapter-header">
+            <span class="chapter-title">第三单元 观察物体</span>
+            <span class="chapter-status status-verified">已验证 (3个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-6-CH03-搭积木比">
+            <div class="point-header">
+                <span class="point-type type-concept">搭积木比赛</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>从不同方向观察立体图形，看到的形状可能不同。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>从正面看</li><li>从左面看</li><li>从上面看</li></ul>
+                <p><strong>例题：</strong>例1：画出从三个方向看到的形状</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-6-CH03-观察的范">
+            <div class="point-header">
+                <span class="point-type type-concept">观察的范围</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>观察点的位置越高，观察到的范围越大；观察点的位置越低，观察到的范围越小。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>观察点越高，范围越大</li><li>观察点越低，范围越小</li></ul>
+                <p><strong>例题：</strong>例2：观察范围的变化</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-6-CH03-天安门广">
+            <div class="point-header">
+                <span class="point-type type-concept">天安门广场</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>拍摄地点与物体的位置关系不同，拍摄到的照片也不同。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>位置不同，看到的形状不同</li><li>判断拍摄位置</li></ul>
+                <p><strong>例题：</strong>例3：判断照片的拍摄位置</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="BSD-6-CH04" data-status="verified" data-version="BSD-6">
+        <div class="chapter-header">
+            <span class="chapter-title">第四单元 百分数</span>
+            <span class="chapter-status status-verified">已验证 (4个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-6-CH04-百分数的">
+            <div class="point-header">
+                <span class="point-type type-concept">百分数的认识</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>表示一个数是另一个数的百分之几的数叫做百分数，百分数也叫百分率或百分比。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>百分数表示两个数的比</li><li>百分数不带单位</li><li>百分号'%'</li></ul>
+                <p><strong>例题：</strong>例1：认识百分数</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-6-CH04-合格率">
+            <div class="point-header">
+                <span class="point-type type-concept">合格率</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>合格率=合格产品数÷产品总数×100%。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>合格率=合格数÷总数×100%</li><li>各种百分率的计算</li></ul>
+                <p><strong>例题：</strong>例2：计算合格率</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-6-CH04-营养含量">
+            <div class="point-header">
+                <span class="point-type type-concept">营养含量</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>求一个数的百分之几是多少，用乘法计算。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>单位'1'的量×百分率=所求量</li></ul>
+                <p><strong>例题：</strong>例3：求一个数的百分之几是多少</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-6-CH04-这月我当">
+            <div class="point-header">
+                <span class="point-type type-concept">这月我当家</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>已知一个数的百分之几是多少，求这个数，用除法计算或列方程解答。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>已知量÷百分率=单位'1'的量</li><li>设单位'1'为x列方程</li></ul>
+                <p><strong>例题：</strong>例4：已知一个数的百分之几是多少，求这个数</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="BSD-6-CH05" data-status="verified" data-version="BSD-6">
+        <div class="chapter-header">
+            <span class="chapter-title">第五单元 数据处理</span>
+            <span class="chapter-status status-verified">已验证 (4个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-6-CH05-扇形统计">
+            <div class="point-header">
+                <span class="point-type type-concept">扇形统计图</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>用整个圆表示总数，用圆内各个扇形的大小表示各部分数量占总数的百分比。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>能清楚地表示各部分数量与总数之间的关系</li><li>各部分百分比之和=100%</li></ul>
+                <p><strong>例题：</strong>例1：认识扇形统计图</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-6-CH05-统计图的">
+            <div class="point-header">
+                <span class="point-type type-concept">统计图的选择</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>条形统计图便于比较数量的多少；折线统计图便于观察数量的变化趋势；扇形统计图便于表示各部分与总数的关系。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>条形统计图：比多少</li><li>折线统计图：看变化</li><li>扇形统计图：看占比</li></ul>
+                <p><strong>例题：</strong>例2：选择合适的统计图</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-6-CH05-身高的情">
+            <div class="point-header">
+                <span class="point-type type-concept">身高的情况</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>分段整理数据，绘制频数分布表和频数分布直方图。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>分段整理</li><li>频数分布表</li><li>频数分布直方图</li></ul>
+                <p><strong>例题：</strong>例3：分段整理数据</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-6-CH05-身高的变">
+            <div class="point-header">
+                <span class="point-type type-concept">身高的变化</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>用复式折线统计图表示两组数据的变化情况。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>复式折线统计图</li><li>比较两组数据的变化趋势</li></ul>
+                <p><strong>例题：</strong>例4：绘制复式折线统计图</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="BSD-6-CH06" data-status="verified" data-version="BSD-6">
+        <div class="chapter-header">
+            <span class="chapter-title">第六单元 比的认识</span>
+            <span class="chapter-status status-verified">已验证 (3个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-6-CH06-生活中的">
+            <div class="point-header">
+                <span class="point-type type-concept">生活中的比</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>两个数相除又叫做两个数的比；比的前项除以后项所得的商叫做比值。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>a:b=a÷b=a/b</li><li>比的前项、后项、比值</li><li>比的后项不能为0</li></ul>
+                <p><strong>例题：</strong>例1：认识比</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-6-CH06-比的化简">
+            <div class="point-header">
+                <span class="point-type type-concept">比的化简</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>比的前项和后项同时乘或除以相同的数(0除外)，比值不变。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>比的前项和后项同乘同除(0除外)</li><li>比值不变</li><li>化简比：把比化成最简整数比</li></ul>
+                <p><strong>例题：</strong>例2：化简比</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-6-CH06-比的应用">
+            <div class="point-header">
+                <span class="point-type type-concept">比的应用</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>按比分配问题的解法：先求总份数，再求各部分占总量的几分之几，最后求各部分的具体数量。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>先求总份数</li><li>再求各部分占比</li><li>最后求各部分数量</li></ul>
+                <p><strong>例题：</strong>例3：按比分配</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="BSD-6-CH07" data-status="verified" data-version="BSD-6">
+        <div class="chapter-header">
+            <span class="chapter-title">数学好玩 数学好玩</span>
+            <span class="chapter-status status-verified">已验证 (3个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-6-CH07-反弹高度">
+            <div class="point-header">
+                <span class="point-type type-concept">反弹高度</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>同一种球的反弹高度与下落高度的比值大致相同；不同球的反弹高度与下落高度的比值一般不同。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>同一种球：反弹高度/下落高度≈定值</li><li>不同球：比值不同</li></ul>
+                <p><strong>例题：</strong>例1：探究反弹高度</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-6-CH07-看图找关">
+            <div class="point-header">
+                <span class="point-type type-concept">看图找关系</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>从图表中获取信息，分析数量关系。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>横轴表示时间</li><li>纵轴表示路程或速度</li><li>折线的变化表示关系</li></ul>
+                <p><strong>例题：</strong>例2：看图找关系</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-6-CH07-比赛场次">
+            <div class="point-header">
+                <span class="point-type type-concept">比赛场次</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>单循环赛制：每两个队之间都要比赛一场；计算比赛场次可以用列举法、画图法、公式法。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>单循环：n个队比赛场次=n(n-1)/2</li><li>列举法</li><li>画图法</li></ul>
+                <p><strong>例题：</strong>例3：计算比赛场次</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+    <div class="chapter" id="BSD-6-CH08" data-status="verified" data-version="BSD-6">
+        <div class="chapter-header">
+            <span class="chapter-title">第七单元 百分数的应用</span>
+            <span class="chapter-status status-verified">已验证 (4个知识点)</span>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-6-CH08-百分数的">
+            <div class="point-header">
+                <span class="point-type type-concept">百分数的应用(一)</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>求一个数比另一个数多(少)百分之几：(大数-小数)÷单位'1'的量×100%。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>(大数-小数)÷单位'1'×100%</li><li>找准单位'1'</li></ul>
+                <p><strong>例题：</strong>例1：求一个数比另一个数多百分之几</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-6-CH08-百分数的">
+            <div class="point-header">
+                <span class="point-type type-concept">百分数的应用(二)</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>求比一个数多(少)百分之几的数是多少：单位'1'的量×(1±百分率)。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>单位'1'×(1+百分率)</li><li>单位'1'×(1-百分率)</li></ul>
+                <p><strong>例题：</strong>例2：求比一个数多百分之几的数</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-6-CH08-百分数的">
+            <div class="point-header">
+                <span class="point-type type-concept">百分数的应用(三)</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>已知比一个数多(少)百分之几的数是多少，求这个数：列方程或用除法。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>设单位'1'为x列方程</li><li>已知量÷(1±百分率)</li></ul>
+                <p><strong>例题：</strong>例3：已知比一个数多百分之几的数，求这个数</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+        <div class="knowledge-point verified" data-point-id="BSD-6-CH08-百分数的">
+            <div class="point-header">
+                <span class="point-type type-concept">百分数的应用(四)</span>
+            </div>
+            <div class="point-content">
+                <p><strong>定义：</strong>利息=本金×利率×时间；本息和=本金+利息。</p>
+                <p><strong>性质/法则：</strong></p>
+                <ul><li>利息=本金×利率×时间</li><li>本息和=本金+利息</li></ul>
+                <p><strong>例题：</strong>例4：计算利息</p>
+            </div>
+            <div class="source-ref">来源: 北师大版教材 | 页码: [待查]</div>
+        </div>
+
+    </div>
+
+
+    <div class="footer">
+        <p>数学知识图谱 · 北师大版六年级</p>
+        <p style="margin-top: 5px; font-size: 12px;">本文件由教材工程专家系统生成</p>
+    </div>
+</body>
+</html>
